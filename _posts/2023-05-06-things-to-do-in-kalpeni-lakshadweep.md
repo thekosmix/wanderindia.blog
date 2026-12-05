@@ -39,6 +39,41 @@ The indigenous population of the Kalpeni island strictly adheres to the social n
 
 Kalpeni, located 63 km south from Androth, is the most southeasterly of the Cannanore Islands. It consists of an elongated atoll formation with two main islands on its eastern side. The southern island of Kalpeni is the larger island at 2.28 km² in area. Cheriyam Island in the north is narrow with an area of 46 ha. A number of small islets are located on the lagoon side of Kalpeni.
 
+## How to Reach Kalpeni
+
+By Air: The nearest airport is Agatti Airport (AGX) on Agatti Island, about 78 km away, connected by flights from Kochi. From Agatti, travelers reach Kalpeni via scheduled inter-island boats or helicopter transfers operated by the Lakshadweep Administration, subject to weather and permits.
+By Train: There are no railway lines in Lakshadweep; the nearest major railway station is Ernakulam Junction Railway Station (ERS) in Kochi, located 287 km away on the mainland, serving as the primary transit hub for Lakshadweep ships and flights.
+By Sea: The most common way to visit Kalpeni is aboard overnight passenger ships (such as MV Kavaratti or MV Lagoons) departing from Kochi port under SPORTS packages like the Coral Reef itinerary.
+By Road: Covering just 2.79 sq km, Kalpeni has narrow paved village lanes and coastal tracks best explored on foot, by rented bicycle, or via local auto-rickshaws.
+
+## 3-Day Itinerary for Kalpeni
+
+### Day 1: Arrival at Koomel Beach and Lagoon Water Sports
+
+Disembark at Kalpeni and make your way to Koomel Beach, the scenic tourist hub on the island's northern curve equipped with bathing huts, changing rooms, and shaded coconut groves.
+Spend the afternoon exploring the vast 2.8-km-wide turquoise lagoon on kayaks, pedal boats, and sailboats, or enjoy a refreshing swim in waters sheltered by the surrounding coral reef.
+As evening approaches, walk along the soft white sands of the western shoreline to watch a glowing Arabian Sea sunset.
+
+### Day 2: Scuba Diving, Tilakkam & Pitti Islets, and the Coral Storm Bank
+
+Begin your morning with a guided snorkeling or scuba diving session inside the shallow lagoon to discover vibrant coral formations, sea anemones, and schools of tropical reef fish.
+At low tide, take a guided reef walk or paddle toward the picturesque uninhabited islets of Tilakkam and Pitti at the southern end of the atoll, or arrange a boat ride north to narrow, tranquil Cheriyam Island.
+Later in the afternoon, walk across to the eastern and southeastern coastline to see Kalpeni's remarkable storm bank of coral debris, hurled ashore by a fierce cyclone in 1847.
+
+### Day 3: Island Culture, Village Walks, and Folk Performances
+
+Take a leisurely morning bicycle ride or stroll along Kalpeni's peaceful village paths, learning about the socially progressive island community celebrated for pioneering women's education in Lakshadweep.
+Visit the local lighthouse area for sweeping coastal views, explore traditional coconut and coir workshops, and experience vibrant *Kolkali* and *Parichakkali* folk dances arranged for visiting tour groups before boarding your return ship or onward transfer.
+
+## FAQs and Tips for Visiting Kalpeni
+
+The best time to visit Kalpeni is from October to May, when sea conditions are calm for ship disembarkation, reef walking, and water sports; avoid the monsoon window from mid-May to mid-September.
+A mandatory Lakshadweep Entry Permit is required for all visitors, and visits to Kalpeni are typically booked through official SPORTS packages such as the Coral Reef tour.
+Pack sturdy water shoes or reef sandals for reef walking in the shallow lagoon and exploring the rocky 1847 coral storm bank along the eastern shore.
+Dress modestly when walking through local villages in respect of island traditions, and remember that alcohol is strictly prohibited on Kalpeni.
+Carry enough cash in Indian Rupees, as ATMs are scarce and mobile network or UPI connectivity (mainly BSNL and Airtel) can be patchy.
+Practice responsible reef etiquette by never touching or standing on live coral and carrying back all non-biodegradable waste from beaches and islets.
+
 <div class="pa-carousel-widget" style="width:100%; height:480px; display:none;"
   data-link="https://lakshadweep.gov.in/tourist-place/kalpeni/"
   data-title="Kalpeni, Lakshadweep"

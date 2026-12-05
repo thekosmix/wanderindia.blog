@@ -25,11 +25,39 @@ faq:
 
 This was my first foreign trip. Everything was planned and arranged by my friends, I just had to tag along. We were heading for Bali, but had a 7 hours halt in Malasiya, so we thought why not go visit the Smart city of Putajaya and boy, oh boy, it was a marvel to admire!!
 
-<h2>Places to visit in Putrajaya</h2>
+## Places to visit in Putrajaya
 
 Putrajaya is the federal administrative center of Malaysia. Located 25 kilometers south of Kuala Lumpur, Putrajaya is a planned city that was built in the late 1990s to serve as the new administrative center of the Malaysian government. The city is home to a number of government buildings, including the Prime Minister's Office, the Ministry of Finance, and the Supreme Court. Putrajaya is also home to a number of parks and gardens, such as the Putrajaya Botanical Gardens and the Putrajaya Lake Gardens. The city is also home to a number of monuments and landmarks, such as the Putra Mosque and the Putrajaya Bridge. Putrajaya is also home to a number of shopping malls, restaurants, and hotels.
 
 Putrajaya is home to a number of government buildings, such as the Prime Minister's Office, the Ministry of Finance, and the Supreme Court. The city is also home to a number of monuments and landmarks, such as the Putra Mosque and the Putrajaya Bridge. Putrajaya is also home to a number of parks and gardens, such as the Putrajaya Botanical Gardens and the Putrajaya Lake Gardens. The city is also home to a number of shopping malls, restaurants, and hotels. Putrajaya is also home to a number of cultural events, such as the Putrajaya International Arts Festival and the Putrajaya International Hot Air Balloon Fiesta.
+
+## How to Reach Putrajaya
+
+By Air: Kuala Lumpur International Airport (KLIA) in Sepang is only 28 km south of Putrajaya, making it an effortless stopover during a flight layover. From KLIA or KLIA2, hop on the KLIA Transit (ERL) train to reach Putrajaya Sentral in under 20 minutes, or book a Grab taxi (about 25–30 minutes).
+By Train: Putrajaya Sentral ERL Station sits right in Precinct 7 (0 km from the main transit hub) and links directly to KL Sentral in downtown Kuala Lumpur in roughly 20 minutes via KLIA Transit, as well as the MRT Putrajaya Line.
+By Road: Connected to Kuala Lumpur via the Maju Expressway (MEX) and Lebuhraya Damansara-Puchong (LDP), Putrajaya is an easy 30 to 40-minute drive from the Malaysian capital by car or e-hailing cab.
+
+## 1-Day Itinerary for Putrajaya
+
+### Morning: Putra Square, Pink Mosque, and Perdana Putra
+
+Begin at **Putra Square (Dataran Putra)**, the grand circular plaza framed by waving state flags. Step inside the iconic **Putra Mosque (Masjid Putra)**, admired for its rose-tinted granite dome and calm lakeside prayer hall overlooking Putrajaya Lake. Just adjacent stands **Perdana Putra**, the green-domed complex housing the Prime Minister's Office, which makes a striking architectural backdrop from the square.
+
+### Afternoon: Botanical Gardens, Lake Cruise, and Architectural Boulevards
+
+Head north to the **Putrajaya Botanical Garden (Taman Botani Putrajaya)** to stroll beneath leafy canopy trails and explore the intricate courtyard tilework of **Astaka Morocco** (the Moroccan Pavilion). Afterward, board a sightseeing boat with **Cruise Tasik Putrajaya** to glide across the serene man-made lake past waterfront landmarks, before driving along Persiaran Perdana to admire the neoclassical **Palace of Justice** and the contemporary **Tuanku Mizan Zainal Abidin Mosque (Iron Mosque)**.
+
+### Evening: Seri Wawasan Bridge and Lakeside Dining
+
+As the afternoon heat softens, stop by the futuristic cable-stayed **Seri Wawasan Bridge**, whose sweeping sail-inspired silhouette illuminates Putrajaya Lake after dusk. Unwind with sunset views from **Putrajaya Marina** or **Taman Wawasan**, and grab a relaxed Malaysian meal at Ayer@8 or Alamanda Putrajaya before heading back to KLIA or Kuala Lumpur.
+
+## FAQs and Tips for Visiting Putrajaya
+
+Putrajaya is a year-round destination with warm tropical weather; mornings and late afternoons are the most comfortable times for outdoor sightseeing and photography.
+Because attractions are spread along wide boulevards, walking between precincts in the midday sun isn't practical—use Grab e-hailing, rent a bicycle by the lake, or book a guided city tour.
+Non-Muslims are welcome to visit the Putra Mosque and Iron Mosque outside prayer times. Modest clothing is mandatory, and free hooded robes are provided at the Putra Mosque entrance.
+Pack light breathable clothing, sunglasses, sunscreen, and a compact umbrella in case of sudden tropical afternoon showers.
+Credit cards and contactless payments work across malls and restaurants, while keeping a small amount of Malaysian Ringgit (MYR) cash is useful for cruise tickets, snacks, and transit counters.
 
 
 <div class="pa-carousel-widget" style="width:100%; height:480px; display:none;"

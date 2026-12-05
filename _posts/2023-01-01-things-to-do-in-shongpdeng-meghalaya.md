@@ -30,7 +30,7 @@ Shnongpdeng is an adventure destination with several activities being hosted in 
 
 Shnongpdeng Village is 8 km north of Dawki along the winding Umngot. With waters so clear, you can peer into the bottom and count the stones – that is how the Umngot River can be described during the peak pre-monsoon, autumn, and winter seasons. Whether you want to enjoy a gentle boat ride through a stretch flanked by forests or you want to take a dip into the river in scuba gear, the activities in Shnongpdeng will keep you occupied for days.
 
-<h2>Places to visit near Shnongpdeng</h2>
+## Places to visit near Shnongpdeng
 
 1. Dawki River: The Dawki River is a great place to go for a boat ride and enjoy the stunning views of the surrounding hills.
 2. Nohkalikai Falls: Nohkalikai Falls is one of the tallest waterfalls in India, making it a great place to visit.
@@ -38,6 +38,34 @@ Shnongpdeng Village is 8 km north of Dawki along the winding Umngot. With waters
 4. Shillong Peak: Shillong Peak is the highest point in Meghalaya, offering stunning views of the surrounding hills.
 5. Elephant Falls: Elephant Falls is a beautiful waterfall located near Shillong, making it a great place to visit.
 
+## How to Reach Shnongpdeng
+
+By Air: Shillong Airport (SHL) at Umroi is located about 90 km from Shnongpdeng, though Guwahati Airport (~210 km) has far wider direct flight connectivity from across India. Private taxis and cabs travel via Shillong and Pynursla to reach the riverbanks of Shnongpdeng.
+By Train: Guwahati Railway Station (GHY) in Assam is the nearest major railhead, roughly 190 km away. From Guwahati, take a shared cab or bus to Shillong (around 3 hours), then hire a cab or catch a local Sumo toward Dawki and Shnongpdeng.
+By Road: Shnongpdeng lies about 90 km south of Shillong along the Shillong–Dawki highway (NH-206) and just 8 km upstream from Dawki town. Starting early from Shillong helps avoid daytime delays caused by heavy freight traffic near the border road.
+
+## 2-Day Itinerary for Shnongpdeng
+
+### Day 1: Suspension Bridge, Boating, and Riverside Camping
+
+Depart Shillong in the morning for a scenic 3-hour drive through lush East Khasi Hills valleys down to **Shnongpdeng** village.
+Walk across the iconic **Shnongpdeng Suspension Bridge** spanning the emerald **Umngot River** and settle into your riverside camp along the white-pebble banks.
+Spend the afternoon gliding over glass-clear waters on a traditional country boat—where boats appear to float in mid-air above the riverbed—alongside kayaking, snorkeling, or cliff jumping into calm river pools.
+As dusk settles, gather around a crackling riverside campfire beneath clear starry skies and fall asleep to the soothing sound of flowing water.
+
+### Day 2: Morning Water Sports, Dawki Border, and Mawlynnong Detour
+
+Wake up early to golden morning light hitting the transparent riverbed, making it the best time for stand-up paddleboarding, scuba diving sessions, or zip-lining across the Umngot gorge.
+After breakfast, drive 8 km south to **Dawki** to see the historic **Umngot Suspension Bridge** and visit the **Tamabil (India–Bangladesh) Border** viewpoint.
+On the drive back toward Shillong, take a rewarding detour to **Mawlynnong**, celebrated as Asia's Cleanest Village, and walk across the nearby **Single-Decker Living Root Bridge** at Riwai before concluding your trip.
+
+## FAQs and Tips for Visiting Shnongpdeng
+
+The best time to visit is from November to February, when the Umngot River turns crystal clear; during the monsoon (June to September), heavy rains make the river muddy and most water sports close.
+Pack swimwear, quick-dry clothing, sturdy water shoes or sandals with good grip for slippery river stones, and a warm fleece jacket for chilly winter nights in riverside tents.
+Riverside camps sell out quickly on winter weekends, so book your tent in advance and check whether meals, life jackets, and washroom access are included.
+Mobile data connectivity is patchy and ATMs are scarce around Dawki and Shnongpdeng, so withdraw sufficient cash in Shillong for boating, adventure activities, and local food stalls.
+Always wear a life jacket when boating, kayaking, or cliff jumping, and carry back all wrappers and plastic to help keep the Umngot River pristine.
 
 <div class="pa-carousel-widget" style="width:100%; height:480px; display:none;"
   data-link="https://www.justwravel.com/"

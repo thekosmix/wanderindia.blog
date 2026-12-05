@@ -23,20 +23,53 @@ faq:
     answer: "Puri Beach has strong undercurrents and high waves, making it risky for swimming. It is highly recommended to swim only in designated areas and under the supervision of local lifeguards (Nulias) present on the beach."
 ---
 
-Puri is a pilgirmage city in the state of Odisha, India. It is located in the western part of the state, in the Ananthagiri Hills region.
+Puri is a sacred pilgrimage city and vibrant coastal town in the state of Odisha, India. Nestled along the eastern coastline on the Bay of Bengal, Puri is celebrated as one of the four holiest Char Dham sites and seamlessly blends deep spiritual heritage with golden beaches and centuries-old artistry.
 
-Puri, Odisha is a captivating coastal town adorned with rich history, cultural heritage, and scenic beauty. Nestled on the Bay of Bengal, Puri is a prime destination for spiritual seekers, beach lovers, and culture enthusiasts.
+From the towering spire of the 12th-century Jagannath Temple to bustling craft villages, tranquil brackish lagoons, and coastal drives toward Konark, Puri is a rewarding destination for spiritual seekers, beach lovers, and culture enthusiasts alike.
 
+## Places to Visit in Puri
 
-<h2>Places to visit in Ananthagiri Hills</h2>
+1. **The Abode of Lord Jagannath:** The crown jewel of Puri is the magnificent Shree Jagannath Temple, a towering 12th-century Kalinga architectural masterpiece and one of India's sacred Char Dham pilgrimage sites. Known for its soaring *shikhara*, sacred kitchen, and the grand annual Rath Yatra festival—where colossal wooden chariots carrying the deities are pulled along Bada Danda by throngs of devotees—it is the spiritual heart of Odisha.
+2. **Konark Sun Temple (36 km from Puri):** A UNESCO World Heritage Site along the scenic Marine Drive, this 13th-century temple dedicated to the Sun God Surya is designed as a colossal stone chariot with intricately carved wheels and horses. Witnessing the morning or late afternoon light across its sandstone reliefs is unforgettable.
+3. **Chilika Lake (37 km from Puri):** Asia's largest brackish water lagoon, Chilika Lake (especially around Satapada) is a haven for nature lovers. Take a boat tour across the calm waters to spot playful Irrawaddy dolphins, migratory birds in winter, and the meeting point of the lagoon and sea near Rajhans Island.
+4. **Raghurajpur Artist Village (10 km from Puri):** Immerse yourself in the living artistic heritage of Odisha at Raghurajpur. This heritage crafts village is home to generations of skilled artisans who specialize in traditional *Pattachitra* scroll paintings, palm-leaf etchings, and vibrant wooden masks and toys.
+5. **Pipili (37 km from Puri):** Situated along the Bhubaneswar–Puri highway, Pipili is famous for its traditional *Chandua* appliqué work. Brilliant geometric and floral motifs are stitched onto colorful fabric to create temple canopies, wall hangings, lampshades, and bags—an ideal stop for authentic local gifts.
+6. **Astaranga Beach (60 km from Puri):** Located northeast along the coast past Konark, Astaranga Beach (meaning "colorful sunset") offers a quiet escape away from town crowds, known for its tranquil golden sands, traditional fishing harbor, and vivid sunrise and sunset skies over the Bay of Bengal.
 
-1. The Abode of Lord Jagannath: The crown jewel of Puri is the magnificent Jagannath Temple, a UNESCO World Heritage Site.  This 12th-century temple is one of the Char Dham pilgrimage sites, considered highly sacred by Hindus. The temple's towering structure, intricate carvings, and annual Rath Yatra festival, where colossal chariots carrying the deities are pulled by throngs of devotees,  are a sight to behold.
-2. Konark Sun Temple (35.8 km from Puri):This UNESCO World Heritage Site is an architectural marvel dedicated to the Sun God Surya.  The intricate carvings and chariot-shaped design are truly awe-inspiring.  Be sure to witness the sunrise over the temple for a truly magical experience.
-3. Chilika Lake (37 km from Puri):Asia's largest brackish water lagoon, Chilika Lake is a haven for nature lovers.  Explore the rich biodiversity with a boat tour, spot dolphins and migratory birds, or simply admire the scenic beauty of the lake.
-4. Raghurajpur Artist Village (10 km from Puri):Immerse yourself in the artistic heritage of Odisha at Raghurajpur.  This village is home to generations of skilled artisans who specialize in traditional Pattachitra paintings,  palm leaf etchings, and colorful toys.  Witness their craftmanship and pick up unique souvenirs.
-5. Pipili (37.2 km from Puri):Another handicraft hub near Puri, Pipili is famous for its applique work.  Vibrant and intricate designs are crafted onto fabric using colorful cloth pieces, creating stunning wall hangings, bags, and other items.  It's a great place to find unique gifts and support local artisans.
-6. Astaranga Beach (60.8 km from Puri):Witness mesmerizing sunsets at Astaranga Beach, also known as Chandipur Beach.  This beach has a unique characteristic - the water recedes several kilometers during low tide, creating a vast expanse of sand.  Enjoy a relaxing beach vacation and witness the beauty of nature's light show.
+## How to Reach Puri
 
+By Air: Biju Patnaik International Airport in Bhubaneswar (BBI) is the nearest airport, located about 60 km northwest of Puri. Prepaid taxis, app-based cabs, and direct air-conditioned buses make the 1.5-hour journey via NH-316.
+By Train: Puri Railway Station (PURI) is a major rail terminus located just 2 km from the city center and beachfront, with direct superfast and express trains connecting from Kolkata, Delhi, Chennai, Visakhapatnam, and Bhubaneswar.
+By Road: Puri is well-linked to Bhubaneswar and Cuttack via National Highway 316 (NH-316), and to Konark via the scenic coastal Puri–Konark Marine Drive (NH-316A). Regular OSRTC and private buses arrive at the Puri Bus Stand, while auto-rickshaws and e-rickshaws serve local sightseeing.
+
+## 3-Day Itinerary for Puri
+
+### Day 1: Jagannath Temple, Heritage Streets, and Golden Beach
+
+Arrive in Puri, check into your hotel near Marine Drive or Chakra Tirtha Road, and begin your morning with a visit to **Shree Jagannath Temple** (note that non-Hindu visitors can view the temple courtyard and towering spire from the rooftop of the nearby Raghunandan Library).
+Take a walk along **Bada Danda (Grand Road)** to **Gundicha Temple** and **Narendra Tank**, soaking in the devotional atmosphere and sampling Puri's famous *Khaja* sweet.
+In the afternoon, unwind along Puri's Blue Flag-certified **Golden Beach**, enjoying camel rides, local sand art displays, and brisk sea breezes near Swargadwar.
+Spend your evening sampling sacred *Mahaprasad* or traditional Odia seafood and *Dalma* at a local eatery.
+
+### Day 2: Raghurajpur Crafts, Pipili Appliqué, and Konark Sun Temple
+
+Start early with a short morning drive to **Raghurajpur Heritage Crafts Village** (10 km away) to watch master artists paint intricate *Pattachitra* scrolls and carve palm-leaf manuscripts right inside their painted mud-and-brick homes.
+Continue north along NH-316 to **Pipili** to browse vibrant *Chandua* appliqué handicrafts before turning toward the coast for the **Konark Sun Temple**.
+Spend the afternoon exploring the UNESCO-listed stone chariot temple and the adjacent Archaeological Museum, then head to nearby **Chandrabhaga Beach** to catch the sunset along the Bay of Bengal before driving back along the scenic Marine Drive.
+
+### Day 3: Chilika Lake Dolphins and Coastal Serenity
+
+Set off in the morning toward **Satapada** on the shores of **Chilika Lake**, where local boatmen take you across Asia's largest brackish water lagoon to spot Irrawaddy dolphins, sea eagles, and seasonal migratory birds.
+Visit **Alarnath Temple** at Brahmagiri on the return route, or extend your coastal afternoon toward the quiet fishing sands of **Astaranga Beach**.
+Return to Puri for last-minute souvenir shopping near Swargadwar Market before catching your evening train or heading to Bhubaneswar Airport.
+
+## FAQs and Tips for Visiting Puri
+
+The best time to visit Puri is from October to February when coastal breezes are cool and skies remain clear; June and July bring the iconic Rath Yatra crowds along with monsoon rains.
+Non-Hindus are not permitted inside the main Jagannath Temple sanctum, and all visitors must dress modestly and deposit mobile phones, cameras, and leather items at the free cloakrooms outside the temple gates.
+Strong undercurrents and high waves are common along Puri Beach—swim only in designated zones patrolled by local *Nulia* lifeguards and avoid venturing deep into the water after dark.
+Auto-rickshaws and battery-operated e-rickshaws (*totos*) are best for getting around town, while hiring a private cab for the day works smoothly for covering Raghurajpur, Konark, and Chilika Lake.
+Carry small cash alongside UPI, especially for Chilika Lake boat fees, temple cloakrooms, beach snacks, and purchasing artwork directly from artisans in Raghurajpur.
 
 <div class="pa-carousel-widget" style="width:100%; height:480px; display:none;"
   data-link="https://photos.app.goo.gl/D3Np3zd87n9Nr4rR8"

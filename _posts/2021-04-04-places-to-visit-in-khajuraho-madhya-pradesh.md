@@ -26,13 +26,41 @@ Khajuraho is a small town located in the state of Madhya Pradesh, India. It is k
 
 Khajuraho is home to a number of other attractions, including the Khajuraho Dance Festival, the Khajuraho Wildlife Sanctuary, and the Khajuraho Museum. The town is also home to a number of other monuments, including the Lakshmana Temple, the Kandariya Mahadev Temple, and the Chausath Yogini Temple. The town is also home to a number of other attractions, such as the Raneh Falls, the Panna National Park, and the Ajaigarh Fort. The town is also home to a number of other activities, such as boating, bird watching, and trekking. The town is also home to a number of other festivals, such as the Maha Shivratri Festival and the Khajuraho Festival of Dance.
 
-<h2>Things to do in Khajuraho</h2>
+## Things to do in Khajuraho
 
 [The Khajuraho Group of Monuments](https://www.justwravel.com/) are a group of Hindu and Jain temples in Chhatarpur district, Madhya Pradesh, India, about 175 kilometres southeast of Jhansi. They are a UNESCO World Heritage Site. The temples are famous for their nagara-style architectural symbolism and their erotic sculptures.
 
 Most Khajuraho temples were built between 885 AD and 1050 AD by the Chandela dynasty. Historical records note that the Khajuraho temple site had 85 temples by the 12th century, spread over 20 square kilometers. Of these, only about 25 temples have survived, spread over six square kilometers. Of the surviving temples, the Kandariya Mahadeva Temple is decorated with a profusion of sculptures with intricate details, symbolism and expressiveness of ancient Indian art.
 
 When these monuments were built, the boys in the place lived in hermitages, by being brahmcharis (bachelor) until they attained manhood and these sculptures helped them to learn about the worldly role of 'householder'. The Khajuraho group of temples were built together but were dedicated to two religions, Hinduism and Jainism, suggesting a tradition of acceptance and respect for diverse religious views among Hindus and Jains in the region.
+
+## How to Reach Khajuraho
+
+By Air: Khajuraho Airport (HJR) is located just 4 km from the town center and connects Khajuraho with Delhi and Varanasi through regular domestic flights. Taxis and auto-rickshaws are easily available outside the terminal.
+By Train: Khajuraho Railway Station (KURJ) sits about 5 km from the main temple complex, with direct rail links to Delhi, Agra, Jhansi, Varanasi, and Bhopal. Jhansi Junction (around 175 km away) serves as an alternative major railhead for broader connections.
+By Road: Khajuraho is well-connected via National Highway 39 (NH-39) and state highways to Jhansi, Orchha, Satna, and Panna. Regular state and private buses as well as taxis run daily from neighboring cities across Madhya Pradesh and Uttar Pradesh.
+
+## 2-Day Itinerary for Khajuraho
+
+### Day 1: UNESCO Western, Eastern, and Southern Temple Groups
+
+Arrive in Khajuraho and begin early at the **Western Group of Temples**, the grandest UNESCO-protected enclosure in town. Spend the morning marveling at the soaring **Kandariya Mahadeva Temple**, the intricately carved **Lakshmana Temple**, **Vishwanatha Temple**, **Chitragupta Temple**, and **Devi Jagdambi Temple**. Hiring an ASI-certified guide or audio guide reveals the mythology and daily-life scenes woven into the Chandela stonework.
+In the afternoon, step into the nearby **Archaeological Museum** to view excavated sandstone sculptures, before heading to the **Eastern Group of Temples**, home to serene Jain shrines including the **Parsvanatha**, **Adinatha**, and **Shantinatha** temples alongside Hindu monuments such as **Vamana** and **Javari**.
+Later, visit the quieter **Southern Group**—**Dulhadev Temple** and **Chaturbhuj Temple**—and the ancient **Chausath Yogini Temple** overlooking Sib Sagar Lake. Return to the Western Group gardens at dusk for the atmospheric Sound and Light Show narrating the rise of the Chandela dynasty.
+
+### Day 2: Raneh Falls, Wildlife Safari, and Heritage Trails
+
+Start your morning with a scenic drive about 20 km northeast to **Raneh Falls** and the **Ken Gharial Sanctuary**, where the Ken River plunges through a dramatic volcanic canyon of multi-colored crystalline granite.
+In the afternoon, head into **Panna National Park** (around 25–30 km from Khajuraho) for a guided jeep safari across Vindhyan teak forests and Ken river valleys, or drive onward to explore the hilltop ruins of **Ajaigarh Fort**.
+Return to Khajuraho town in the evening to browse local stone-carving workshops and handicraft stalls, enjoy a relaxed Bundelkhandi meal at a garden restaurant, and soak in the peaceful village ambiance before your departure.
+
+## FAQs and Tips for Visiting Khajuraho
+
+The best time to visit is from October to March when daytime temperatures are cool and pleasant for exploring the open-air temple complexes; visiting in late February also lets you attend the celebrated **Khajuraho Dance Festival**.
+Western Group temple tickets are available online and at the entrance gate from sunrise to sunset, while most Eastern and Southern Group temples are free to enter.
+Wear comfortable slip-on shoes with thick socks—you must remove footwear before stepping onto temple plinths, and sandstone walkways warm up quickly under midday sun.
+Cycle-rickshaws, auto-rickshaws, and rented bicycles are the easiest and most economical ways to hop between the scattered Western, Eastern, and Southern temple clusters.
+UPI is widely accepted across hotels, cafes, and ticket counters in town, though carrying cash is useful for rickshaw rides, local guides, and excursions toward Raneh Falls and Panna.
 
 
 <div class="pa-carousel-widget" style="width:100%; height:480px; display:none;"

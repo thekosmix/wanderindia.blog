@@ -26,13 +26,44 @@ faq:
 
 Patna is the capital of the Indian state of Bihar and is located on the banks of the Ganges River. It is one of the oldest cities in India, with a history that dates back to the ancient Mauryan Empire. Patna is a major cultural, educational, and commercial hub in the region and is home to a number of important monuments, including the Patna Museum, Golghar, and the Patna Zoo. The city is also known for its vibrant street food culture, with a variety of local delicacies such as litti chokha, sattu, and paratha. Patna is also a popular destination for religious pilgrims, with several important Hindu and Buddhist temples located in the city. Patna is well-connected to other parts of India by air, rail, and road.
 
-<h2>Things to do in Patna</h2>
+## Things to do in Patna
 
 Patna is a bustling city with a rich cultural heritage. It is home to a number of important monuments, including the Patna Museum, Golghar, and the Patna Zoo. The city is also known for its vibrant street food culture, with a variety of local delicacies such as litti chokha, sattu, and paratha. Patna is also a popular destination for religious pilgrims, with several important Hindu and Buddhist temples located in the city. Patna is well-connected to other parts of India by air, rail, and road. The city is also home to a number of educational institutions, including the Patna University, which is one of the oldest universities in India. Patna is also home to a number of cultural events and festivals, including the Patna Mahotsav, which is held every year in the month of October.
 
 Capital city of Bihar, Patna is a land that is always bustling. This ancient city is sitting on the southern bank of the mighty Ganges river. Offering fine alchemy of ancient and contemporary worlds, Patna is a city that is filled to the brim with crowds. This town is certainly an acquired taste.
 
 Patna is often considered as just the transportation hub of the country. In reality, it’s a lot more than that. From strolling around a Buddhist Park to witnessing the glittering cityscapes, from embracing a sunset to getting educated about the astronomical sciences, there are plenty of things to do in Patna. Here is a list of all the hand-picked experiences that are a must-try in Bihar’s capital city.
+
+## How to Reach Patna
+
+By Air: Jay Prakash Narayan International Airport (PAT) is located right inside the city, around 6 km from Patna Junction, with regular direct flights from Delhi, Mumbai, Bengaluru, Kolkata, Hyderabad, and other major hubs.
+By Train: Patna Junction (PNBE) is one of eastern India's busiest railheads, situated just 1 km from the central business district. Rajendra Nagar Terminal and Danapur also handle long-distance express trains across the country.
+By Road: Patna is well-connected via NH-19, NH-22, and NH-30 to cities like Gaya, Rajgir, Varanasi, and Ranchi, while the iconic Mahatma Gandhi Setu and JP Setu link it across the Ganges to North Bihar. State buses, private cabs, auto-rickshaws, and e-rickshaws operate throughout the city.
+
+## 2-Day Itinerary for Patna
+
+### Day 1: Ancient Museums, Golghar, and Ganges Riverfront
+
+Arrive in Patna and start your morning at the world-class Bihar Museum on Bailey Road to explore curated galleries spanning the Mauryan, Gupta, and Pala dynasties, including the famous Didarganj Yakshi statue.
+Continue to the Indo-Saracenic Patna Museum nearby, home to regional antiquities and a sacred casket believed to hold the Buddha's ashes.
+In the afternoon, head toward Gandhi Maidan to climb the 145 spiral steps of the iconic beehive-shaped Golghar granary (built in 1786) for sweeping views of the Ganges and the city skyline.
+Walk through the serene Buddha Smriti Park opposite Patna Junction and visit the revered Mahavir Mandir next door.
+As dusk falls, unwind along the lively JP Ganga Path (Patna Marine Drive) and Gandhi Ghat to watch the evening Ganga Aarti or take a short riverboat ride.
+
+### Day 2: Takht Sri Patna Sahib, Mauryan Ruins, and Local Flavors
+
+Start early with a drive to Patna City to visit Takht Sri Patna Sahib, the birthplace of Guru Gobind Singh Ji and one of the Five Takhts of Sikhism, admiring its gleaming white marble architecture and peaceful langar hall.
+Nearby, explore the ancient archaeological park at Kumhrar—the excavated site of ancient Pataliputra's 80-pillared Mauryan hall—and the historic Agam Kuan well dating back to Emperor Ashoka's era.
+In the afternoon, enjoy a shaded walk through Sanjay Gandhi Biological Park (Patna Zoo) and catch an astronomy show at the Indira Gandhi Planetarium.
+Wrap up your trip with an authentic Bihari food trail around Boring Road or Maurya Lok Complex, sampling coal-roasted Litti Chokha, crisp Khaja, and Naivedyam sweets before your onward journey (or extend your trip with a nearby day excursion to Nalanda and Rajgir, roughly 90 km southeast).
+
+## FAQs and Tips for Visiting Patna
+
+The best time to visit Patna is between October and March when daytime temperatures are cool and comfortable for walking through outdoor ruins and riverfronts.
+Plan museum visits between Tuesday and Sunday, as major institutions like the Bihar Museum and Patna Museum remain closed on Mondays.
+When visiting Takht Sri Patna Sahib, dress modestly, remove your footwear outside, and cover your head inside the Gurudwara complex (scarves are available at the entrance).
+Traffic in Old Patna City around Ashok Rajpath can be dense, so start early for morning heritage visits and use app-based cabs or e-rickshaws for short hops.
+Carry some cash in addition to UPI for street-food stalls, riverfront boat rides, and local markets.
 
 <div class="pa-carousel-widget" style="width:100%; height:480px; display:none;"
   data-link="https://traveltriangle.com/blog/things-to-do-in-patna/"

@@ -30,6 +30,41 @@ The Light house of the island is one of the oldest and was constructed in 1885. 
 
 The climate of Minicoy is similar to the climatic conditions of Kerala. March to May is the hottest period of the year. The temperature ranges from 25C to 35C and humidity ranging from 70 -76 per cent for most of the year. The average rainfall received is 1600 mm a year. Monsoon prevails here from 15th May to 15th September. The monsoon period raises temperature to the mercury level between 27- 30 degrees. During the monsoon time, boats are not allowed outside the lagoon because of the violent sea. The presence of the reef maintains calm at the lagoon.
 
+## How to Reach Minicoy
+
+By Air: The nearest airport is Agatti Airport (AGX) on Agatti Island, located roughly 290 km north of Minicoy, with regular flights from Kochi. Onward connectivity from Agatti to Minicoy relies on scheduled inter-island passenger vessels or limited helicopter transfers subject to permits and weather.
+By Train: There is no rail network in Lakshadweep; the nearest major railway station is Ernakulam Junction Railway Station (ERS) in Kochi, 398 km away on the mainland, where travelers connect to ships or flights.
+By Sea: Passenger ships operated by SPORTS from Kochi port—most notably as part of the Coral Reef and Swaying Palm packages—are the primary way to reach Minicoy, taking about 14 to 20 hours across the Arabian Sea.
+By Road: Minicoy stretches 11 km along a narrow crescent lined with coconut groves and paved village roads, navigated easily by tour vans, auto-rickshaws, and bicycles.
+
+## 3-Day Itinerary for Minicoy
+
+### Day 1: Arrival, Western Lagoon Beach, and Water Adventures
+
+Arrive at Minicoy—the southernmost jewel of Lakshadweep—and settle into the beachfront tourist cottages or the island tourist home.
+Spend your afternoon along the vast 30.60 sq km western lagoon, where bathing huts and changing rooms line powdery white sands.
+Cool off with a swim in the sheltered turquoise shallows or hire a kayak, pedal boat, or sailboat to glide over crystal-clear coral beds as evening light settles across the reef.
+
+### Day 2: Historic 1885 Lighthouse, Tuna Factory, and Coconut Groves
+
+Set out in the morning on a scenic drive through dense coconut groves and winding island lanes to reach the iconic Minicoy Lighthouse, built by the British in 1885 near the southern tip overlooking the busy 9° Channel shipping route.
+Climb the historic tower for panoramic 360-degree vistas of the crescent-shaped atoll, crashing outer reef waves, and the deep blue sea.
+Afterward, visit the island's Tuna Canning Factory to see how Minicoy's celebrated *masmin* (smoked and dried tuna) and canned seafood are processed, followed by afternoon snorkeling or a boat ride toward tiny Viringili Island on the lagoon's southwestern side.
+
+### Day 3: Maldivian-Rooted Villages and Traditional Folk Heritage
+
+Dedicate your final morning to exploring Minicoy's colorful *Athiris* (traditional villages), whose painted lanes, Mahl language, and matrilineal customs highlight centuries-old cultural ties with the nearby Maldives.
+Stop by village boat sheds to admire intricately painted *Jahadhoni* racing boats, browse small local shops for coconut crafts, and—when part of organized tour groups—watch a lively performance of the traditional *Lava* dance before departing on your return vessel or transfer.
+
+## FAQs and Tips for Visiting Minicoy
+
+The best time to visit Minicoy is from October to May, when seas are calm for boating and snorkeling; during the monsoon (mid-May to mid-September), boats cannot venture outside the protective reef.
+All visitors require an approved Lakshadweep Entry Permit, typically arranged alongside ship berths and island stays through official SPORTS packages (Coral Reef or Swaying Palm).
+Wear modest attire when strolling through *Athiri* villages and respect local community norms; reserve swimwear for designated tourist beach areas, and note that alcohol is prohibited on the island.
+Pack comfortable walking shoes for climbing the 1885 lighthouse steps, plus water shoes, high-SPF reef-safe sunscreen, and a hat for the tropical sun.
+Carry ample cash in Indian Rupees, since ATMs are very limited and mobile signals or UPI payments (predominantly BSNL and Airtel) can drop intermittently.
+If traveling overnight from Kochi by passenger ship, keep motion-sickness medication handy for open-sea stretches along the 9° Channel.
+
 <div class="pa-carousel-widget" style="width:100%; height:480px; display:none;"
   data-link="https://lakshadweep.gov.in/islands/minicoy/"
   data-title="Minicoy, Lakshadweep"

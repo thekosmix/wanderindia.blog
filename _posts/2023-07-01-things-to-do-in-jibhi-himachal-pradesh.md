@@ -31,13 +31,54 @@ Jibhi is a popular destination for tourists who want to experience the beauty of
 3. Wildlife viewing: The area is home to a variety of wildlife, including deer, monkeys, and birds. You can go for a nature walk or bird watching to spot some of the local wildlife.
 4. Visiting temples: There are several temples in the area, including the Shringa Rishi Temple, the Balu Nag Temple, and the Raghupur Fort.
 
-<h2>Places to visit in Jibhi</h2>
+## Places to visit in Jibhi
 The best time to visit Jibhi is during the summer (June to September) or the spring (March to May). The weather is pleasant during these months, and there are plenty of things to do. Here are some additional details about the places to visit in Jibhi:
 
 1. Jibhi Waterfalls: The Jibhi Waterfalls are a series of waterfalls located in the Jibhi Valley. The tallest waterfall is about 100 meters (330 feet) high.
 2. Chehni Kothi: Chehni Kothi is a 40-meter (130-foot) high tower located in the Chehni Village. The tower was built in the 17th century, and offers stunning views of the surrounding mountains.
 3. Serolsar Lake: Serolsar Lake is a beautiful lake located at an altitude of 2,700 meters (8,900 feet) above sea level. The lake is surrounded by pine forests, and is a popular spot for hiking, camping, and fishing.
 4. Jalori Pass: Jalori Pass is a mountain pass located at an altitude of 3,050 meters (10,010 feet) above sea level. The pass connects the Kullu Valley with the Chamba Valley.
+
+## How to Reach Jibhi
+
+By Air: Bhuntar Airport (KUU) in Kullu is the nearest airport, situated about 50 km from Jibhi. From the airport, hire a cab or board a local bus via the Aut Tunnel and Banjar to reach Jibhi in around 1.5 to 2 hours.
+By Train: The closest major railway station is Chandigarh Railway Station (CDG), approximately 250 km away, connecting the region to Delhi and major Indian cities. From Chandigarh, continue by road via Mandi and Aut.
+By Road: Jibhi is well-connected by road along the Chandigarh–Manali highway (NH-3) up to Aut, where a scenic mountain route branches off through Banjar along the river valley. Overnight Volvo buses from Delhi and Chandigarh drop travelers at Aut Tunnel, from where local buses and taxis cover the remaining 28 km to Jibhi.
+
+## 4-Day Itinerary for Jibhi
+
+### Day 1: Jibhi Waterfall, Mini Thailand, and Riverside Cafes
+
+Arrive in Jibhi and check into a cozy wooden homestay or riverside cottage surrounded by towering deodar and cedar forests.
+Take an easy walk across rustic wooden bridges to Jibhi Waterfall, hidden inside a cool, fern-lined gorge where forest streams tumble over mossy rocks.
+In the afternoon, stroll down to the emerald freshwater pools locally nicknamed Mini Thailand (Kulhi Katandi) to dip your feet in crystal-clear Himalayan water.
+Spend your evening at a riverside cafe in Jibhi, enjoying hot Pahadi chai, wood-fired snacks, or freshly grilled local trout.
+
+### Day 2: Jalori Pass and Forest Trek to Serolsar Lake
+
+Set out early for the winding mountain drive up to Jalori Pass (about 12 km from Jibhi), taking in dramatic panoramic views of surrounding Himalayan ridges.
+From the pass, hike along a scenic 5-km forest trail shaded by oak and rhododendron trees to reach tranquil Serolsar Lake and its revered Budhi Nagin Temple.
+Pause for a warm bowl of rajma-chawal at a trailside dhaba before trekking back to Jalori Pass and returning to Jibhi by evening.
+
+### Day 3: Shringa Rishi Temple, Chehni Kothi, and Raghupur Fort
+
+After breakfast, drive toward Bagi village to visit the sacred Shringa Rishi Temple, dedicated to the revered sage of the Banjar Valley.
+Continue on foot through terraced apple orchards and pine slopes up to Chehni Kothi, an extraordinary 17th-century fortified watchtower built in traditional *Kath-Kuni* timber-and-stone architecture.
+In the afternoon, head back via Jalori Pass for the brisk ridge hike up to Raghupur Fort ruins, rewarded with sweeping 360-degree views of snow-dusted peaks and deep green valleys.
+
+### Day 4: Tirthan Valley Excursion and Departure
+
+Spend your final morning taking a short scenic drive into nearby Tirthan Valley (around 20 km away) near Gushaini, the peaceful gateway to the Great Himalayan National Park.
+Enjoy a gentle walk along the clear Tirthan River or a short hike up to Chhoie Waterfall before browsing Banjar market for local Pahadi honey and handwoven Kullu woolens ahead of your onward journey.
+
+## FAQs and Tips for Visiting Jibhi
+
+The best time to visit Jibhi is from March to June for pleasant spring-summer weather and from September to November for crisp autumn skies; late December to February brings heavy snowfall that can temporarily block Jalori Pass.
+Mountain roads beyond Aut and up to Jalori Pass are narrow and steep; opt for experienced local drivers in high-clearance vehicles or local Himachal Roadways buses rather than low-clearance cars during rain or snow.
+Wear sturdy, grippy trekking shoes for damp stone steps around Jibhi Waterfall, the climb to Chehni Kothi, and the forest trail to Serolsar Lake, and pack warm layers as evenings stay chilly year-round.
+Observe local temple etiquette by removing footwear before entering shrines like Shringa Rishi Temple and refraining from climbing or defacing historic wooden structures at Chehni Kothi.
+Carry sufficient cash alongside UPI, as there are no ATMs in Jibhi proper (the closest reliable ATMs are in Banjar, about 8 km away) and cellular data can weaken in deep valley stretches.
+Start treks to Serolsar Lake or Raghupur Fort early in the morning for the clearest mountain panoramas before afternoon mist rolls across the ridge.
 
 <div class="pa-carousel-widget" style="width:100%; height:480px; display:none;"
   data-link="https://www.justwravel.com/"

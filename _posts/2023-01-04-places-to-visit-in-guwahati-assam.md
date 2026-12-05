@@ -28,7 +28,7 @@ Guwahati is the largest city in the Indian state of Assam. It is located on the 
 
 Guwahati is a vibrant city with a rich cultural heritage. It is home to a number of tourist attractions, such as the Kamakhya Temple, the Umananda Temple, the Assam State Museum, and the Assam State Zoo. Additionally, the city is home to a number of shopping centers, such as the Fancy Bazaar, the Paltan Bazaar, and the Pan Bazaar. Additionally, the city is home to a number of parks and gardens, such as the Assam State Botanical Garden and the Assam State Zoo. Additionally, the city is home to a number of adventure activities, such as river rafting, trekking, and mountain biking. Guwahati is also home to a number of cultural attractions, such as the Assam State Museum, the Assam State Zoo, and the Assam State Library. Additionally, the city is home to a number of educational institutions, such as the Gauhati University and the Indian Institute of Technology Guwahati.
 
-<h2>Things to do in Guwahati</h2>
+## Things to do in Guwahati
 
 1. Sightseeing: Guwahati is home to a variety of attractions, including the Kamakhya Temple, the Assam State Museum, and the Umananda Temple.
 2. Shopping: Guwahati is home to a variety of shops and markets, making it a great place to shop for souvenirs and local goods.
@@ -36,6 +36,40 @@ Guwahati is a vibrant city with a rich cultural heritage. It is home to a number
 4. River Cruises: Guwahati is home to a variety of river cruises, making it a great way to explore the area.
 5. Wildlife Sanctuaries: Guwahati is home to a variety of wildlife sanctuaries, making it a great place to observe and learn about the local wildlife.
 
+## How to Reach Guwahati
+
+By Air: Lokpriya Gopinath Bordoloi International Airport (GAU) at Borjhar lies approximately 20 km west of central Guwahati, offering frequent direct flights to Delhi, Kolkata, Mumbai, Bengaluru, and other major Indian cities. Prepaid taxis, app-based cabs, and ASTC shuttle buses connect the terminal to the city.
+By Train: Guwahati Railway Station (GHY) in Paltan Bazaar is located just 2 km from the city center and serves as the primary rail hub for Northeast India, alongside Kamakhya Junction in the western suburbs. Express and Rajdhani trains link it directly with cities nationwide.
+By Road: Guwahati sits at the crossroads of NH-27 and NH-17, linking Assam seamlessly with Shillong (around 100 km away), Kaziranga, and neighboring northeastern states. State and private buses operate from the ISBT at Betkuchi and Paltan Bazaar, while city buses, auto-rickshaws, and ride-hailing cabs serve local routes.
+
+## 3-Day Itinerary for Guwahati
+
+### Day 1: Sacred Nilachal Hill, Peacock Island, and Brahmaputra Cruise
+
+Arrive in Guwahati and begin your morning at the revered **Kamakhya Temple** atop Nilachal Hill, one of the oldest and most significant Shakti Peethas in India, offering panoramic views over the city and river below.
+Head down to Kachari Ghat on the Brahmaputra riverfront and board a ferry—or ride the Guwahati–North Guwahati Ropeway—to **Umananda Temple**, perched on Peacock Island, celebrated as the smallest inhabited river island in the world.
+In the evening, step aboard a sunset **Brahmaputra River Cruise** near Fancy Bazaar or Uzan Bazaar to watch the sky turn amber over Saraighat while enjoying live Assamese folk music and dinner on the water.
+
+### Day 2: Museums, Botanical Walks, and Cultural Bazaars
+
+Start the day at the **Assam State Museum** beside Dighalipukhuri, where galleries showcase Ahom-era sculptures, ancient copper-plate inscriptions, traditional textiles, and tribal heritage.
+Take a leisurely walk around **Dighalipukhuri Park**, or visit the hillside **Navagraha Temple** and the **Assam State Zoo cum Botanical Garden**, known for its lush greenery and rescued regional wildlife.
+In the afternoon, visit **Srimanta Sankardev Kalakshetra** in Panjabari, a sprawling cultural complex dedicated to Assamese arts, traditional architecture, and Satriya heritage.
+Spend your evening browsing **Fancy Bazaar** and **Pan Bazaar** for authentic Assam tea, Muga and Eri silk *mekhela chador*, bamboo handicrafts, and bell-metal souvenirs.
+
+### Day 3: One-Horned Rhinos at Pobitora and Assamese Cuisine
+
+Set off early morning on a short drive east of the city (around 50 km) to **Pobitora Wildlife Sanctuary**, renowned for holding one of the highest densities of the endangered Indian one-horned rhinoceros. Enjoy a morning jeep safari across tall elephant grasslands and wetlands teeming with migratory birds.
+Alternatively, nature lovers staying closer to town can spend the morning birdwatching along **Deepor Beel**, a scenic Ramsar wetland on the southwestern outskirts, paired with a quiet visit to **Basistha Ashram**.
+Return to Guwahati for an authentic Assamese *thali*—featuring *khar*, sour *ou tenga* fish curry, and bamboo shoot delicacies—before picking up final treats at **Paltan Bazaar** ahead of your departure.
+
+## FAQs and Tips for Visiting Guwahati
+
+The best time to visit is from October to March, when dry, mild weather makes temple visits, river cruises, and wildlife safaris comfortable.
+Arrive at Kamakhya Temple early in the morning (ideally before 8:00 AM) to avoid long darshan queues; dress modestly and be prepared to remove footwear before entering temple precincts.
+Daytime ferry crossings to Umananda Island depend on Brahmaputra water levels and weather conditions; keep some flexibility during late monsoon or foggy winter mornings.
+If you plan a safari at Pobitora Wildlife Sanctuary, verify seasonal opening dates in advance, as the sanctuary generally closes between May and October.
+UPI and cards are widely accepted across Guwahati's hotels, restaurants, and markets, though carrying small cash notes is useful for ferry tickets, temple offerings, and roadside tea stalls.
 
 <div class="pa-carousel-widget" style="width:100%; height:480px; display:none;"
   data-link="https://www.justwravel.com/"

@@ -29,11 +29,57 @@ You can rent a scooty over there and stroll all day long and then return to part
 
 Bali is an Indonesian island located in the westernmost part of the Lesser Sunda Islands. It is known for its stunning beaches, lush green landscapes, and vibrant culture. Bali is home to a number of temples, including the iconic Uluwatu Temple and the Besakih Temple. Bali is also home to a number of stunning waterfalls, such as the Tegenungan Waterfall and the Gitgit Waterfall. Bali is also home to a number of cultural events, such as the Bali Arts Festival and the Bali Kite Festival. Bali is also home to a number of shopping malls, restaurants, and hotels.
 
-<h2>Places to visit in Bali</h2>
+## Places to visit in Bali
 
 Bali is known for its stunning beaches, such as Kuta Beach, Sanur Beach, and Nusa Dua Beach. Bali is also home to a number of stunning waterfalls, such as the Tegenungan Waterfall and the Gitgit Waterfall. Bali is also home to a number of cultural events, such as the Bali Arts Festival and the Bali Kite Festival. Bali is also home to a number of shopping malls, restaurants, and hotels. Bali is also home to a number of temples, such as the Uluwatu Temple and the Besakih Temple. Bali is also home to a number of stunning landscapes, such as the Ubud Rice Terraces and the Tanah Lot Temple.
 
 Bali is also home to a number of stunning landscapes, such as the Ubud Rice Terraces and the Tanah Lot Temple. Bali is also known for its vibrant nightlife, with a number of bars, clubs, and live music venues. Bali is also home to a number of wildlife sanctuaries, such as the Bali Bird Park and the Bali Safari & Marine Park. Bali is also home to a number of stunning beaches, such as Kuta Beach, Sanur Beach, and Nusa Dua Beach. Bali is also home to a number of cultural attractions, such as the Bali Museum and the Bali Cultural Centre.
+
+## How to Reach Bali
+
+By Air: Ngurah Rai International Airport (DPS) in Denpasar lies 13 km south of Denpasar city center (and right next to Kuta and Tuban), receiving frequent international and domestic flights from India, Singapore, Kuala Lumpur, Jakarta, and Australia.
+By Train: None—Bali has no passenger railway network. Visitors travel across the island by rented scooters, private cars with local drivers, or ride-hailing apps like Grab and Gojek.
+By Road: From mainland Java, intercity buses and private vehicles cross via Ketapang Port in Banyuwangi using the 24-hour ferry to Gilimanuk Port in western Bali, continuing east along Bali's coastal highways to Denpasar and South Bali.
+By Sea: Aside from the Java–Bali Strait ferry at Gilimanuk, fast boats operate daily from Sanur and Padangbai harbors to neighboring islands including Nusa Penida, Nusa Lembongan, and the Gili Islands.
+
+## 7-Day Itinerary for Bali
+
+### Day 1: Arrival, Kuta Beach Sunset, and Nightlife
+
+Arrive at Ngurah Rai International Airport and check into your stay in Kuta or Seminyak. Spend the late afternoon unwinding along **Kuta Beach**, watching surfers ride golden Indian Ocean swells at sunset, before heading to Jalan Legian for bustling beach bars, live music, and lively nightlife venues like Sky Garden.
+
+### Day 2: Nusa Dua Water Sports and Uluwatu Cliffside Sunset
+
+Begin your morning on the calm turquoise shores of **Nusa Dua Beach** and Tanjung Benoa, Bali's hub for water sports such as parasailing, jet skiing, and snorkeling. Later, drive southwest to the Bukit Peninsula to explore **Uluwatu Temple (Pura Luhur Uluwatu)** perched high atop a dramatic ocean cliff, and stay for the hypnotic Kecak Fire Dance as the sun dips below the horizon.
+
+### Day 3: Tanah Lot Sea Temple and West Coast Cafes
+
+Set out on your rented scooter or with a driver to **Tanah Lot Temple**, an iconic sea shrine sitting atop a wave-lashed rock formation off Bali's southwest coast. Afterward, linger along the relaxed beaches and oceanfront cafes of Canggu and Seminyak for sunset views and fresh seafood.
+
+### Day 4: Ubud Culture, Rice Terraces, and Tegenungan Waterfall
+
+Head inland to **Ubud**, the island's lush artistic and spiritual heart. Stop by the **Bali Bird Park** or stroll through the **Sacred Monkey Forest Sanctuary** and Ubud Art Market before marveling at the emerald-green **Tegallalang Rice Terraces (Ubud Rice Terraces)**. In the afternoon, cool down amidst the misty jungle surroundings of **Tegenungan Waterfall**.
+
+### Day 5: Kintamani Volcano Views, Besakih Temple, and Wildlife
+
+Drive into Bali's central highlands to **Kintamani** for sweeping panoramic views of Mount Batur and its crater lake. Continue along the slopes of Mount Agung to visit **Besakih Temple (Pura Besakih)**, Bali's grandest "Mother Temple" complex, and stop by **Bali Safari & Marine Park** in Gianyar on your way back south.
+
+### Day 6: Northern Highlands and Gitgit Waterfall
+
+Take a scenic day trip into North Bali, pausing at the lakeside **Ulun Danu Beratan Temple** in Bedugul before descending through tropical clove and coffee plantations to **Gitgit Waterfall** near Singaraja, one of the island's tallest and most picturesque cascades.
+
+### Day 7: Sanur Sunrise, Denpasar Heritage, and Departure
+
+Catch a peaceful sunrise along the paved beachfront boardwalk of **Sanur Beach**, a quieter contrast to Kuta's waves. Before heading to the airport, delve into local history and heritage at the **Bali Museum** and the **Bali Cultural Centre** in Denpasar, picking up handcrafted souvenirs and Balinese coffee along the way.
+
+## FAQs and Tips for Visiting Bali
+
+The best time to visit Bali is from April to October during the dry season, when sunny skies and low humidity make beaches, waterfalls, and mountain drives most enjoyable.
+Indian and many international visitors require a 30-day Visa on Arrival (VoA), available either at Ngurah Rai Airport or online beforehand as an e-VoA; carry the required fee and check current Bali tourist levy rules before flying.
+Renting a scooter is cheap and flexible for solo travelers and couples (carry an International Driving Permit and always wear a helmet), while hiring a private car with a local driver is safer and far more comfortable for longer trips to Ubud, Besakih, and North Bali.
+When entering Hindu temples, both men and women must wear a sarong and waist sash covering shoulders and knees; most temples provide or rent these at the gate.
+Keep Indonesian Rupiah (IDR) cash handy for temple entry fees, waterfall tickets, local *warungs*, and parking, even though cards and digital wallets are accepted at resorts and larger restaurants.
+Hold tightly onto sunglasses, hats, and phones around monkeys at Uluwatu and Ubud Monkey Forest, tread carefully around daily *canang sari* sidewalk offerings, and stick to bottled or filtered water.
 
 
 <div class="pa-carousel-widget" style="width:100%; height:480px; display:none;"

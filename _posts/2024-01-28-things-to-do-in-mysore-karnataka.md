@@ -26,24 +26,60 @@ faq:
 ---
 Mysuru, also known as Mysore, is the second most populous city in the southern Indian state of Karnataka. It is famous for its heritage structures, palaces, and its culture, and has been called the "City of Palaces", the "Heritage City", and the "Cultural Capital of Karnataka". It is also one of the cleanest cities in India.
 
-<h3>Immerse yourself in history and architecture:</h3>
+## Things to do in Mysuru
+
+### Immerse yourself in history and architecture:
 
 1. Mysore Palace: This opulent palace is the centerpiece of Mysore and a major tourist attraction. It is a magnificent blend of Hindu, Islamic, Gothic, and Rajput architectural styles. The palace is adorned with intricate carvings, beautiful paintings, and stunning stained glass windows. During the Dasara festival, the palace is illuminated with over 100,000 light bulbs, creating a breathtaking spectacle.
 2. Somnathpur Temple: This 13th-century Hoysala temple is a UNESCO World Heritage Site. It is known for its exquisite carvings and sculptures, which depict scenes from Hindu mythology.
 3. Jaganmohan Palace: This 19th-century palace is now an art gallery that houses a collection of paintings, sculptures, and artifacts.
 4. Railway Museum: This museum is a great place to learn about the history of railways in India. It houses a collection of locomotives, carriages, and railway memorabilia.
 
-<h3>Explore nature:</h3>
+### Explore nature:
 
 1. Brindavan Gardens: These beautiful gardens are located on the banks of the Kaveri River. They are famous for their musical fountains, flower shows, and illuminated walkways.
 2. Karanji Lake: This is a scenic lake located in the heart of the city. It is a great place to go for a boat ride or simply relax and enjoy the scenery.
 3. Shivanasamudra Falls: These waterfalls are located about 80 km from Mysore. They are one of the biggest waterfalls in India and offer a spectacular view.
 
-<h3>Have fun with family and friends:</h3>
+### Have fun with family and friends:
 
 1. Sri Chamarajendra Zoological Gardens: Also known as Mysuru Zoo, this is one of the oldest zoos in India, established in 1892. It houses a wide variety of animals and birds, including lions, tigers, elephants, and giraffes. This is the only zoo in India to host Gorillas as they are not native to India.
 2. GRS Fantasy Park: This amusement park is a great place to have fun with family and friends. It has a variety of rides, games, and shows.
 3. Lokaranjan Aqua World Underwater Zoo: Lokaranjan Aqua World in Mysore stands as the ultimate destination for tourists, offering an unrivaled pinnacle of aquatic exploration. As the city’s premier attraction, the Underwater Zoo features a diverse showcase of rare marine species, including exotic fish, sea turtles, sharks, and rays—all poised to captivate tourists of all ages. To enhance this destination, India’s longest underwater tunnel takes center stage—an engineering marvel that provides an extraordinary, up-close encounter with marine life in their natural habitats. Positioned as Mysore’s ultimate adventure, Lokaranjan Aqua World seamlessly blends entertainment and education, making it a must-visit locale for tourists seeking an unforgettable and immersive experience in the heart of the city.
+
+## How to Reach Mysuru
+
+By Air: Mysore Airport, Mysuru (MYQ) is located 12 km south of the city center with regional flight connectivity. For wider domestic and international routes, Kempegowda International Airport in Bengaluru is about 170 km away via the expressway.
+By Train: Mysuru Junction Railway Station (MYS), just 2 km from the city center, is a major rail terminal served by frequent trains including the Vande Bharat and Shatabdi Express from Bengaluru and Chennai.
+By Road: Mysuru connects effortlessly to Bengaluru (~145 km, 2.5 to 3 hours) via the 10-lane Bengaluru–Mysuru Expressway (NH-275), as well as to Coorg, Wayanad, and Ooty via scenic state and national highways. Frequent KSRTC Airavat and Volvo buses run throughout the day.
+
+## 3-Day Itinerary for Mysuru
+
+### Day 1: Royal Heritage and Chamundi Hills
+
+Arrive in Mysuru and begin your morning at the iconic **Mysore Palace (Amba Vilas)**, strolling through its ornate Durbar Hall, Kalyana Mantapa, and museum galleries filled with Wodeyar royal heirlooms.
+Afterwards, walk or take a short ride to the **Jaganmohan Palace Art Gallery** to admire classic works by Raja Ravi Varma, followed by a sensory stroll through the spice, flower, and sandalwood stalls of **Devaraja Market**.
+In the late afternoon, ascend **Chamundi Hills** to visit the ancient **Chamundeshwari Temple** and the monolithic **Nandi statue** overlooking the city skyline. If visiting on a Sunday, public holiday, or during Dasara, return to Mysore Palace at 7:00 PM to see its facade lit by nearly 100,000 bulbs.
+
+### Day 2: Wildlife, Lakes, and Musical Fountains
+
+Start early at the **Sri Chamarajendra Zoological Gardens (Mysuru Zoo)** when the animals are most active, then head next door to **Karanji Lake** for a tranquil boat ride, walk-through aviary, and butterfly park.
+In the afternoon, visit the neo-Gothic **St. Philomena's Cathedral** and the **Railway Museum** to inspect vintage royal carriages, or spend time with family at **Lokaranjan Aqua World Underwater Zoo** or **GRS Fantasy Park**.
+As dusk falls, drive 20 km northwest to **Brindavan Gardens** below the Krishna Raja Sagara (KRS) Dam for illuminated terrace walks and the evening musical fountain show.
+
+### Day 3: Hoysala Stonework at Somnathpur and Shivanasamudra Falls
+
+Set out on a morning excursion east to **Somnathpur** (~35 km) to admire the 13th-century UNESCO-listed **Chennakesava Temple**, celebrated for its star-shaped platform and finely carved friezes.
+Continue onward (~80 km from Mysuru) to **Shivanasamudra Falls**, where the Kaveri River splits around an island into the roaring Gaganachukki and Bharachukki cascades.
+Return to Mysuru by evening to shop for authentic GI-tagged Mysore silk sarees, sandalwood carvings, and a box of hot *Mysore Pak* before wrapping up your trip.
+
+## FAQs and Tips for Visiting Mysuru
+
+The best time to visit Mysuru is from **October to March**, when days are mild and comfortable for walking palace grounds; visiting during September or October lets you experience the world-famous 10-day **Mysuru Dasara** celebrations.
+Mysore Palace is illuminated only on Sundays and public holidays from 7:00 PM to 7:45 PM (and nightly during Dasara), so plan your dates accordingly if you want to see the lights.
+Auto-rickshaws, app-based cabs, KSRTC city buses, and Mysuru's public bicycle-sharing docks (*Trin Trin*) make getting around central landmarks easy and affordable.
+Modest attire is recommended at Chamundeshwari Temple and Somnathpur, and footwear must be removed before entering palace interiors and temple sanctums.
+Both cash and UPI are widely accepted across Mysuru; for genuine Mysore silk and sandalwood products, prefer government-run KSIC and Cauvery Handicrafts emporiums.
 
 
 <div class="pa-carousel-widget" style="width:100%; height:480px; display:none;"

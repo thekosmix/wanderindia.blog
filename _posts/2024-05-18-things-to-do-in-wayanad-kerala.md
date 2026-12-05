@@ -24,7 +24,7 @@ faq:
 ---
 Wayanad is a hill station and wildlife sanctuary in Kerala, India, known for its lush greenery, waterfalls, and rich biodiversity.
 
-<h2>Things to do in Wayanad</h2>
+## Things to do in Wayanad
 
 1. Spot wildlife at Wayanad Wildlife Sanctuary: This 344 sq km sanctuary is home to tigers, elephants, leopards, gaur, and a diverse variety of birds like hornbills and woodpeckers. You can go on elephant rides, jeep safaris, or guided treks to spot these magnificent creatures.
 2. Trek through lush forests: Wayanad offers scenic treks through its verdant forests. Chembra Peak, the highest peak in Wayanad, offers a challenging trek with beautiful views of the surrounding hills. Edakkal Caves, with prehistoric carvings, can be reached through a short trek.
@@ -32,7 +32,7 @@ Wayanad is a hill station and wildlife sanctuary in Kerala, India, known for its
 4. Relax on plantations: Wayanad is known for its spice and coffee plantations. You can learn about the process of growing and harvesting spices like cardamom, pepper, and clove. Many plantations offer stays amidst scenic greenery, perfect for a relaxing getaway.
 5. Experience tribal culture: The tribal people of Wayanad have a rich culture and heritage. Visit museums like the Tribal Museum in Ambalavayal to learn about their way of life. You can also witness their traditional art forms like dance and music performances.
 
-<h2>Places to visit near Wayanad</h2>
+## Places to visit near Wayanad
 
 1. Banasura Sagar Dam: This second-largest earthen dam in Asia is a sight to behold. Enjoy the scenic boat rides on the reservoir or take a stroll along the dam, surrounded by lush greenery.
 2. Kuruva Island: This serene island on the Kabini River is accessible only by boat. Explore the island's rich vegetation, spot birds, or simply relax amidst the tranquility of nature.
@@ -40,6 +40,40 @@ Wayanad is a hill station and wildlife sanctuary in Kerala, India, known for its
 4. Soochipara Falls, also known as Sentinel Rock Waterfalls: This 200-meter cascading waterfall offers breathtaking views. Take a dip in the pool below the falls or enjoy a ropeway ride for a panoramic view.
 5. Meenmutty Waterfalls: For the truly adventurous, Meenmutty Falls is a three-tiered waterfall accessible only by a challenging trek through dense forests. The reward is a refreshing dip in the pool at the bottom of the falls and stunning views of the surrounding valleys.
 6. Muthanga Wildlife Sanctuary: This wildlife sanctuary is part of the Nilgiri Biosphere Reserve and is known for its diverse population of elephants, tigers, and birds. Jeep safaris are a great way to explore the sanctuary and spot wildlife in their natural habitat.
+
+## How to Reach Wayanad
+
+By Air: Calicut International Airport, Kozhikode (CCJ) is the nearest airport, about 90 km southwest of Wayanad (a 2.5 to 3-hour drive up the Thamarassery Ghat pass). Kannur International Airport (CNN), roughly 110 km away, is another convenient gateway.
+By Train: Kozhikode Railway Station (CLT), located 85 km away, is the nearest major railhead with extensive connections across Kerala and major Indian cities. Taxis and KSRTC buses operate regularly from Kozhikode to Kalpetta and Sulthan Bathery.
+By Road: Wayanad is not directly connected by rail and is accessed by road via NH-766 linking Kozhikode to Mysuru through Kalpetta and Sulthan Bathery. The scenic drive winds through the nine hairpin bends of the Thamarassery Churam ghat road and forest corridors.
+
+## 3-Day Itinerary for Wayanad
+
+### Day 1: Pookode Lake, Plantations, and Banasura Sagar Dam
+
+Arrive in Wayanad via the misty Thamarassery Ghat, pausing briefly at **Lakkidi Viewpoint** before visiting **Pookode Lake**, a serene freshwater lake surrounded by evergreen hills where you can enjoy pedal boating and birdwatching.
+Check into your resort or plantation stay near Vythiri or Kalpetta and spend the early afternoon walking through fragrant cardamom, pepper, and coffee estates.
+Later, drive to **Banasura Sagar Dam**, Asia's second-largest earthen dam, to walk along the reservoir embankment, take a speedboat ride across the island-studded waters, and enjoy sunset views over the Banasura hills.
+
+### Day 2: Chembra Peak, Waterfalls, and Edakkal Caves
+
+Start early near Meppadi for the guided trek up **Chembra Peak**, the highest point in Wayanad, passing through misty grasslands to the iconic heart-shaped lake (*Hridaya Saras*).
+After descending, refresh yourself at nearby **Soochipara Falls (Sentinel Rock Waterfalls)** or **Kanthanpara Falls** amidst tea plantations.
+In the afternoon, head to **Edakkal Caves** in the Ambukuthi Hills to climb up to its ancient Stone Age rock engravings, and stop at the **Wayanad Heritage Museum (Tribal Museum)** in Ambalavayal to learn about the region's indigenous communities.
+
+### Day 3: Wayanad Wildlife Sanctuary and Kuruva Island
+
+Set out at dawn for an early-morning Forest Department jeep safari in **Wayanad Wildlife Sanctuary (Muthanga)** near Sulthan Bathery, part of the Nilgiri Biosphere Reserve, to spot wild elephants, spotted deer, gaur, and forest birds.
+From there, continue north to **Kuruva Island** on the Kabini River for bamboo raft crossings and shaded forest trails, or opt for a guided trek to the dramatic three-tiered **Meenmutty Waterfalls** before heading back down the hills.
+
+## FAQs and Tips for Visiting Wayanad
+
+The best time to visit Wayanad is from **October to March**, when crisp, pleasant weather makes trekking, wildlife safaris, and waterfall visits comfortable; during peak monsoon (June–September), attractions like Chembra Peak and Kuruva Island often close temporarily for safety.
+Daily visitor entry caps apply at Chembra Peak, Kuruva Island, Edakkal Caves, and Muthanga Wildlife Sanctuary—arrive early at Forest Department ticket counters, especially on weekends.
+Because Wayanad's sights are spread across Vythiri, Kalpetta, Meppadi, and Sulthan Bathery, hiring a dedicated cab or driving your own car is much easier than relying on local buses.
+Pack sturdy, high-grip trekking shoes, light rain gear, and leech socks during or just after the monsoon, as forest trails and waterfall rocks can be slippery.
+Plastic is strictly restricted inside eco-tourism zones; carry reusable water bottles and keep cash handy alongside UPI, as mobile signal drops near forest reserves and mountain passes.
+
 
 <div class="pa-carousel-widget" style="width:100%; height:480px; display:none;"
   data-link="https://www.thrillophilia.com/cities/wayanad/things-to-do"

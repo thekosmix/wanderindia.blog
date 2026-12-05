@@ -36,13 +36,57 @@ Although the temperature drops below - 30 degrees and heavy snow makes it almost
 
 It’s no secret that the best route for Spiti valley in winter is via Shimla because the route stays open throughout the year and only closes if there is heavy snowfall. Apart from that, you get to glimpse at the beautiful valleys and meadows en-route while driving on the Hindustan-Tibet highway which is an amazing experience on its own. Not to mention that the gradual ascend towards the higher altitude through this road makes your body adapt to the conditions easily and with comfort. 
 
-<h2>Places to visit in Spiti Valley</h2>
+## Places to visit in Spiti Valley
 
 1. Key Monastery: Located in the Spiti Valley, the Key Monastery is one of the oldest and most important monasteries in the region.
 2. Dhankar Monastery: Located in the Dhankar village, this monastery is perched atop a hill and offers stunning views of the valley.
 3. Kunzum Pass: This high-altitude mountain pass is a popular destination for trekkers and offers breathtaking views of the Himalayas.
 4. Chandratal Lake: This beautiful lake is located in the Spiti Valley and is a popular destination for camping and trekking.
-4. Pin Valley National Park: This national park is home to a variety of wildlife and is a great place to explore the natural beauty of the region.
+5. Pin Valley National Park: This national park is home to a variety of wildlife and is a great place to explore the natural beauty of the region.
+
+## How to Reach Spiti Valley
+
+By Air: Kullu–Manali Airport at Bhuntar (230 km from Kaza via the Rohtang/Atal Tunnel–Kunzum Pass summer route) is the closest airport, while Shimla Airport at Jubbarhatti and Chandigarh International Airport serve travelers entering via the all-weather Kinnaur–Spiti highway.
+By Train: The nearest railhead on the Hindustan–Tibet approach is Shimla Railway Station (300 km from the lower Spiti gateway), linked to Kalka by the narrow-gauge heritage railway. Chandigarh and Kalka are the closest broad-gauge hubs.
+By Road: Two epic routes lead into Spiti. The **Shimla–Reckong Peo–Nako–Kaza** highway (NH-5 and NH-505) remains open nearly all year and allows gradual acclimatization. The **Manali–Atal Tunnel–Kunzum Pass–Kaza** route is a shorter, dramatic summer drive open only from roughly June to October when high passes are clear of snow.
+
+## 7-Day Itinerary for Spiti Valley
+
+### Day 1: Shimla to Kinnaur Along the Hindustan–Tibet Highway
+
+Begin your ascent from Shimla along NH-5 through Narkanda and Rampur Bushahr, following the roaring Sutlej River into the dramatic rock-cut cliffs of Kinnaur. Overnight in Sangla, Kalpa, or Reckong Peo to rest and begin gradual altitude acclimatization.
+
+### Day 2: Kinnaur to Tabo via Nako and Gue Monastery
+
+Drive past the Khab confluence where the Spiti River meets the Sutlej, climbing the winding Ka Loops to pause at **Nako Lake** and Nako Monastery. Cross the Sumdo checkpost into Spiti Valley and detour to **Gue Village** to see the naturally preserved 500-year-old Buddhist monk mummy before reaching **Tabo** by evening.
+
+### Day 3: Tabo Monastery, Dhankar Monastery, and Pin Valley
+
+Start the morning inside **Tabo Monastery** (founded in 996 CE), renowned as the "Ajanta of the Himalayas" for its ancient mud walls and frescoes. Continue to **Dhankar Monastery**, clinging precariously to a 1,000-foot cliff above the confluence of the Spiti and Pin rivers, and hike to Dhankar Lake if weather permits. In the afternoon, turn into **Pin Valley National Park** to visit Kungri Monastery and Mudh Village before checking into **Kaza**, Spiti's lively headquarters.
+
+### Day 4: Key Monastery, Kibber, and Chicham Bridge
+
+Explore the iconic thousand-year-old **Key Monastery**, its whitewashed prayer halls stacked across a conical hilltop overlooking the Spiti River. Drive upward to **Kibber** (4,270 m), one of the highest motorable villages and a famed winter snow-leopard habitat, and cross the dizzying **Chicham Bridge**, suspended 1,000 feet above the Samba Lamba gorge.
+
+### Day 5: World's Highest Villages — Hikkim, Komic, and Langza
+
+Spend a full day touring the high-altitude plateau above Kaza. Post a souvenir card from **Hikkim** (home to the world's highest post office at 4,440 m), visit the snow-draped Tangyud Monastery in **Komic**, and conclude at **Langza**, famous for its towering golden Buddha statue facing Chau Chau Kang Nilda peak and ancient marine fossils embedded in the hillsides.
+
+### Day 6: Kunzum Pass and Chandratal Lake (or Winter Valley Trails)
+
+From **late May to October**, drive via Losar across the prayer-flag-draped **Kunzum Pass** (4,551 m) and descend to the crescent-shaped **Chandratal Lake** ("Moon Lake") for lakeside walks and high-altitude camping. During **winter (January to March)**, when Kunzum Pass and Chandratal are snowbound, spend this day on snow-covered trails around Tabo, Lhalung Monastery, and frozen waterfalls near Kaza.
+
+### Day 7: Return Journey to Manali or Shimla
+
+In summer, exit Spiti from Chandratal via Batal and Gramphu through the Atal Tunnel toward Manali and Bhuntar Airport. In winter or shoulder months, retrace the reliable Hindustan–Tibet Highway back down through Reckong Peo and Rampur toward Shimla.
+
+## FAQs and Tips for Visiting Spiti Valley
+
+Choose your season carefully: **May to October** opens the full Manali–Chandratal–Kaza circuit with pleasant daytime temperatures, while **January to March** offers the raw "Winter Spiti" snow experience accessible only via Shimla.
+Foreign nationals must obtain an **Inner Line Permit (ILP)** from Shimla, Reckong Peo, or Kaza before entering restricted stretches; Indian tourists only need a valid government photo ID.
+Acclimatize gradually by entering via Shimla rather than rushing up from Manali in a single day, stay hydrated, and carry basic altitude medication after consulting your doctor.
+In winter, temperatures plunge between **-10°C and -30°C**—pack heavy down jackets, thermal base layers, insulated waterproof boots, fleece gloves, and sunglasses to guard against snow glare.
+Carry plenty of cash from Shimla or Rampur, as the lone ATM in Kaza often runs dry and digital payments fail when mobile towers go down (BSNL and Jio offer the widest coverage in Kaza and Tabo).
 
 
 <div class="pa-carousel-widget" style="width:100%; height:480px; display:none;"

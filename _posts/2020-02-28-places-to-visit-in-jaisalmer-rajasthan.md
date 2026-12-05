@@ -30,11 +30,61 @@ Jaisalmer is also known as the golden city and the name justifies the places per
 
 There are a ton of places to visit in Jaisalmer such as Jaisalmer Fort, Patwon ki Haveli Patwa Haveli, Gadisar Lake, Salman Singh ki Haveli, and much more. The best time to visit Jaisalmer is during the months of November to March when the winter season hits up the city and you can feel a cool vibe throughout the desert influenced area.
 
-<h2>Things to do in Jaisalmer</h2>
+## Things to do in Jaisalmer
 
 Jaisalmer is a city in the Indian state of Rajasthan. It is known for its rich cultural heritage and is home to a number of historical monuments, such as the Jaisalmer Fort, the Patwon Ki Haveli, and the Salim Singh Ki Haveli. Additionally, the city is home to a number of parks and gardens, such as the Gadsisar Lake and the Desert National Park. Jaisalmer is also home to a number of educational institutions, such as the Government Polytechnic College and the Government Engineering College. Additionally, the city is home to a number of religious sites, such as the Jain Temple and the Bada Bagh. Additionally, the city is home to a number of shopping centers, such as the Sadar Bazaar and the Manak Chowk.
 
 Jaisalmer is home to a number of tourist attractions, such as the Jaisalmer Fort, the Patwon Ki Haveli, the Salim Singh Ki Haveli, the Gadsisar Lake, the Desert National Park, the Jain Temple, the Bada Bagh, and the Government Polytechnic College. Additionally, the city is home to a number of parks and gardens, such as the Akal Wood Fossil Park and the Desert Culture Centre & Museum. Additionally, the city is home to a number of religious sites, such as the Lodurva Jain Temple and the Tanot Mata Temple. Additionally, the city is home to a number of shopping centers, such as the Sadar Bazaar and the Manak Chowk.
+
+## How to Reach Jaisalmer
+
+By Air: Jaisalmer Airport, Jaisalmer (13 km) operates seasonal direct flights (typically from October to March) linking the Golden City with Delhi, Mumbai, Jaipur, and Ahmedabad. Outside peak season, Jodhpur Airport (around 285 km) serves as the nearest year-round major airport.
+
+By Train: Jaisalmer Railway Station (2 km) sits close to the city center and connects directly via overnight and express trains to Jodhpur, Jaipur, Delhi, and Bikaner. Auto-rickshaws and hotel pickups are readily available outside the station.
+
+By Road: Jaisalmer is connected across the Thar Desert by well-paved highways (NH 11 and NH 125) from Jodhpur (285 km), Bikaner (330 km), and Barmer (155 km). RSRTC deluxe buses, private overnight sleepers, and hired cars operate daily into town.
+
+## 3-Day Itinerary for Jaisalmer
+
+### Day 1: Jaisalmer Fort, Jain Temples, and Gadisar Lake
+
+Arrive in Jaisalmer and settle into a yellow-sandstone heritage guesthouse either inside the living fort or in the old quarters nearby.
+
+Begin your exploration inside **Jaisalmer Fort (Sonar Quila)**, walking through its massive gateways to the **Maharaja's Palace** for sweeping rooftop views over the desert city. Continue along the winding fort lanes to the **12th-to-15th-century Jain Temples**, celebrated for their intricate yellow sandstone carvings.
+
+In the afternoon, browse **Manak Chowk** and **Sadar Bazaar** just outside the fort ramparts for mirror-work textiles, leather goods, and local handicrafts.
+
+Head to **Gadisar Lake** before sunset to admire the carved sandstone *chhatris* (cenotaphs) and ghats reflected in the calm water as the fort glows golden in the evening light.
+
+### Day 2: Ornate Havelis and Sam Sand Dunes Desert Safari
+
+Spend the morning admiring Jaisalmer's famed merchant havelis: start at the five-mansion complex of **Patwon Ki Haveli** with its delicate stone latticework and murals, then visit **Salim Singh Ki Haveli** (distinctive for its arched peacock roof) and **Nathmal Ki Haveli**. Stop by the **Desert Culture Centre & Museum** to view folk instruments, traditional attire, and desert artifacts.
+
+In the afternoon, drive west toward the Thar Desert (about 40 km), pausing at the eerie ruins of **Kuldhara** village before reaching the **Sam Sand Dunes** (or the quieter dunes at Khuri).
+
+Enjoy a sunset **camel safari** or **4x4 jeep dune bashing** over the sweeping sand ridges, followed by Rajasthani Kalbeliya folk dance, live music around a bonfire, and dinner under the stars at a desert camp.
+
+### Day 3: Bada Bagh, Lodurva, and Desert Heritage
+
+Catch an early desert sunrise over the dunes before driving back toward the city.
+
+Visit **Bada Bagh**, a peaceful complex of royal cenotaphs overlooking a desert oasis, and continue to the ancient **Lodurva Jain Temple** (16 km northwest of town) to see its finely sculpted entrance arch and sacred *kalpavriksha* tree.
+
+In the afternoon, choose between exploring the **Akal Wood Fossil Park** (17 km southeast) with its 180-million-year-old petrified tree trunks or spotting desert wildlife on the fringes of **Desert National Park** (travelers with an extra day can also make the longer border excursion to **Tanot Mata Temple**).
+
+Savor a final rooftop meal overlooking Jaisalmer Fort before departing.
+
+## FAQs and Tips for Visiting Jaisalmer
+
+The best time to visit Jaisalmer is from **October to March**, when daytime desert weather is pleasant; however, winter nights—especially at desert camps—can drop below 10°C, so pack warm woolens and a windproof jacket.
+
+Wear comfortable closed walking shoes for the steep cobbled alleys inside **Jaisalmer Fort**, and slip-on footwear for visiting the Jain Temples, where leather goods such as belts and bags are generally not permitted inside.
+
+Support conservation of the living fort by using water mindfully when staying inside **Sonar Quila**, as excess drainage strains its centuries-old sandstone foundation.
+
+The old town, fort, and havelis are best explored on foot or by auto-rickshaw, whereas hiring a cab is ideal for Sam Sand Dunes, Kuldhara, Bada Bagh, and Lodurva.
+
+Carry sufficient **cash** before heading into the desert dunes, as mobile networks and UPI signals are unreliable outside town, and confirm all inclusions (camel ride, jeep safari, dinner, and folk show) upfront when booking a desert camp.
 
 <div class="pa-carousel-widget" style="width:100%; height:480px; display:none;"
   data-link="https://www.justwravel.com/"

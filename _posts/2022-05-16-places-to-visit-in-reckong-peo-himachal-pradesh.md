@@ -24,8 +24,37 @@ faq:
 ---
 Reckong Peo is a small town in the Kinnaur district of Himachal Pradesh, India. It is located at an altitude of 2,290 meters and is the administrative center of the district. The town is known for its scenic beauty and is a popular tourist destination. It is home to several ancient temples and monasteries, including the famous Kalpa Monastery. The town is also known for its apple orchards and is a great place to enjoy the local cuisine. Other attractions in Reckong Peo include the Sangla Valley, the Baspa Valley, and the Kinner Kailash mountain range.
 
-<h2>Things to do in Reckong Peo</h2>
+## Things to do in Reckong Peo
+
 Things to do in Reckong Peo include trekking, paragliding, mountain biking, visiting ancient temples and monasteries, exploring the Sangla Valley, the Baspa Valley, and the Kinner Kailash mountain range, and enjoying the local cuisine. There are also a number of adventure activities such as rafting, kayaking, and rock climbing available in the area.
+
+## How to Reach Reckong Peo
+
+By Air: The nearest airport is Shimla Airport at Jubbarhatti, located approximately 225 km away, though Chandigarh International Airport (about 335 km) offers wider domestic flight connectivity. From either airport, taxis and state buses climb up via Shimla into Kinnaur.
+By Train: The closest railhead is Shimla Railway Station (220 km), connected to Kalka via the UNESCO-listed narrow-gauge Kalka–Shimla Toy Train. For broad-gauge express trains from Delhi and major cities, Chandigarh and Kalka are the primary hubs.
+By Road: Reckong Peo is well connected via National Highway 5 (the Hindustan–Tibet Highway) from Shimla through Narkanda, Rampur Bushahr, and Powari (around 7 to 8 hours by car or HRTC bus). Local shared cabs connect Reckong Peo to nearby Kalpa, Kothi, and Sangla.
+
+## 2-Day Itinerary for Reckong Peo
+
+### Day 1: Reckong Peo Bazaar, Kothi Temple, and Kalpa Orchards
+
+Arrive in Reckong Peo and settle into your stay overlooking the dramatic Sutlej valley. Begin by exploring the lively Reckong Peo market and sampling local Himachali snacks before taking a short drive to **Kothi village** (about 3 km away) to visit the **Chandika Devi Temple**, an exquisite wood-and-stone Kinnauri shrine dedicated to Goddess Chandika.
+In the afternoon, ascend 7 km to the heritage village of **Kalpa**, perched directly across from the towering, snow-clad **Kinner Kailash** range. Walk through fragrant apple orchards to the tranquil **Hu-Bu-Lan-Kar Monastery** and the intricately carved **Narayan-Nagini Temple** in the old village square.
+Later, follow the cliff-hugging road toward **Roghi Village** to pause at **Suicide Point** for dramatic gorge views. Return to Kalpa by dusk to watch the sunset turn the sacred peaks of Kinner Kailash and Jorkanden golden-pink.
+
+### Day 2: Sangla Valley and the Baspa River Circuit
+
+Set out early down to Powari and turn east at Karcham into the lush **Sangla Valley**, carved by the crystal-clear **Baspa River**. Drive past terraced farms and pine-clad slopes to **Sangla** and climb up to the historic **Kamru Fort**, a towering timber-and-stone stronghold housing the Kamakhya Devi shrine with sweeping valley panoramas.
+Spend the afternoon walking through **Sangla Meadow** and exploring the neighboring **Bering Nag Temple**, or continue deeper along the Baspa River toward **Rakcham** and **Chitkul** (the last inhabited village near the Indo-Tibetan border) if time permits.
+Enjoy a traditional Kinnauri lunch—such as *siddu*, *chana madra*, or trout from the Baspa—before heading back to Reckong Peo by evening.
+
+## FAQs and Tips for Visiting Reckong Peo
+
+The best time to visit Reckong Peo is from **March to June** for blooming apple orchards and crisp skies, and from **September to October** for autumn colors and apple harvest season. Avoid the peak monsoon months (July–August) due to frequent landslides along NH-5.
+Indian citizens do not need an Inner Line Permit (ILP) to visit Reckong Peo, Kalpa, or Sangla, though carrying a valid government photo ID is recommended. Foreign nationals require an ILP to travel beyond Reckong Peo toward border areas like Khab and Nako.
+Mountain weather shifts rapidly—pack layered woolens, a windproof jacket, sunglasses, and sturdy walking shoes for cobbled village trails and monastery steps.
+Begin road journeys early in the morning to avoid afternoon glare and rockfall-prone stretches along the Sutlej gorge, and allow extra buffer time for highway repairs.
+While Reckong Peo town has ATMs and decent UPI coverage, carry sufficient cash before heading into smaller villages like Roghi, Rakcham, or Chitkul where mobile data can be patchy.
 
 
 <div class="pa-carousel-widget" style="width:100%; height:480px; display:none;"

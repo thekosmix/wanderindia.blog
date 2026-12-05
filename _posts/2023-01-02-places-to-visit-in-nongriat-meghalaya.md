@@ -30,7 +30,7 @@ Nongriat is a small village located in the East Khasi Hills district of Meghalay
 
 Additionally, the village is home to a number of adventure activities, such as trekking, rock climbing, and mountain biking. Additionally, the village is home to a number of cultural attractions, such as the Nongriat Arts and Crafts Centre and the Nongriat Heritage Museum. The village is also home to a number of educational institutions, such as the Nongriat College and the Nongriat Institute of Technology.
 
-<h2>Things to do in Nongriat</h2>
+## Things to do in Nongriat
 
 1. Trekking: Nongriat is home to a variety of trekking trails, ranging from easy to difficult.
 2. Sightseeing: Nongriat is home to a variety of attractions, including the Double Decker Living Root Bridge, the Rainbow Falls, and the Nohkalikai Falls.
@@ -38,6 +38,34 @@ Additionally, the village is home to a number of adventure activities, such as t
 4. Shopping: Nongriat is home to a variety of shops and markets, making it a great place to shop for souvenirs and local goods.
 5. Caving: Nongriat is home to a variety of caves, making it a great place to explore and discover the hidden wonders of the area.
 
+## How to Reach Nongriat
+
+By Air: Shillong Airport (SHL) at Umroi is roughly 90 km from the Tyrna trailhead (about 3.5 hours by road via Shillong and Sohra), while Guwahati Airport (~190 km) serves as the primary hub for major domestic flights.
+By Train: Guwahati Railway Station (GHY) is the nearest major railhead, located about 170 km away. From Guwahati, travel to Shillong by shared taxi or bus, and continue south to Sohra (Cherrapunji) and Tyrna village.
+By Road: Nongriat has no motorable roads and can only be reached on foot. Drive approximately 20 km south of Sohra (Cherrapunji) to **Tyrna village**, park at the trailhead, and trek down 3.5 km along roughly 3,500 stone and concrete steps to enter Nongriat.
+
+## 2-Day Itinerary for Nongriat
+
+### Day 1: Descent from Tyrna and the Double Decker Living Root Bridge
+
+Start early from Sohra or Shillong and drive to **Tyrna village**, the gateway to the Nongriat forest trail.
+Begin the 3.5 km descent down ~3,500 steps through dense subtropical forest, crossing swaying wire suspension bridges over rushing mountain streams and pausing at the single-decker root bridge near **Nongthymmai**.
+Arrive in **Nongriat village**, check into a welcoming Khasi homestay, and walk down to the iconic **Umshiang Double Decker Living Root Bridge**, woven over centuries from the aerial roots of *Ficus elastica* trees.
+Spend the afternoon dipping your feet in the cool turquoise natural pools right beneath the bridge before enjoying a simple home-cooked Khasi dinner and quiet village night.
+
+### Day 2: Rainbow Falls Trek, Blue Lagoon, and Ascent to Tyrna
+
+Set out early on the 1 to 1.5-hour jungle trail (~3 km) deeper past Nongriat, crossing steel suspension bridges and passing the emerald waters of the **Blue Lagoon** natural pool.
+Arrive at **Rainbow Falls**, where bright morning-to-midday sunlight catches the misty cascade to form shimmering rainbows above the turquoise plunge pool.
+Return to Nongriat for a hearty lunch, gather your daypack, and tackle the steady 2 to 3-hour uphill climb of 3,500 steps back to **Tyrna**, stopping at Sohra viewpoints like **Nohkalikai Falls** on your drive back if time permits.
+
+## FAQs and Tips for Visiting Nongriat
+
+The best time to visit is October to April, when trails stay drier and the jungle pools glow vibrant turquoise; heavy monsoon rains from June to September make the stone steps very slippery and bring leeches.
+Pack only a light overnight backpack—leaving heavy suitcases in your vehicle or Sohra hotel—and wear sturdy, non-slip trekking shoes for the steep 3,500-step descent and climb.
+Rent a bamboo walking stick at the Tyrna trailhead for minimal cost to protect your knees on the stairs, and start early around 7:30 AM whether returning the same day or staying overnight.
+Mobile reception is virtually absent inside the Nongriat valley and there are no ATMs, so carry sufficient cash in small denominations for homestays, local guides, entry/camera fees, and trailside refreshments.
+Respect local Khasi village norms by keeping noise low, avoiding swimming in restricted zones, and carrying all plastic waste back up to Tyrna.
 
 <div class="pa-carousel-widget" style="width:100%; height:480px; display:none;"
   data-link="https://www.justwravel.com/"

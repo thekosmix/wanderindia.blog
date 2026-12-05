@@ -24,15 +24,47 @@ faq:
 ---
 I visited Chitkul at the start of April. The temperature over there was in range [-7, 1]°C. It was way way too cold for me!! 
 
-It was a trip with young folks from college. They had huge energy and enthusiasm in them. We boarded a bus from delhi on Fri night and arrived at Shimla early morning the next day. From there we took a mini-van and started our journey for Chitkul. As Chitkul was coming closer, it started getting colder. We finally arrived in chitkul by Saturday evening, 5pm.
+It was a trip with young folks from college. They had huge energy and enthusiasm in them. We boarded a bus from Delhi on Friday night and arrived at Shimla early morning the next day. From there we took a mini-van and started our journey for Chitkul. As Chitkul was coming closer, it started getting colder. We finally arrived in Chitkul by Saturday evening, 5pm.
 
 Everything was frozen over there, the water in taps, the drinking water, everything. The lodge owner had to heat the water to make it usable even for morning routines. Next day on Sunday we did a little hiking, reached near Indian Army Post, talked to the few officers over there and took few photos with them. We started hiking back to the lodge and went to other side of Baspa River to enjoy the snow. Finally, we reached the lodge, enjoyed a camp fire and hot maggi. Next day on Monday, we started heading back for Shimla, had brunch at “The last restaurant of Hindustan (आखरी ढाबा)” and reached Shimla by night, boarded a bus to Delhi the next morning.
 
-<h2>Things to do in Chitkul</h2>
+## Things to do in Chitkul
 
-Chitkul is a small village located in the Kinnaur district of Himachal Pradesh. It is situated at an altitude of 3,450 meters and is the last inhabited village on the India-Tibet border. Chitkul is known for its picturesque views of the Himalayas and its traditional Kinnauri culture. The village is home to a number of temples, including the Bering Nag Temple and the Mata Bering Nag Temple. Chitkul is also home to a number of adventure activities, such as trekking, camping, and paragliding. 
+Chitkul is a small village located in the Kinnaur district of Himachal Pradesh. Situated at an altitude of 3,450 meters, it is the last inhabited village near the Indo-Tibet border and is celebrated for its dramatic Himalayan peaks, crystal-clear Baspa River banks, and traditional wooden Kinnauri architecture. Highlights include the ancient **Mathi (Mata) Devi Temple** and **Bering Nag Temple**, riverside snowfields and meadow walks, local Kinnauri homestays serving warm regional fare, and scenic trails toward the border post.
 
-The village is also home to a number of restaurants and cafes, offering a variety of local cuisines. Additionally, Chitkul is home to a number of shopping centers, offering a variety of local handicrafts and souvenirs. The village is also home to a number of cultural attractions, such as the Chitkul Folk Museum and the Chitkul Heritage Museum. The village is also home to a number of festivals, such as the Chitkul Festival and the Kinnaur Festival. Chitkul is a great destination for those looking to experience the beauty of the Himalayas and the traditional culture of Kinnaur.
+## How to Reach Chitkul
+
+By Air: Shimla Airport (Jubbarhatti) is the closest airport at roughly 230 km away, while Chandigarh International Airport (~330 km) offers more frequent flights from across India. From either airport, continue onward by road via Shimla and Rampur.
+By Train: The nearest major broad-gauge railhead is Kalka Railway Station (280 km away), connected by the narrow-gauge toy train to Shimla, from where taxis and HRTC buses head into the Kinnaur valley.
+By Road: Chitkul is reached by driving along the dramatic National Highway 5 (Hindustan–Tibet Road) from Shimla (~220 km, 8–10 hours) via Narkanda, Rampur, and Karcham, before branching onto the scenic cliffside Sangla Valley road past Sangla and Rakcham.
+
+## 3-Day Itinerary for Chitkul
+
+### Day 1: Journey Through Kinnaur and Arrival in Chitkul
+
+Depart Shimla or Rampur early in the morning along NH-5, tracing the roaring Sutlej River past Narkanda and Karcham Dam before turning into the dramatic **Baspa (Sangla) Valley**.
+Pause briefly at **Sangla** and **Rakcham** to admire pine-clad slopes and apple orchards framed by towering snow peaks.
+Arrive in **Chitkul** (3,450 m) by evening, check into a cozy wooden lodge or homestay, and gather around a warm bukhari stove or campfire under brilliant starlit Himalayan skies.
+
+### Day 2: Baspa River Crossing, Heritage Temples, and Border Outpost Hike
+
+Start your morning walking down to the icy **Baspa River**, crossing the bridge to explore its pebble-strewn banks and snowfields with sweeping views of Kinnaur's high ridges.
+Stroll through the village lanes to visit the centuries-old **Mathi (Mata) Devi Temple** and **Bering Nag Temple**, built in traditional Kath-Kuni wood-and-stone craftsmanship with intricately carved facades.
+In the afternoon, hike eastward along the valley floor toward **Nagasthi**, the last civilian-accessible **ITBP / Indian Army post** near the Indo-Tibet border, soaking in pristine high-altitude silence before returning for hot soup and Maggi by the fire.
+
+### Day 3: Hindustan Ka Aakhri Dhaba and Return via Sangla
+
+Wake up early to watch golden sunlight illuminate the slate-roofed Kinnauri houses and surrounding glaciers.
+Enjoy a hearty breakfast or early brunch at the iconic **“Hindustan Ka Aakhri Dhaba”**, famously billed as India's last restaurant along the border route.
+On the drive back down the valley, stop at **Sangla** to climb up to historic **Kamru Fort** before continuing onward toward Shimla or Kalpa.
+
+## FAQs and Tips for Visiting Chitkul
+
+The best time to visit Chitkul is May to June and September to October, when skies are clear and the Sangla–Chitkul road is open; heavy snowfall closes access from December to March, while July–August brings monsoon landslide risks.
+Temperatures plunge below freezing at night even in spring and autumn—pack thermals, a windproof down jacket, woollen gloves, lip balm, sunscreen, and sturdy waterproof trekking shoes.
+Indian citizens do not need a special permit to visit Chitkul, though carrying a valid government photo ID is mandatory at ITBP checkpoints; foreign nationals should verify current Inner Line Permit requirements for Kinnaur stretches.
+Mobile networks (mostly BSNL and patchy Jio) are unreliable and there are no ATMs in Chitkul—withdraw enough cash in Shimla, Rampur, or Sangla before ascending.
+At 3,450 meters, walk slowly on your first evening, stay hydrated, and expect rustic homestay facilities where hot water is often provided in buckets during sub-zero mornings.
 
 
 <div class="pa-carousel-widget" style="width:100%; height:480px; display:none;"

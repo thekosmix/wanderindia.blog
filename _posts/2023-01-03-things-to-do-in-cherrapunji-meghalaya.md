@@ -28,7 +28,7 @@ Earlier the wettest place on the Earth, [Cherrapunji](https://www.justwravel.com
 
 The misty valleys and the waterfalls in the region make a long drive through Cherrapunji ideal for those who love road trips. The breathtaking panoramic views of the valley and waterfalls such as the famous Nohkalikai Waterfalls are wonderful experiences to be had during the sunny winter days. For those with a bit of time on their hands, the town of Dawki at the border with Bangladesh offers a wonderful clearwater boating experience in the winter season.
 
-<h2>Places to visit in Cherrapunji</h2>
+## Places to visit in Cherrapunji
 
 1. Nohkalikai Falls: Nohkalikai Falls is one of the tallest waterfalls in India, making it a great place to visit.
 2. Mawsmai Cave: Mawsmai Cave is a limestone cave located near Cherrapunji, making it a great place to explore.
@@ -36,6 +36,36 @@ The misty valleys and the waterfalls in the region make a long drive through Che
 4. Dainthlen Falls: Dainthlen Falls is a stunning waterfall located near Cherrapunji, making it a great place to visit.
 5. Nohsngithiang Falls: Nohsngithiang Falls is a beautiful waterfall located near Cherrapunji, making it a great place to visit.
 
+## How to Reach Cherrapunji
+
+By Air: Shillong Airport (SHL) at Umroi is located around 80 km from Cherrapunji and handles limited regional flights. For broader domestic connectivity, Lokpriya Gopinath Bordoloi International Airport in Guwahati (around 170 km away) serves as the primary hub, with private taxis and shared cabs connecting via Shillong.
+By Train: Guwahati Railway Station (GHY) is the nearest major railhead, situated approximately 150 km away, linking Meghalaya with major Indian cities. From Guwahati, travelers can take shared Sumo taxis, buses, or reserved cabs to Shillong and onward to Sohra.
+By Road: Cherrapunji (Sohra) is roughly 54 km south of Shillong along a scenic mountain highway winding past the Mawkdok Dympep Valley. Regular shared cabs and Meghalaya Transport Corporation buses run between Shillong's Bara Bazar (Iewduh) stand and Cherrapunji.
+
+## 2-Day Itinerary for Cherrapunji
+
+### Day 1: Towering Waterfalls, Limestone Caves, and Valley Vistas
+
+Arrive in Cherrapunji from Shillong, pausing along the way at the **Mawkdok Dympep Valley Viewpoint** where emerald gorges drop dramatically beneath drifting clouds.
+Head straight to **Nohkalikai Falls**, India's tallest plunge waterfall, cascading 340 meters off a sheer forested cliff into a turquoise plunge pool below.
+Continue to the **Seven Sisters Falls** (locally known as **Nohsngithiang Falls**) near Mawsmai village, and stroll through the clifftop **Eco Park** overlooking the plains of Bangladesh.
+In the afternoon, step inside **Mawsmai Cave**, an illuminated limestone cavern filled with natural stalactites and narrow rock passages, before wrapping up your evening at **Dainthlen Falls** and the nearby tiered cascades of **Wei Sawdong Falls** as mist settles over the plateau.
+
+### Day 2: Living Root Bridges of Nongriat and Misty Trails
+
+Begin early with a scenic drive down steep winding hills to **Tyrna Village**, the trailhead for Sohra's famed living root bridges.
+Descend over 3,000 stone steps through lush subtropical forest and across swaying wire suspension bridges to reach **Nongriat Village**, home to the extraordinary **Double-Decker Living Root Bridge** (*Jingkieng Jri*), woven over centuries from the aerial roots of ancient rubber fig trees.
+If energy permits, hike an hour further to the secluded **Rainbow Falls** for a refreshing dip near its clear blue basin, before climbing back up to Tyrna in the afternoon.
+Later, explore **Arwah Cave**—famous for marine fossils embedded in its limestone walls—or unwind at **Thangkharang Park** overlooking the Kynrem Falls before departing.
+
+## FAQs and Tips for Visiting Cherrapunji
+
+The best time to visit is from October to May, when post-monsoon waterfalls still flow strongly under clear skies and winter days remain crisp and sunny.
+Wear sturdy, non-slip trekking shoes, as the stone steps to Nongriat and the damp limestone floors inside Mawsmai and Arwah Caves can be slippery year-round.
+Start early for viewpoints such as Nohkalikai Falls and Seven Sisters Falls, because thick valley fog frequently rolls in by late morning and obscures the views.
+Pack a light raincoat or windproof jacket regardless of the season, as sudden showers and cool ridge breezes are common across the East Khasi Hills.
+Carry sufficient cash in smaller denominations; mobile network coverage and UPI connectivity are unreliable around Tyrna, Nongriat, and remote cave entrances.
+No Inner Line Permit is required for Indian citizens visiting Meghalaya, though nominal entry and camera fees apply at parks, caves, and village-maintained root bridge trails.
 
 <div class="pa-carousel-widget" style="width:100%; height:480px; display:none;"
   data-link="https://www.justwravel.com/"

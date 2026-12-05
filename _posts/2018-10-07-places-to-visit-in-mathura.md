@@ -28,11 +28,61 @@ Dotting the Yamuna River are 25 ghats (flights of steps down to the water), of w
 
 Mathura is a holy city located in the state of Uttar Pradesh in India. It is one of the seven holiest cities for Hindus and is the birthplace of Lord Krishna. The city is home to numerous temples, ashrams, and ghats, which are visited by pilgrims from all over the world. Mathura is also home to a number of festivals and fairs, such as the Janmashtami and Holi festivals. The city is also home to a number of adventure activities, such as river rafting, trekking, and camping. Additionally, the city is home to a number of restaurants and cafes, offering a variety of local and international cuisines. Mathura is also home to a number of museums, galleries, and other attractions, making it a great destination for tourists.
 
-<h2>Things to do in Mathura</h2>
+## Things to Do in Mathura
 
 Mathura is home to a number of ancient monuments and sites, such as the Govardhan Hill, the Mathura Museum, and the Keshav Dev Temple. The city is also home to a number of wildlife sanctuaries, such as the Vrindavan Wildlife Sanctuary and the Chambal Wildlife Sanctuary. Mathura is also home to a number of art galleries, such as the Radha Krishna Art Gallery and the Mathura Art Gallery. Additionally, the city is home to a number of shopping centers, such as the Mathura Mall and the Mathura Market.
 
 Mathura is also home to a number of cultural and educational institutions, such as the Mathura Vrindavan Research Institute, the Mathura Refinery, and the Mathura-Vrindavan University. Additionally, the city is home to a number of parks and gardens, such as the Mathura Park and the Vrindavan Garden. Mathura is also home to a number of wildlife sanctuaries, such as the Chambal Wildlife Sanctuary and the Vrindavan Wildlife Sanctuary. The city is also home to a number of shopping centers, such as the Mathura Mall and the Mathura Market. Mathura is also home to a number of art galleries, such as the Radha Krishna Art Gallery and the Mathura Art Gallery.
+
+## How to Reach Mathura
+
+By Air: Indira Gandhi International Airport, Delhi (150 km) is the nearest major international hub, roughly 2.5 to 3 hours away via the Yamuna Expressway. Agra's Kheria Airport is an alternate domestic option about 60 km south.
+
+By Train: Mathura Junction Railway Station (1 km) is one of North India's busiest railway junctions, offering frequent direct connections to Delhi, Agra, Jaipur, Mumbai, and Kolkata.
+
+By Road: Located right along the Delhi–Agra corridor (NH-19 and the Yamuna Expressway), Mathura is easily reached by UPSRTC buses, tourist coaches, and cabs from Delhi (160 km), Agra (58 km), and Jaipur (225 km).
+
+## 3-Day Itinerary for Mathura
+
+### Day 1: Krishna Janmabhoomi, Mathura Museum, and Yamuna Ghats
+
+Arrive in Mathura, check into your hotel, and begin your exploration at the **Shri Krishna Janmabhoomi Temple Complex**, revered as the sacred birthplace of Lord Krishna, including the **Keshavdev Temple** and inner shrine.
+
+Later, visit the **Government Museum, Mathura**, famous for its extraordinary collection of ancient Kushan and Gupta-period stone sculptures and artifacts from across the Braj region.
+
+In the afternoon, walk through the colorful old-city lanes to the **Dwarkadhish Temple**, admired for its intricately carved Rajasthani entrance and black-marble idol of Krishna.
+
+End your day at **Vishram Ghat**, the holiest of Mathura's 25 Yamuna ghats, passing the historic 16th-century **Sati Burj** tower before watching the evening **Yamuna Aarti** as floating lamps illuminate the river.
+
+### Day 2: Vrindavan Temples and Illuminated Prem Mandir
+
+Take a short morning ride 15 km north to **Vrindavan**, closely associated with Krishna's childhood. Start early at the iconic **Banke Bihari Temple** to experience its spirited *jhanki* darshan.
+
+Continue to the peaceful **ISKCON Krishna Balaram Mandir**, followed by the historic **Radha Raman Temple** and **Shahji Temple**, known for its twisted marble pillars.
+
+Stop for lunch and chilled *kulhad lassi* before visiting **Nidhivan**, a sacred grove of intertwined *tulsi* trees steeped in local devotion.
+
+Wrap up your evening at the grand white-marble **Prem Mandir**, staying after sunset to admire the illuminated carvings and musical fountain display.
+
+### Day 3: Govardhan Parikrama, Kusum Sarovar, and Mathura Peda
+
+Head out on a morning excursion about 25 km west to **Govardhan Hill**, visiting **Daan Ghati Temple** and **Mansi Ganga** along the sacred Braj pilgrimage circuit.
+
+Nearby, stop at **Kusum Sarovar**, a serene 18th-century sandstone stepped tank flanked by ornate royal *chhatris*, and continue to **Radha Kund**.
+
+Return to Mathura in the afternoon to see **Gita Mandir**, whose pillars are inscribed with verses from the Bhagavad Gita, and pick up fresh boxes of famous **Mathura Peda** near Holi Gate before your departure.
+
+## FAQs and Tips for Visiting Mathura
+
+The best time to visit is from October to March for comfortable sightseeing weather, while Janmashtami (August/September) and Braj Holi (March) offer unforgettable—though heavily crowded—festivals.
+
+Strict security rules apply at Shri Krishna Janmabhoomi; mobile phones, cameras, smartwatches, and bags are prohibited inside and must be left at your hotel or official cloakrooms.
+
+Dress modestly at temples and ghats, and wear slip-on footwear so you can easily remove your shoes at shrine entrances.
+
+E-rickshaws and shared auto-rickshaws are the best way to navigate Mathura and Vrindavan's narrow lanes, while a hired cab makes day trips to Govardhan effortless.
+
+Keep a close eye on monkeys around Banke Bihari Temple and Vrindavan's streets—secure eyeglasses, phones, and food packets while walking, and carry some cash alongside UPI for small offerings and sweet shops.
 
 
 <div class="pa-carousel-widget" style="width:100%; height:480px; display:none;"

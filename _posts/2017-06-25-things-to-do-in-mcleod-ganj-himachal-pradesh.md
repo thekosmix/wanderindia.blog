@@ -26,11 +26,44 @@ My second solo trip was to McLeod Ganj, Himachal Pradesh. In 3 days, I was able 
 
 The best thing about solo trip is you can be whatever you want and there’s no one around to judge you. I met with some interesting people and tagged along with them, met my college friends without knowing they would be there at the same time. It’s a story to tell.
 
-<h2>Places to visit in McLeod Ganj</h2>
+## Places to visit in McLeod Ganj
 
 McLeod Ganj is a small town in the Kangra district of Himachal Pradesh, India. It is located in the foothills of the Dhauladhar mountain range, and is home to the Dalai Lama and the Tibetan government-in-exile. McLeod Ganj is a popular tourist destination, and is known for its Tibetan culture, Buddhist monasteries, and stunning views of the Himalayas. It is also home to a number of restaurants, cafes, and shops selling Tibetan handicrafts and souvenirs. McLeod Ganj is also home to a number of temples, including the Tsuglagkhang Complex, which houses the Dalai Lama's residence and the Namgyal Monastery. The town is also home to a number of trekking trails, such as the Triund Trek and the Indrahar Pass Trek.
 
 McLeod Ganj is a great destination for those looking to experience Tibetan culture and Buddhism. The town is home to a number of monasteries, including the Namgyal Monastery, which is the personal monastery of the Dalai Lama. The town is also home to a number of temples, such as the Tsuglagkhang Complex, which houses the Dalai Lama's residence. The town is also home to a number of trekking trails, such as the Triund Trek and the Indrahar Pass Trek. McLeod Ganj is also home to a number of restaurants, cafes, and shops selling Tibetan handicrafts and souvenirs. The town is also home to a number of cultural events, such as the Tibetan New Year celebrations and the Losar Festival.
+
+## How to Reach McLeod Ganj
+
+By Air: Gaggal Airport (DHM) in Dharamshala is just 18 km from McLeod Ganj, with regular flights from Delhi and Chandigarh. Local taxis take about 45–60 minutes to climb the winding mountain road up to town.
+By Train: Pathankot Cantt Railway Station (PTKC) is the closest major broad-gauge railhead, located roughly 90 km away (around a 3-hour scenic drive through the Kangra Valley by taxi or bus).
+By Road: McLeod Ganj is well-connected by road to Delhi (around 480 km) and Chandigarh (around 245 km). Daily overnight HRTC and private Volvo buses operate from Delhi's Kashmere Gate ISBT and Chandigarh directly to Dharamshala and McLeod Ganj.
+
+## 3-Day Itinerary for McLeod Ganj
+
+### Day 1: Tibetan Monasteries, Forest Church, and Naddi Sunset
+
+Arrive in McLeod Ganj, settle into your stay, and walk to the **Tsuglagkhang Complex**, the spiritual centerpiece of town encompassing **Namgyal Monastery**, the Dalai Lama's residence, and the **Tibet Museum**. Join locals in spinning prayer wheels along the tranquil, pine-shaded *kora* path.
+In the afternoon, walk down through tall deodar woods to visit **St. John in the Wilderness**, a picturesque 19th-century stone church, before continuing past **Dal Lake** up to **Naddi Viewpoint** for dramatic sunset views over the snow-dusted Dhauladhar range.
+Spend your evening sampling steaming *thukpa*, *momos*, and masala chai at cozy hillside cafes along Jogiwara Road and Temple Road.
+
+### Day 2: Bhagsunag Waterfall and Dharamkot Cafe Trail
+
+Start your morning with a short walk or cab ride to **Bhagsunag Temple** and follow the paved stone path uphill to the refreshing **Bhagsunag Waterfall**—and continue a little higher to the hilltop **Shiva Café** if you want chai with valley views.
+In the afternoon, wander up to the bohemian village of **Dharamkot**, famous for its cedar forests, yoga studios, and sunlit bakeries serving wood-fired pizzas and fresh cakes.
+Return to McLeod Ganj's Main Square in the evening to shop for Tibetan *thangka* art, singing bowls, prayer flags, and warm woolen shawls.
+
+### Day 3: Triund Trek or Lower Dharamshala Excursion
+
+Adventure seekers can set out early from Gallu Devi Temple for the iconic **Triund Trek** (roughly 9 km one way), ascending through oak and rhododendron forests to an open grassy ridge right beneath the towering Dhauladhar cliffs; check local forest department guidelines beforehand if you plan to camp overnight.
+For a relaxed alternative, head down to lower **Dharamshala** to admire the scenic **HPCA Cricket Stadium**, watch master Tibetan artisans at the **Norbulingka Institute** in Sidhpur, and visit the **Kangra Art Museum** before your evening departure.
+
+## FAQs and Tips for Visiting McLeod Ganj
+
+The best time to visit McLeod Ganj is from March to June, when days are crisp and sunny for trekking and sightseeing; September to November offers clear post-monsoon mountain vistas, while December to February brings freezing nights and occasional snowfall.
+Sturdy, grippy walking or trekking shoes are essential for steep town alleys, slippery rocks around Bhagsunag Waterfall, and the rocky Triund trail. Carry a warm fleece or windproof jacket even in summer, as evenings turn chilly.
+McLeod Ganj's narrow hill streets frequently experience traffic jams during weekends and peak season—walking between Main Square, Bhagsu, and Dharamkot is often much faster than taking a cab.
+Respect monastery etiquette by keeping quiet inside prayer halls, dressing modestly, asking before taking photos, and spinning prayer wheels clockwise.
+UPI and mobile networks work well in McLeod Ganj and Dharamkot, though carrying enough cash is vital on trekking routes and at small mountainside tea stalls.
 
 
 <div class="pa-carousel-widget" style="width:100%; height:480px; display:none;"

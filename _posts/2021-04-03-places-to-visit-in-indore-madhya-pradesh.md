@@ -28,11 +28,39 @@ Indore is home to a number of historical monuments, including the Rajwada Palace
 
 Indore is a city in west-central India. It’s known for the 7-story Rajwada Palace and the Lal Baag Palace, which date back to Indore’s 19th-century Holkar dynasty. The Holkar rulers are honored by a cluster of tombs and cenotaphs at Chhatri Baag. The night market Sarafa Bazar sells street food. East is the Indo-Gothic Gandhi Hall and clock tower. The Jain temple Kanch Mandir has a mirrored mosaic interior.
 
-<h2>Things to do in Indore</h2>
+## Things to do in Indore
 
 In "Chhappan Dukaan" market, you'll get to witness the real taste of street foods. It ranges from variety of Paans including actual golden Paan, fire paan to name a few. You'll get Gol-Gappas with different water with a maximum of 12 different taste water.
 
 Indore is home to a number of educational institutions, including the Indian Institute of Technology, the Indian Institute of Management, and the Devi Ahilya Vishwavidyalaya. The city is also home to a number of other attractions, such as the Lal Bagh Palace, the Rajwada Palace, and the Kanch Mandir. The city is also home to a number of other activities, such as shopping, dining, and entertainment. The city is also home to a number of other festivals, such as the Indore Utsav, the Ganesh Utsav, and the Kite Festival. Indore is also home to a number of other attractions, such as the Chokhi Dhani, the Indore Zoo, and the Central Museum.
+
+## How to Reach Indore
+
+By Air: Devi Ahilyabai Holkar International Airport (IDR) lies about 8 km west of the city center, offering regular direct flights from Delhi, Mumbai, Bengaluru, Hyderabad, Pune, and other major Indian hubs.
+By Train: Indore Junction Railway Station (INDB) is located right in the heart of the city (around 1 km from the center) and connects Indore directly with Bhopal, Ujjain, Mumbai, Delhi, and Ahmedabad.
+By Road: Indore is well-linked via National Highway 52 (NH-52) and National Highway 47 (NH-47) to Bhopal, Ujjain, Omkareshwar, and Mandu, with frequent state transport and private luxury buses operating daily.
+
+## 2-Day Itinerary for Indore
+
+### Day 1: Holkar Heritage, Palaces, and Sarafa Night Market
+
+Begin your morning in Old Indore at the iconic seven-story **Rajwada Palace**, built by the Holkar dynasty in a blend of Maratha, Mughal, and French architectural styles. Just a short walk away, visit **Chhatri Baag** along the banks of the Khan River to admire the intricately carved stone cenotaphs honoring Holkar rulers.
+In the afternoon, step inside the shimmering mirrored-mosaic interior of **Kanch Mandir**, admire the Indo-Gothic **Gandhi Hall** and clock tower, and head to the grand European-style **Lal Bagh Palace**, where royal artifacts and period rooms offer a glimpse into 19th-century court life.
+As evening arrives, sample creative snacks and paan varieties at **Chhappan Dukaan**, then stay out after 8:00 PM for **Sarafa Bazar**—where daytime jewelry shops close and the street transforms into a famous night food market serving *Bhutte Ka Kees*, *Garadu*, *Joshi Dahi Bada*, and giant *Jalebas*.
+
+### Day 2: Museums, Lakeside Parks, and Cultural Evenings
+
+Start your second day at the **Central Museum (Indore Museum)** near Navlakha to explore its collection of Parmar-era sculptures, medieval carvings, and historical artifacts, followed by a leisurely walk through **Kamla Nehru Prani Sangrahalaya (Indore Zoo)** or boating at **Pipliyapala Regional Park**.
+In the afternoon, browse local handloom markets around Sitlamata Bazar for Maheshwari and Chanderi textiles, or soak up campus greenery near the city's renowned educational hubs.
+Conclude your evening with traditional Malwi and Rajasthani hospitality, folk performances, and dinner at **Chokhi Dhani** on Khandwa Road before wrapping up your trip.
+
+## FAQs and Tips for Visiting Indore
+
+The best time to visit is from October to March when daytime weather is mild for palace sightseeing and evenings are ideal for street-food walks.
+Plan your visit to **Sarafa Bazar** after 8:00 PM—the food stalls set up only after jewelry stores shut for the night and stay lively past midnight—while **Chhappan Dukaan** is bustling from morning until late evening.
+App-based cabs, auto-rickshaws, and the Indore iBus (BRTS) network cover the city efficiently; avoid driving your own car into the narrow lanes around Rajwada and Sarafa Bazar.
+Indore is celebrated as India's cleanest city—use segregated dustbins along food streets and public parks.
+UPI works seamlessly across Sarafa Bazar, Chhappan Dukaan, and local transport, though carrying small cash notes is handy; dress modestly and remove footwear before entering Kanch Mandir.
 
 
 <div class="pa-carousel-widget" style="width:100%; height:480px; display:none;"

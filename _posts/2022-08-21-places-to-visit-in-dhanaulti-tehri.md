@@ -33,13 +33,42 @@ Located at an altitude of 2286 m and away from the city hustle-bustle, Dhanaulti
 
 Dhanaulti is a great destination for nature lovers, offering stunning views of the snow-capped Himalayan peaks, lush green valleys, and peaceful environment. It is also a great place for adventure activities such as trekking, camping, and paragliding. The Eco Park is a great place to explore the local flora and fauna, while the Dhanaulti Adventure Park offers a variety of activities such as zip-lining, rock climbing, and rappelling. The Surkanda Devi Temple is a popular pilgrimage site, and the Dhanaulti Tea Estate is a great place to learn about the local tea-making process. Dhanaulti also offers a variety of accommodation options, ranging from budget hotels to luxury resorts.
 
-<h2>Things to do in New Tehri</h2>
+## Things to do in New Tehri
+
 1. Boating: New Tehri is home to a beautiful lake, making it a great place to go boating and enjoy the stunning views of the surrounding mountains.
 2. Sightseeing: New Tehri is home to a variety of attractions, including the Tehri Dam, the Tehri Lake, and the Tehri Fort.
 3. Adventure Sports: New Tehri is a great place for adventure sports, such as paragliding, rock climbing, and zip-lining.
 4. Shopping: New Tehri is home to a variety of shops and markets, making it a great place to shop for souvenirs and local goods.
 5. Hiking: New Tehri is a great place for hiking, with trails ranging from easy to difficult.
 
+## How to Reach Dhanaulti-Tehri
+
+By Air: Jolly Grant Airport, Dehradun (DED) is the nearest airport, located about 85 km from Dhanaulti (and roughly 110 km from New Tehri). Taxis from the airport reach Dhanaulti in 3 to 3.5 hours via Mussoorie or Chamba.
+By Train: Dehradun Railway Station (DDN) is the closest major railhead, situated approximately 60 km from Dhanaulti. From Dehradun, private cabs or buses running toward Mussoorie and Chamba connect seamlessly to Dhanaulti and Tehri.
+By Road: Dhanaulti lies just 24 km east of Mussoorie along the scenic Mussoorie–Chamba Road and about 83 km from Rishikesh via Chamba. Having your own vehicle or hiring a dedicated taxi is the easiest way to combine Dhanaulti with New Tehri (40 km ahead) in one relaxed circuit.
+
+## 2-Day Itinerary for Dhanaulti-Tehri
+
+### Day 1: Dhanaulti Eco Parks, Potato Farm, and Surkanda Devi Temple
+
+Arrive in Dhanaulti by morning and check into a quiet forest cottage or eco-resort surrounded by tall deodar and oak trees.
+Spend the late morning walking through the twin **Eco Parks (Amber and Dhara)**, taking in peaceful cedar-lined trails, mountain viewpoints, and nearby adventure activities such as zip-lining and sky-walking at **Dhanaulti Adventure Park**.
+Stop by the scenic terraced **Aloo Khet (Potato Farm)** for sweeping valley panoramas before enjoying a simple Garhwali lunch at a local eatery.
+In the afternoon, drive 8 km east to Kaddukhal and take the uphill trail (or ropeway) to **Surkanda Devi Temple** at 2,757 meters, soaking in 360-degree views of snow-dusted Himalayan peaks at sunset.
+
+### Day 2: Scenic Drive via Chamba to Tehri Dam and Tehri Lake
+
+After breakfast, drive roughly 40 km through the misty pine hills of **Kanatal** and **Chamba** toward the planned hill town of **New Tehri**.
+Stop at the **Tehri Dam** viewpoint to admire the colossal rock-and-earth-fill dam straddling the confluence of the Bhagirathi and Bhilangana rivers.
+Spend the afternoon down at **Tehri Lake (Koti Colony)** trying kayaking, jet skiing, banana boat rides, or a relaxing pontoon cruise across the emerald reservoir before beginning your return drive toward Dehradun or Rishikesh.
+
+## FAQs and Tips for Visiting Dhanaulti-Tehri
+
+The best time to visit is April to June and September to December for crisp forest weather and clear Himalayan views, with winter snowfall often blanketing Dhanaulti from late December to February.
+Public buses between Dhanaulti, Kaddukhal, and New Tehri run infrequently, so hiring a taxi or self-driving gives you much better flexibility across the mountain circuit.
+Wear sturdy walking shoes with good grip for the forest trails in the Eco Parks and the steep uphill climb to Surkanda Devi Temple, and pack warm woollens as evening temperatures drop quickly at 2,286 meters.
+Life jackets are mandatory for all water activities at Tehri Lake, and photography restrictions apply near sensitive sections of the Tehri Dam powerhouse—carry a valid photo ID when visiting dam viewpoints.
+Mobile network coverage and ATMs are limited outside Chamba and New Tehri, so keep enough cash handy alongside UPI for park entry tickets, temple offerings, and roadside tea stalls.
 
 <div class="pa-carousel-widget" style="width:100%; height:480px; display:none;"
   data-link="https://www.justwravel.com/"

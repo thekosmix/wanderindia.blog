@@ -24,16 +24,44 @@ faq:
 ---
 
 
-Agra is a city in the Uttar Pradesh. It is home to the iconic Taj Mahal, a mausoleum built for the Mughal emperor Shah Jahan’s wife, Mumtaz Mahal.
+Agra is a historic city on the banks of the Yamuna River in Uttar Pradesh, celebrated across the world as home to the iconic **Taj Mahal**—the white-marble mausoleum built by Mughal Emperor Shah Jahan for his beloved wife, Mumtaz Mahal.
 
-I was in Delhi, working till late night. Suddenly, I heard knocks on my door at ~12AM. When I opened the door, my freinds were standing there and asked to go out for a litte stroll and be back by ~2AM. We all sat in one of the freind’s car and headed towards South Delhi. Little did we know that this short stroll is going to be converetd to one of our best trips.
+I was in Delhi, working till late night. Suddenly, I heard knocks on my door at ~12 AM. When I opened the door, my friends were standing there and asked to go out for a little stroll and be back by ~2 AM. We all sat in one of the friend's car and headed towards South Delhi. Little did we know that this short stroll was going to turn into one of our best spontaneous road trips down the Yamuna Expressway to Agra.
 
-It is also home to Agra Fort, a walled city dating back to the 16th century. Other attractions in Agra include the Itimad-ud-Daulah, a Mughal mausoleum, and the Jama Masjid, a large mosque. Agra is also known for its traditional cuisine, such as Petha, a sweet made from pumpkin, and Dal Moth, a spicy lentil dish. Agra is also home to a number of shopping markets, such as Sadar Bazaar and Kinari Bazaar, where visitors can find a variety of traditional handicrafts and souvenirs.
+Beyond the Taj Mahal, Agra is home to the imposing **Agra Fort**, a 16th-century walled red-sandstone citadel, as well as the delicate **Itimad-ud-Daulah** ("Baby Taj") and the grand **Jama Masjid**. The city is equally famous for its culinary staples like sugary **Petha** and spicy **Dal Moth**, along with bustling bazaars such as **Sadar Bazaar** and **Kinari Bazaar** brimming with marble inlay work, leather goods, and handicrafts.
 
-<h2>Things to do in Agra</h2>
+## Things to Do in Agra
 
-Agra is also home to a number of cultural attractions, such as the Agra Art Gallery and the Agra Cultural Centre. The city is also home to a number of museums, such as the Taj Mahal Museum, the Agra Museum, and the Mughal Museum. Agra is also known for its vibrant nightlife, with a number of bars, pubs, and restaurants offering a variety of cuisines. The city is also home to a number of festivals, such as the Taj Mahotsav, which celebrates the city’s Mughal heritage, and the Kailash Fair, which celebrates the Hindu god Shiva. Agra is also home to a number of religious sites, such as the Akbar’s Tomb, the Mankameshwar Temple, and the Guru Ka Tal.
+Agra offers an extraordinary concentration of Mughal architecture, cultural heritage, and lively markets. Visitors can explore the Taj Mahal Museum and riverside gardens like Mehtab Bagh, pay respects at **Akbar's Tomb** in Sikandra, visit sacred sites like the **Mankameshwar Temple** and **Guru Ka Tal**, and experience regional festivals such as the annual **Taj Mahotsav** celebrating local arts, music, and Mughlai cuisine.
 
+## How to Reach Agra
+
+By Air: Agra Airport (AGR) is located about 8 km from the city center with limited domestic flights. Most international and domestic travelers fly into Indira Gandhi International Airport in Delhi (DEL), roughly 220 km northwest, and connect to Agra in 3.5 to 4 hours via the Yamuna Expressway.
+By Train: Agra Cantt Railway Station (AGC), just 5 km from the city center, is Agra's primary railhead with superfast connections including the Gatimaan Express, Vande Bharat Express, and Shatabdi Express from New Delhi (under 2 hours), as well as trains from Jaipur, Gwalior, and Mumbai.
+By Road: Agra is smoothly connected to Delhi and Noida via the 165-km six-lane Yamuna Expressway, and to Jaipur and Gwalior via NH-21 and NH-44. Frequent UPSRTC buses and private cabs operate to Idgah Bus Stand and Taj East Gate.
+
+## 2-Day Itinerary for Agra
+
+### Day 1: Sunrise at the Taj Mahal, Agra Fort, and Yamuna Sunset
+
+Arrive at the **Taj Mahal** before sunrise (via East or West Gate) to watch the first golden rays illuminate the white marble domes and intricate *pietra dura* floral inlays without peak midday crowds.
+Explore the symmetrical *Charbagh* gardens, riverside mosque, and the **Taj Museum** before stepping out for a traditional *Bedai* and *Jalebi* breakfast nearby.
+In the afternoon, tour the massive red-sandstone **Agra Fort**, wandering through the Jahangir Palace, Khas Mahal, Diwan-i-Khas, and Musamman Burj with distant views of the Taj across the river bend.
+Head into **Kinari Bazaar** near the **Jama Masjid** for evening snacks and handicrafts, then cross the Yamuna to **Mehtab Bagh** for a serene sunset silhouette of the Taj Mahal, ending the night at **Sadar Bazaar** with local Mughlai fare, Petha, and Dal Moth.
+
+### Day 2: Baby Taj, Akbar's Tomb, and Fatehpur Sikri
+
+Begin your morning on the eastern bank of the Yamuna at **Itimad-ud-Daulah's Tomb**—affectionately known as the "Baby Taj" for its exquisite marble latticework and precursor design—alongside nearby **Chini Ka Rauza**.
+Drive northwest to **Sikandra** to explore **Akbar's Tomb**, set inside a peaceful deer-dotted garden, and stop at **Guru Ka Tal**, a revered Sikh pilgrimage shrine.
+If time permits before your evening train or highway drive back, take a half-day excursion 38 km west to the UNESCO-listed ghost city of **Fatehpur Sikri**, admiring the towering Buland Darwaza, Panch Mahal, and Tomb of Salim Chishti.
+
+## FAQs and Tips for Visiting Agra
+
+The best time to visit Agra is from October to March when days are pleasantly mild for walking open monument courtyards; carry warm layers in December and January and anticipate early morning river fog.
+The **Taj Mahal is closed to general visitors every Friday**, so plan your monument schedule around Saturday–Thursday and book entry tickets (including the main mausoleum add-on) online in advance.
+Strict security applies at the Taj Mahal: mobile chargers, power banks, tripods, drones, food items, tobacco, and large bags are prohibited—carry only your phone, camera, wallet, and a small water bottle.
+Private petrol and diesel vehicles must park around 500 meters from the Taj Mahal gates; take the clean electric shuttle carts, e-rickshaws, or walk to the East and West Gates.
+Buy authentic **Petha** and **Dal Moth** from reputed shops in Sadar Bazaar or Hari Parwat, hire only government-approved licensed guides at ASI counters, and keep a mix of UPI and cash for local e-rickshaws and street eats.
 
 <div class="pa-carousel-widget" style="width:100%; height:480px; display:none;"
   data-link="https://www.thrillophilia.com/things-to-do-in-agra"

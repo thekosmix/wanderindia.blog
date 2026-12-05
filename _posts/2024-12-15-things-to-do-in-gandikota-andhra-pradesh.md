@@ -22,22 +22,53 @@ faq:
   - question: "Can we camp inside Gandikota?"
     answer: "Yes, camping on the cliffs near the gorge is a highly popular activity in Gandikota. There are various local adventure groups that organize tent camping, campfires, and trekking activities."
 ---
-Gandikota, often referred to as the "Grand Canyon of India," is a village in the Kadapa district of Andhra Pradesh, famous for its stunning gorge.
+Gandikota, often referred to as the "Grand Canyon of India," is a historic village in the Kadapa (YSR) district of Andhra Pradesh, famous for its dramatic red-stone gorge.
 
 The gorge is formed by the Penna River cutting through the Erramala Hills. The imposing Gandikota Fort, dating back to the 13th century, stands guard on the edge of this gorge, offering breathtaking views. Within the fort's walls, visitors can explore ancient temples like the Madhavaraya Swamy and Raghunatha Swamy temples, as well as a Jama Masjid, reflecting the area's diverse history. The primary draw, however, remains the stunning natural landscape, with opportunities for trekking, camping, and capturing memorable photographs of the dramatic cliffs and river below.
 
-**Places to visit in Gandikota**
-1. Gandikota Fort: Explore the ruins of this imposing fort, with its massive walls, gateways, and historical structures.
-2. The Canyon/Gorge: The breathtaking gorge carved by the Pennar River is the main attraction, offering spectacular views and photo opportunities.
-3. Madhavaraya Swamy Temple: An ancient temple within the fort dedicated to Lord Vishnu.
-4. Juma Masjid: A mosque within the fort, reflecting the diverse history of the region.
-5. Raghunatha Swamy Temple: Another temple within the fort complex.
+## Places to Visit in Gandikota
 
-**Things to do in Gandikota**
-1. Explore the fort: Wander through the ruins, imagining the fort's past glory.
-2. Trekking and camping: The surrounding area offers opportunities for trekking and camping, allowing you to experience the natural beauty of the region.
-3. Photography: Capture the stunning views of the gorge and the fort, especially during sunrise and sunset.
-4. Visit the nearby Belum Caves: These impressive caves are the second-largest natural caves in the Indian subcontinent and are worth a visit if you're in the area.
+1. **Gandikota Fort:** Explore the ruins of this imposing fort, with its massive red-sandstone walls, gateways, ancient granary, and historical structures.
+2. **The Canyon/Gorge:** The breathtaking gorge carved by the Penna (Pennar) River is the main attraction, offering spectacular views and photo opportunities.
+3. **Madhavaraya Swamy Temple:** An ancient Vijayanagara-era temple within the fort dedicated to Lord Vishnu, noted for its carved pillars and towering gopuram.
+4. **Juma Masjid:** A grand mosque within the fort complex featuring twin minarets and arched arcades, reflecting the region's diverse architectural heritage.
+5. **Raghunatha Swamy Temple:** Another historic temple inside the fort complex, standing near the edge of the rocky plateau.
+
+## Things to Do in Gandikota
+
+1. **Explore the Fort:** Wander through the fort walls, granary, and temple courtyards, soaking in centuries of Kakatiya, Vijayanagara, and Qutb Shahi history.
+2. **Trekking and Camping:** The surrounding cliffside area offers opportunities for trekking and tent camping under clear night skies, letting you experience the rugged beauty of the Erramala Hills.
+3. **Photography:** Capture sweeping views of the river bend, layered red cliffs, and fort ruins, especially during the golden light of sunrise and sunset.
+4. **Visit the Nearby Belum Caves:** Located about 60 km away, these impressive subterranean caves are the second-largest natural cave system in the Indian subcontinent and make an easy half-day excursion.
+
+## How to Reach Gandikota
+
+By Air: Kadapa Airport (CDP) is the nearest airport at 77 km away, offering regional flights from Hyderabad, Bengaluru, and Vijayawada; taxis connect Kadapa to Gandikota via Jammalamadugu.
+By Train: Jammalamadugu Railway Station (JMDG) is the closest railhead, located 18 km from Gandikota, while Tadipatri (around 45 km) and Kadapa Junction (about 80 km) serve a wider network of express trains.
+By Road: Gandikota is well connected by road from Bengaluru (roughly 280 km via Anantapur and Tadipatri) and Hyderabad (around 380 km via Kurnool and Nandyal). From Jammalamadugu town, auto-rickshaws and cabs cover the 18 km approach road to the fort.
+
+## 2-Day Itinerary for Gandikota
+
+### Day 1: Gandikota Fort Ruins and Gorge Sunset
+
+Arrive in Gandikota by early afternoon and check into the APTDC Haritha Resort or one of the local cliffside campsites near the fort.
+Walk through the formidable fort entrance to explore the historic **granary**, the finely sculpted **Madhavaraya Swamy Temple**, **Raghunatha Swamy Temple**, and the **Juma Masjid**.
+Continue past the ruins onto the rugged red boulders perched above the **Penna River gorge** to watch the canyon glow fiery orange at sunset.
+Spend the evening around a campfire (if camping) under remarkably clear, star-filled skies.
+
+### Day 2: Canyon Sunrise, Water Activities, and Belum Caves
+
+Wake up before dawn and scramble carefully across the viewpoints overlooking the **Penna River bend** for unforgettable sunrise views as morning mist lifts off the gorge.
+After breakfast, head down toward the river or nearby adventure zones for optional kayaking or ziplining before packing up.
+On your drive back, take a detour of about 60 km to **Belum Caves** near Kolimigundla, spending a couple of hours walking through its illuminated limestone chambers and stalactite formations before heading onward.
+
+## FAQs and Tips for Visiting Gandikota
+
+The best time to visit Gandikota is from September to February, when cooler winter breezes make fort walks, canyon hikes, and overnight camping comfortable.
+Wear sturdy, closed-toe trekking shoes with good grip, as reaching the best gorge viewpoints requires scrambling over uneven, sun-warmed boulders.
+Exercise extreme caution near the cliff edges, which have no guardrails—avoid walking out onto the rocks after dark.
+Carry hats, sunglasses, sunscreen, and plenty of drinking water while exploring the fort complex, since natural shade is scarce.
+Keep sufficient cash on hand for campsite fees, local guides, and snacks, as mobile signal and UPI connectivity can be patchy around the canyon.
 
 
 <div class="pa-carousel-widget" style="width:100%; height:480px; display:none;"

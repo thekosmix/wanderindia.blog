@@ -24,7 +24,7 @@ faq:
 ---
 Port Blair, the capital of Andaman & Nicobar Islands, is a haven for history buffs, nature lovers and Sea divers.
 
-<h2>Things to do in Port Blair</h2>
+## Things to do in Port Blair
 
 1. Visit Cellular Jail: A historic prison turned memorial, offering a poignant glimpse into India's struggle for independence. Do Enjoy the evening light and laser show.
 2. Ross Island: Visit the ruins of the British colonial settlement and enjoy stunning views.
@@ -33,6 +33,41 @@ Port Blair, the capital of Andaman & Nicobar Islands, is a haven for history buf
 5. National Marine Park: Discover the rich marine life of the Andaman Islands at the National Marine Park. Go snorkeling or scuba diving to explore coral reefs, encounter colorful fish, and perhaps even see a sea turtle.
 6. Naval Marine Museum Samudrika: Learn about the marine life of the Andaman Islands at this fascinating museum. See exhibits on marine biology, naval history, and the indigenous tribes of the islands.
 7. Corbyn's Cove Beach: Relax on this popular beach and enjoy the sunset views. There are also a few restaurants and cafes nearby where you can enjoy local cuisine.
+
+## How to Reach Port Blair
+
+By Air: Veer Savarkar International Airport (IXZ) in Port Blair is just 2 km from the town center and connects directly with Chennai, Kolkata, Bengaluru, Hyderabad, New Delhi, and Mumbai.
+By Train: None—the Andaman and Nicobar Islands are not connected to mainland India by rail.
+By Road: There is no road link from the Indian mainland, though Andaman Trunk Road (NH-4) connects Port Blair by road northwards to Baratang, Rangat, and Diglipur. Within Port Blair, auto-rickshaws, cabs, and rented scooters make local sightseeing convenient.
+By Sea: Government-run passenger vessels sail periodically between Port Blair's Haddo Wharf and Chennai, Kolkata, and Visakhapatnam (a 3 to 4-day voyage), while fast private and government ferries link Port Blair with Havelock (Swaraj Dweep) and Neil (Shaheed Dweep).
+
+## 3-Day Itinerary for Port Blair
+
+### Day 1: Corbyn's Cove Beach and Cellular Jail
+
+Arrive at Veer Savarkar International Airport, check into your hotel, and unwind with fresh coconut water by the bay.
+Spend the afternoon at **Corbyn's Cove Beach**, a palm-lined crescent coast close to town where you can relax on the sands, try jet-skiing or speed boating, and grab seafood at seaside cafes.
+In the late afternoon, tour the historic **Cellular Jail** (*Kala Pani*), exploring its poignant radial prison blocks and freedom-movement gallery, before staying for the moving evening **Light and Sound Show** in the central courtyard.
+
+### Day 2: Ross Island Ruins and Maritime Museums
+
+Board a morning boat from the Rajiv Gandhi Water Sports Complex / Aberdeen Jetty to **Ross Island (Netaji Subhas Chandra Bose Island)**. Wander among colonial-era church, bakery, and commissioner bungalow ruins draped in giant banyan roots while spotting tame deer and peacocks.
+Return to Port Blair for lunch and visit the **Samudrika Naval Marine Museum**—run by the Indian Navy—to see coral, shell, and marine life displays alongside exhibits on the islands' indigenous tribes.
+Cap off the day with an evening walk along **Marina Park** and **Flag Point**, watching ferries glide across the harbor.
+
+### Day 3: Mahatma Gandhi Marine National Park or Baratang Island
+
+Dedicate your final day to one of South Andaman's premier natural excursions. Drive 25 km southwest to Wandoor to enter the **Mahatma Gandhi Marine National Park**, taking a boat to **Jolly Buoy** or **Red Skin Island** for snorkeling, scuba diving, and glass-bottom boat rides over vibrant coral reefs.
+Alternatively, depart around 3:00 AM along the Andaman Trunk Road for a full-day trip to **Baratang Island**, cruising through dense mangrove creeks to reach the **Limestone Caves** and visiting the bubbling **Mud Volcano** before returning to Port Blair by evening.
+
+## FAQs and Tips for Visiting Port Blair
+
+The best time to visit Port Blair is from **October to May**, when calm seas and clear skies offer optimal visibility for snorkeling, diving, and island ferries; avoid peak monsoon months (June to September) when rough seas can disrupt boat schedules.
+Indian travelers do not need a special permit for Port Blair, Ross Island, or Baratang (though Baratang vehicles travel in timed Forest Department convoys through the Jarawa reserve), while foreign nationals must complete standard immigration/RAP formalities upon arrival; permits for **Jolly Buoy / Red Skin Island** must be booked at least a day in advance.
+Reserve **Cellular Jail Light and Sound Show** tickets and morning Ross Island boat tickets early, especially during December–January peak season.
+Pack light cotton clothing, reef-safe sunscreen, water shoes, and a hat, and strictly follow single-use plastic bans inside marine parks and beaches.
+Internet connectivity can be intermittent outside central Port Blair; keep adequate cash on hand alongside UPI for jetty fees, water sports, and Baratang roadside stops.
+
 
 
 <div class="pa-carousel-widget" style="width:100%; height:480px; display:none;"

@@ -28,12 +28,61 @@ It is located 268 km from the national capital New Delhi. Jaipur was founded in 
 
 Jaipur is a popular tourist destination in India and forms a part of the west Golden Triangle tourist circuit along with Delhi and Agra. It also serves as a gateway to other tourist destinations in Rajasthan such as Jodhpur, Jaisalmer, Udaipur and Mount Abu. 
 
-<h2>Things to do in Jaipur</h2>
+## Things to do in Jaipur
 
 Jaipur is the capital of the Indian state of Rajasthan. It is known for its rich cultural heritage and is home to a number of historical monuments, such as the City Palace, the Hawa Mahal, and the Amber Fort. Additionally, the city is home to a number of parks and gardens, such as the Central Park and the Albert Hall Museum. Jaipur is also home to a number of educational institutions, such as the University of Rajasthan and the Indian Institute of Technology. Additionally, the city is home to a number of religious sites, such as the Birla Mandir and the Govind Dev Ji Temple. Additionally, the city is home to a number of shopping centers, such as the Johari Bazaar and the Tripolia Bazaar.
 
 Jaipur is home to a number of tourist attractions, such as the City Palace, the Hawa Mahal, the Amber Fort, the Central Park, the Albert Hall Museum, the Birla Mandir, the Govind Dev Ji Temple, the Johari Bazaar, the Tripolia Bazaar, the Jantar Mantar, and the Jaigarh Fort. Additionally, the city is home to a number of parks and gardens, such as the Sisodia Rani Ka Bagh and the Vidyadhar Garden. Additionally, the city is home to a number of religious sites, such as the Galtaji Temple and the Moti Dungri Ganesh Temple. Additionally, the city is home to a number of shopping centers, such as the Raj Mandir and the World Trade Park.
 
+## How to Reach Jaipur
+
+By Air: Jaipur International Airport, Jaipur (12 km) in Sanganer connects the Pink City with direct flights from Delhi, Mumbai, Bengaluru, Hyderabad, Kolkata, and international destinations. Prepaid taxis and app-based cabs reach central Jaipur in about 30 minutes.
+
+By Train: Jaipur Junction Railway Station (3 km) is a major rail hub linked by fast trains—including the Shatabdi and Vande Bharat Express—to New Delhi, Agra, Jodhpur, Udaipur, and Mumbai. Auto-rickshaws, cabs, and the Jaipur Metro provide easy onward transit.
+
+By Road: Forming a key corner of India's Golden Triangle, Jaipur is smoothly connected via NH 48 from New Delhi (around 270 km) and NH 21 from Agra (around 240 km). Frequent RSRTC Volvo buses and private coaches arrive at Sindhi Camp Bus Stand from across North India.
+
+## 3-Day Itinerary for Jaipur
+
+### Day 1: Walled Pink City, Royal Palaces, and Bazaars
+
+Begin early at **Hawa Mahal** (Palace of Winds) to catch the morning sun illuminating its pink sandstone facade of 953 *jharokhas* before exploring the palace galleries overlooking the old city streets.
+
+Walk over to the adjacent **City Palace** complex to admire the Mubarak Mahal museum, the four seasonal gates of Pitam Niwas Chowk, and the grand Diwan-i-Khas. Right next door, visit **Jantar Mantar**, the UNESCO-listed 18th-century astronomical observatory featuring the monumental Samrat Yantra sundial.
+
+Stop by the revered **Govind Dev Ji Temple** in the palace gardens, then spend your afternoon browsing the vibrant lanes of **Johari Bazaar** for Kundan jewelry and **Tripolia Bazaar** for lac bangles and block-printed fabrics.
+
+Wrap up the evening with a show at the iconic Art Deco **Raj Mandir Cinema** or traditional *dal baati churma* at a heritage eatery along MI Road.
+
+### Day 2: Amer Fort, Jal Mahal, and Nahargarh Sunset
+
+Head north of the city in the morning toward **Amer Fort** (Amber Fort), pausing on the causeway of Man Sagar Lake to photograph **Jal Mahal** framed by the Aravalli hills. Inside Amer Fort, explore the grand Jaleb Chowk courtyard, Diwan-e-Aam, the glittering **Sheesh Mahal** (Mirror Palace), and the Kesar Kyari gardens below, along with nearby **Panna Meena Ka Kund** stepwell.
+
+Continue up the hilltop ridge to **Jaigarh Fort**, connected to Amer by fortified passages and home to the colossal **Jaivana Cannon** and sweeping views over the Aravalli valley.
+
+In the late afternoon, drive across the ridge road to **Nahargarh Fort**, renowned for its Madhavendra Bhawan suites and breathtaking sunset panoramas across the entire Pink City skyline.
+
+### Day 3: Museums, Temples, and Garden Heritage
+
+Start your final morning at the **Albert Hall Museum** in Ram Niwas Garden, admiring its Indo-Saracenic architecture and diverse collections of Rajasthani miniature paintings, royal armory, carpets, and antiquities.
+
+Head south to visit the serene white marble **Birla Mandir** (Laxmi Narayan Temple) and the nearby **Moti Dungri Ganesh Temple** nestled below a small hilltop fortress.
+
+In the afternoon, travel east along the Agra road to **Sisodia Rani Ka Bagh** and **Vidyadhar Garden**, terraced Mughal-style gardens adorned with fountains and painted pavilions, before visiting **Galtaji Temple** (Monkey Temple), a tranquil pilgrimage site tucked into a rocky gorge around natural springs.
+
+Spend your evening strolling through **Central Park** or shopping and dining at **World Trade Park** before departing.
+
+## FAQs and Tips for Visiting Jaipur
+
+The best time to visit Jaipur is from **October to March**, when daytime temperatures remain comfortable for climbing hilltop forts and walking through the bustling Pink City bazaars.
+
+Buy the **Rajasthan Tourism composite ticket** (valid for two days) at major monument counters; it covers Amber Fort, Hawa Mahal, Jantar Mantar, Nahargarh Fort, Albert Hall Museum, and Sisodia Rani Ka Bagh at significant savings over individual entries.
+
+Navigate the walled city effortlessly with e-rickshaws, auto-rickshaws, or the **Jaipur Metro** (connecting Badi Chaupar near Hawa Mahal to Mansarovar), while hiring a cab or day-chartered auto works best for the Amer–Jaigarh–Nahargarh circuit.
+
+Wear breathable cottons, a sun hat, and sturdy walking shoes—Amer, Jaigarh, and Nahargarh involve long cobbled ramps and steep staircases.
+
+Digital UPI payments are widely accepted across hotels, cafes, and major emporiums, though carrying small cash notes is useful for street snacks, auto-rickshaw fares, and market bargaining; dress modestly when visiting temples such as Govind Dev Ji, Birla Mandir, and Galtaji.
 
 <div class="pa-carousel-widget" style="width:100%; height:480px; display:none;"
   data-link="https://traveltriangle.com/blog/things-to-do-in-jaipur/"

@@ -28,6 +28,52 @@ Agatti Island is a 7.6 km long island, situated on a coral atoll called Agatti a
 
 The climate of Agatti is similar to the climatic conditions of Kerala. March to May is the hottest period of the year. The temperature ranges from 25oC to 35oC and humidity ranging from 70 -76 per cent for most of the year. The average rainfall received is 1600 mm a year. Monsoon prevails here from 15th May to 15th September. The monsoon period raises temperature to the mercury level between 27- 30 degrees. During the monsoon time, boats are not allowed outside the lagoon because of the violent sea. The presence of the reef maintains calm at the lagoon.
 
+## How to Reach Agatti
+
+By Air: Agatti Airport (AGX) is located right on Agatti Island (0 km from the island's resorts) and is the sole airport in Lakshadweep, served by direct flights from Cochin International Airport (COK) in Kochi.
+By Train: There is no railway network in Lakshadweep; the nearest major railhead is Ernakulam Junction Railway Station (ERS) in Kochi, about 460 km away on the Kerala mainland, from where travelers connect by flight or passenger ship.
+By Sea: Passenger ships operated by the Lakshadweep Administration (SPORTS) sail periodically from Kochi port to Agatti and neighboring islands, with voyages typically taking 14 to 18 hours depending on sea conditions.
+By Road: Spanning 7.6 km in length, Agatti has a single paved coastal road easily explored via local auto-rickshaws, rented bicycles, or resort transfers.
+
+## 5-Day Itinerary for Agatti
+
+### Day 1: Arrival on the Coral Airstrip and Lagoon Sunset
+
+Touch down at Agatti Airport—renowned for one of India's most scenic runway approaches over turquoise reefs—and transfer directly to your beachfront cottage or tourist complex.
+Spend your afternoon relaxing along the soft white sands of Agatti's western lagoon beach, taking a gentle swim in the calm, reef-protected shallows.
+End your first day with a tranquil sunset walk along the shoreline as local fishing boats return to the jetty under pastel skies.
+
+### Day 2: Coral Reef Snorkeling and Kalpitty Island Excursion
+
+Start your morning discovering Agatti's vibrant underwater world with a guided snorkeling or introductory scuba diving session inside the lagoon, swimming beside parrotfish, sea turtles, and colorful coral heads.
+After a fresh island lunch of spiced reef fish and coconut-infused curries, take a short boat ride to uninhabited Kalpitty Island just off the southern tip of Agatti.
+Explore Kalpitty's quiet sandy coves and rocky reef edges before watching the sun dip into the Arabian Sea.
+
+### Day 3: Island-Hopping to Bangaram Atoll and Thinnakara
+
+Set out after breakfast on a motorized boat excursion across the open channel to Bangaram Island and neighboring Thinnakara Island in the adjacent atoll north of Agatti.
+Walk along shimmering sandbars emerging at low tide, try kayaking or paddleboarding over crystal-clear water, and watch stingrays and reef sharks glide gracefully through the shallows.
+Return to Agatti by late afternoon for a peaceful evening beneath swaying coconut palms.
+
+### Day 4: Glass-Bottom Boating, Lagoon Sports, and Island Heritage
+
+Spend the morning aboard a glass-bottom boat gliding above thriving coral gardens along the outer reef edge, or try windsurfing and kayaking across the glassy lagoon.
+In the afternoon, rent a bicycle or take an auto-rickshaw along Agatti's coastal lane to experience quiet island village life and stop by the Golden Jubilee Museum to browse local cultural exhibits.
+Observe traditional coir-making and tuna drying near the harbor before enjoying dinner by the sea.
+
+### Day 5: Sunrise Shoreline Walk and Departure
+
+Wake early for a serene sunrise stroll along Agatti's eastern shore, watching hermit crabs scurry across coral sand in the morning breeze.
+Enjoy a relaxed breakfast of traditional Lakshadweep *appam* or *parotta* with fish curry before making the quick transfer back to Agatti Airport for your return flight to Kochi.
+
+## FAQs and Tips for Visiting Agatti
+
+The best time to visit Agatti is from October to May, when clear skies and calm seas make snorkeling, diving, and inter-island boat trips ideal; rough monsoon swells from mid-May to mid-September restrict boat operations outside the lagoon.
+An official Lakshadweep Entry Permit is mandatory for all Indian and foreign tourists; arrange your permit and accommodation well ahead through SPORTS or an authorized local tour operator.
+Carry sufficient cash in Indian Rupees, as ATM availability on the island is limited and UPI or mobile data connectivity (mainly BSNL and Airtel) can be intermittent.
+Pack reef-safe sunscreen, polarized sunglasses, a wide-brimmed hat, and sturdy water shoes to protect your feet from coral fragments in shallow water.
+Respect local island culture by dressing modestly when walking through residential village areas, and note that alcohol is prohibited on inhabited islands like Agatti.
+Book Kochi–Agatti flights and Bangaram boat excursions early, as aircraft seats and resort capacities are tightly regulated to preserve the island's fragile ecosystem.
 
 <div class="pa-carousel-widget" style="width:100%; height:480px; display:none;"
   data-link="https://lakshadweep.gov.in/tourist-place/agatti/"

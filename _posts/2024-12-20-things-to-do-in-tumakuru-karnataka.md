@@ -22,19 +22,48 @@ faq:
   - question: "Can we climb Devarayanadurga Hill, and how many steps are there?"
     answer: "Yes, Devarayanadurga is a popular hill station that can be climbed. The Shri Yoga Narasimha Swamy Temple is situated at the hilltop. There are approximately 250 well-maintained stone steps to reach the temple at the summit, offering panoramic views of the surrounding hills and forests."
 ---
-Tumakuru, also known as Tumkur, is a city located in the southern part of Karnataka, India. It's about 70 km northwest of Bangalore. 
+Tumakuru, also known as Tumkur, is a historic city in southern Karnataka, located about 70 km northwest of Bengaluru along the Bengaluru–Pune highway corridor.
 
-Tumakuru's history dates back to around 400 AD with the discovery of copper plates of the Ganga Dynasty. The city's name is believed to be derived from "Tummeghuru," its original name. Historically, it was part of the Mysore Kingdom and has seen the influence of various dynasties. 
+Tumakuru's history dates back to around 400 AD, evidenced by the discovery of copper plates from the Western Ganga Dynasty. The city's name is believed to have evolved from "Tummeghuru," its earlier name, and over the centuries it came under the influence of prominent South Indian kingdoms including the Rashtrakutas, Hoysalas, Vijayanagara Empire, and the Mysore Kingdom.
 
-It has small hills filled with lush green jungle which provides excellent driveaway with natural scenic beauty. You can drive to the top of Devarayana Durga hills and witness mesmerising sunset here.
+Surrounded by rocky hillocks, scrub forests, and tranquil lakes, Tumakuru makes for a refreshing getaway rich in spiritual heritage and scenic drives. You can wind your way up the forested slopes of Devarayanadurga Hills to take in sweeping valley views and a mesmerizing sunset.
 
-<h2>Places to visit in Tumakuru</h2>
+## Places to Visit in Tumakuru
 
-1. Siddaganga Matha: This is a prominent Veerashaiva monastery that provides free education and accommodation to thousands of students. It's a major landmark and a center for social and educational activities.
-2. Devarayanadurga: A hill station with temples and natural beauty, it's a popular spot for trekking and pilgrimage. The top temple, Shri Yoga Lakshminarasimha Swamy Temple, has 250 stairs climb on top. From there you can witness the scenic sunset.
-3. Mandaragiri Hill: Known for its Jain temples and the monolithic statue of Chandragupta Maurya.
-4. Namada Chilume: A natural spring that comes out of stone said to be created by Lord Rama. The source of the water is still not known till date.
-5. India Food Park: Tumakuru hosts India's first mega food park, a project of the Ministry of Food Processing.
+1. **Siddaganga Matha:** A prominent Veerashaiva monastery that provides free education, food, and accommodation to thousands of students. It is a major spiritual landmark and a renowned center for social and educational service.
+2. **Devarayanadurga:** A scenic hill station and reserve forest dotted with ancient temples and rocky outcrops, popular for short treks and weekend drives. The hilltop Shri Yoga Lakshminarasimha Swamy Temple is reached via roughly 250 stone steps and offers panoramic sunset views.
+3. **Mandaragiri Hill:** Also known as Basadi Betta, this serene Jain pilgrimage site is famous for its hilltop temples, the distinctive peacock-feather-shaped Guru Mandir, and the monolithic statue of Chandragupta Maurya.
+4. **Namada Chilume:** A perennial natural spring emerging directly from a rock formation inside the Devarayanadurga forest, steeped in legend as having been created by Lord Rama.
+5. **India Food Park:** Located in the Vasanthanarasapura industrial zone near Tumakuru, this facility is India's first mega food park established under the Ministry of Food Processing.
+
+## How to Reach Tumakuru
+
+By Air: The nearest airport is Kempegowda International Airport, Bengaluru (85 km), which connects to major domestic and international destinations. From the airport, Tumakuru is roughly a 1.5 to 2-hour drive via highway connectors and NH 48.
+By Train: Tumakuru Railway Station (2 km) sits close to the city center on the Bengaluru–Hubballi/Mumbai rail line, with frequent express and passenger trains from Bengaluru City (SBC) and Yesvantpur (YPR).
+By Road: Tumakuru lies directly on National Highway 48 (NH 48), around 70 km northwest of Bengaluru. Frequent KSRTC buses, state express coaches, and private cabs operate throughout the day, making it an easy 1.5 to 2-hour road trip.
+
+## 2-Day Itinerary for Tumakuru
+
+### Day 1: Spiritual Heritage, Sacred Springs, and Hilltop Sunsets
+
+Arrive in Tumakuru in the morning and start your exploration at **Siddaganga Matha** near Kyathasandra. Walk through the peaceful monastery complex, observe its longstanding tradition of *Dasoha* (free community dining and education), and stop nearby in Kyathasandra to sample Tumakuru's famous *thatte idli* served with spicy chutneys.
+In the afternoon, drive east into the forested hills toward **Namada Chilume**, a quiet natural spring emerging from stone amidst shaded trees and a small deer park nearby.
+Continue up the winding forest road to **Devarayanadurga**. Begin at the **Bhoga Narasimha Swamy Temple** nestled in the lower hills before climbing the roughly 250 well-laid stone steps to the **Shri Yoga Lakshminarasimha Swamy Temple** at the summit. Stay until dusk to watch the sun dip behind the surrounding rocky ridges and forested valleys.
+
+### Day 2: Jain Pilgrimage Hills, Lakes, and Local Landmarks
+
+Begin your second day early with a drive to **Mandaragiri Hill** (Basadi Betta), located south of the city near Panditanahalli. Climb the rock-cut steps up the granite hillock to admire the ancient Digambara Jain basadis, the striking peacock-feather-shaped Guru Mandir, the monolithic statue of Chandragupta Maurya, and sweeping views of the adjoining Maidala Lake.
+Return toward town for a relaxed stroll along **Amanikere Lake**, followed by a hearty South Indian lunch at a local eatery.
+In the afternoon, head north along the highway corridor to see the **India Food Park** at Vasanthanarasapura (the country's first mega food park) or explore Tumakuru's local markets for regional snacks and sweets before heading back to the railway station or driving out along NH 48.
+
+## FAQs and Tips for Visiting Tumakuru
+
+The best time to visit Tumakuru is from October to March, when daytime temperatures are mild and ideal for climbing temple steps and exploring outdoor hill viewpoints.
+While KSRTC buses connect Tumakuru city well, hiring a cab, driving your own vehicle, or renting a two-wheeler makes it much easier to cover outlying spots like Devarayanadurga, Namada Chilume, and Mandaragiri Hill.
+Wear sturdy, comfortable footwear with good grip for the ~250 stone steps at Devarayanadurga and the steep rock-cut steps at Mandaragiri, and carry water bottles and sun protection.
+Dress modestly when visiting Siddaganga Matha, the Narasimha temples, and the Mandaragiri Jain temples, and be prepared to remove your footwear before entering sacred precincts.
+Devarayanadurga forest and Namada Chilume have active troops of monkeys—avoid carrying open food packets in hand, and plan your hill descent before nightfall as forest roads have limited lighting.
+UPI and digital payments are widely accepted across Tumakuru town and highway eateries, though carrying some small cash is helpful for temple offerings, parking charges, and local stalls near the hills.
 
 <div class="pa-carousel-widget" style="width:100%; height:480px; display:none;"
   data-link="https://www.tripadvisor.in/Attractions-g858478-Activities-Tumkur_Tumkur_District_Karnataka.html"

@@ -28,12 +28,61 @@ Udaipur is home to a number of historical monuments, including the City Palace, 
 
 Known to many as City of Lakes or Venice of the East, [Udaipur](https://www.justwravel.com/) is one of the charming cities lying deep in the western reaches of Rajasthan. The city has a rich history that runs more than a thousand years deep. Udaipur is primarily known for its lakes, palaces, forts, and gardens. However, it also offers many engaging activities to tourists of all ages. Read on as we explore and ponder on the various things to do in Udaipur that makes it such an enticing place to visit for people all around the world.
 
-<h2>Things to do in Udaipur</h2>
+## Things to do in Udaipur
 
 If you truly want to experience Royalty, take a breeze of fresh air and have spicy Rajasthani food, then you should definitely visit Udaipur. Make sure you put up at a hotel with a lake view, getting that early mornng view from your hotel's balcony would be a good start for your day.
 
 Udaipur is home to a number of cultural attractions, such as the Bagore Ki Haveli, the Jagdish Temple, and the Saheliyon Ki Bari. The city is also home to a number of other activities, such as boating, horse riding, and hot air ballooning. Udaipur is also home to a number of other festivals, such as the Mewar Festival, the Gangaur Festival, and the Shilpgram Festival. The city is also home to a number of other attractions, such as the City Palace, the Jag Mandir Palace, and the Lake Palace. Udaipur is also home to a number of other activities, such as shopping, dining, and entertainment.
 
+## How to Reach Udaipur
+
+By Air: Maharana Pratap Airport, Udaipur (22 km) in Dabok connects the City of Lakes with regular direct flights from Delhi, Mumbai, Jaipur, Bengaluru, and Hyderabad. Prepaid taxis and app-based cabs reach the lakeside old city in 35 to 45 minutes.
+
+By Train: Udaipur City Railway Station (3 km) offers direct rail connectivity to Jaipur, Delhi, Mumbai, Ahmedabad, and Chittorgarh, with Rana Pratap Nagar serving as an additional city stop. Auto-rickshaws and cabs are available outside the station around the clock.
+
+By Road: Udaipur lies along National Highway 48 (NH 48) and NH 27, making it a popular road trip from Ahmedabad (260 km), Mount Abu (165 km), Jodhpur (250 km), and Jaipur (395 km). RSRTC Volvo buses and private coaches operate daily into Udaipole Bus Stand.
+
+## 3-Day Itinerary for Udaipur
+
+### Day 1: City Palace, Jagdish Temple, and Lake Pichola Sunset
+
+Start your morning at the majestic **City Palace**, overlooking the eastern shore of Lake Pichola. Wander through its interconnected Mewar-era courtyards, the peacock mosaics of Mor Chowk, Sheesh Mahal, Zenana Mahal, and the museum galleries showcasing royal paintings and armory.
+
+Walk a few minutes north to the 17th-century **Jagdish Temple**, admired for its intricately carved stone pillars and soaring *shikhara*, then stroll through the colorful lanes of **Bada Bazaar** and **Hathi Pol** for miniature paintings, silver jewelry, and embroidered *juttis*.
+
+In the late afternoon, take a **sunset boat ride on Lake Pichola** from Bansi Ghat or Rameshwar Ghat, gliding past the white marble **Lake Palace (Jag Niwas)** and stepping ashore at **Jag Mandir** island palace as the Aravalli ridges turn golden.
+
+End your evening at **Gangaur Ghat** and **Bagore Ki Haveli** to watch the lively *Dharohar* folk dance and puppet show before dining at a lakeside rooftop restaurant.
+
+### Day 2: Fateh Sagar Lake, Saheliyon Ki Bari, and Monsoon Palace
+
+Begin the morning with a breezy walk or cycle along **Fateh Sagar Lake**, where speedboats ferry visitors out to **Nehru Park** on its central island.
+
+Nearby, explore **Saheliyon Ki Bari** (Garden of the Maidens), an 18th-century royal garden famed for its lotus pools, marble pavilions, and rain-mimicking fountains, followed by a stop at **Moti Magri** (Pearl Hill) for panoramic lake views and the bronze statue of Maharana Pratap.
+
+In the afternoon, visit **Shilpgram**, a rural arts and crafts complex 3 km west of town featuring traditional Rajasthani huts, pottery, and handloom artisans.
+
+Drive up the winding Aravalli hill road before sunset to the **Monsoon Palace (Sajjangarh Fort)** for sweeping 360-degree views of Udaipur's interconnected lakes, palaces, and surrounding hills.
+
+### Day 3: Ambrai Ghat, Karni Mata Ropeway, and Mewari Cuisine
+
+Spend your final morning soaking in the quiet atmosphere at **Ambrai Ghat** on the western bank of Lake Pichola, offering one of the finest postcard views of the City Palace across the water, or take a short morning drive out to **Badi Lake** (Bahubali Hills) for serene Aravalli scenery.
+
+Back near Dudh Talai, ride the **Karni Mata Ropeway** up Machla Magra hill for another classic bird's-eye panorama of Lake Pichola and the old city skyline, and optionally stop by the **Vintage and Classic Car Museum**.
+
+Conclude your trip with a traditional Mewari lunch featuring *dal baati churma* and *gatte ki sabzi* before heading to the railway station or airport.
+
+## FAQs and Tips for Visiting Udaipur
+
+The best time to visit Udaipur is from **October to March**, when crisp evenings and pleasant daytime weather make boat rides, palace tours, and lakeside dining ideal; post-monsoon months (October–November) also showcase the lakes at their fullest.
+
+Consider staying in a **lake-view hotel** around Lal Ghat, Chandpole, or Ambamata for sunrise views over Lake Pichola, and book **Bagore Ki Haveli Dharohar** show tickets early in the evening during peak winter weekends.
+
+Because the narrow old-city lanes around City Palace and Jagdish Temple have restricted four-wheeler access and heavy pedestrian traffic, explore on foot or by **auto-rickshaw**, reserving a cab for Monsoon Palace, Shilpgram, and Badi Lake.
+
+Wear comfortable walking shoes for the long courtyards and staircases inside City Palace, and carry a light jacket or shawl for breezy sunset boat rides and winter evenings on rooftop terraces.
+
+Dress modestly and remove footwear at Jagdish Temple and Karni Mata Temple; UPI payments are accepted at most hotels, boat counters, and restaurants, while keeping small cash handy is helpful for auto rides and local market purchases.
 
 <div class="pa-carousel-widget" style="width:100%; height:480px; display:none;"
   data-link="https://www.justwravel.com/"

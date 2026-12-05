@@ -28,11 +28,57 @@ It hosts important religious events and serving as a gateway to several prominen
 
 According to Puranic legend, Haridwar, along with Ujjain, Nashik and Prayagraj (Allahabad), is one of four sites where drops of amrita, the elixir of immortality, accidentally spilled over from a kumbha (pitcher) while being carried by the celestial bird Garuda during the samudra manthan, or churning of the ocean of milk.[6] Brahma Kund, the spot where the amrita fell, is located at Har ki Pauri (literally, "footsteps of the Lord") and is considered to be the most sacred ghat of Haridwar. It is also the primary centre of the Kanwar pilgrimage, in which millions of participants gather sacred water from the Ganges and carry it across hundreds of miles to dispense as offerings in Shiva shrines.
 
-<h2>Things to do in Haridwar</h2>
+## Things to Do in Haridwar
 
 Haridwar is a holy city located in the state of Uttarakhand in India. It is one of the seven holiest places for Hindus and is located on the banks of the Ganges River. The city is home to numerous temples, ashrams, and ghats, which are visited by pilgrims from all over the world. Haridwar is also home to a number of festivals and fairs, such as the Kumbh Mela, which is held every 12 years. The city is also home to a number of adventure activities, such as river rafting, trekking, and camping. Additionally, the city is home to a number of restaurants and cafes, offering a variety of local and international cuisines.
 
 Haridwar presents a kaleidoscope of Indian culture and development. In sacred writings, it has been differently specified as Kapilsthan, Gangadwar and Mayapuri. It is additionally a gateway for the Chota Char Dham (the four principal pilgrim destinations in Uttarakhand). Subsequently, Shaivites (devotees of Shiva) and Vaishavites (devotees of Vishnu) call the city Hardwar and Haridwar, respectively, Har meaning Shiva and Hari Vishnu.
+
+## How to Reach Haridwar
+
+By Air: Jolly Grant Airport, Dehradun (38 km) is the nearest airport, offering regular flights from Delhi, Mumbai, and Bengaluru. Taxis and buses make the transfer to Haridwar in about 1 hour.
+
+By Train: Haridwar Junction Railway Station (1 km) sits right in the heart of the city and is exceptionally well-connected to New Delhi, Dehradun, Varanasi, and major Indian rail hubs via express and Shatabdi trains.
+
+By Road: Haridwar lies along National Highway 334, around 215 km northeast of Delhi. Frequent Uttarakhand Transport (UTC) buses, Volvo coaches, and private taxis connect it seamlessly with Delhi, Rishikesh (24 km), and Dehradun (54 km).
+
+## 3-Day Itinerary for Haridwar
+
+### Day 1: Sacred Ghats and the Grand Ganga Aarti
+
+Arrive in Haridwar and check into a hotel or ashram near the riverfront. Begin your spiritual walk at **Har Ki Pauri**, the city's most revered ghat, where devotees gather at **Brahma Kund** for a purifying dip in the swift waters of the Ganga.
+
+Explore the bustling lanes of **Bara Bazaar** and **Moti Bazaar** right behind the ghats, browsing copperware, *rudraksha* beads, and sampling iconic Haridwar street fare like hot *aloo poori*, *kachori*, and crisp *jalebis*.
+
+Arrive back at Har Ki Pauri at least 45 minutes before dusk to secure a clear viewing spot for the unforgettable evening **Ganga Aarti**, as priests raise towering brass fire lamps in unison while hundreds of glowing leaf-boat *diyas* float downstream.
+
+### Day 2: Hilltop Siddha Peeth Shrines and Kankhal Ashrams
+
+Start your morning with a ride on the Udan Khatola ropeway—or hike the hillside steps—up to **Mansa Devi Temple** atop Bilwa Parvat, enjoying sweeping views across the Shivalik foothills and the braided river channels below.
+
+Next, cross the Ganga toward Neel Parvat and take the cable car to **Chandi Devi Temple**, an ancient hilltop shrine revered as one of the city's major Siddha Peeths.
+
+Spend the afternoon in historic **Kankhal**, visiting the **Daksh Mahadev Temple**, exploring the serene grounds of **Shantikunj**, and touring the eight-storied **Bharat Mata Mandir**, dedicated to India's cultural and spiritual heritage.
+
+### Day 3: Rajaji Wildlife Safari and Quiet River Walks
+
+Take an early morning jeep safari into the **Chilla Range of Rajaji National Park** (about 10 km from town), where Shivalik forests along the Ganga shelter wild elephants, spotted deer, sambar, and rich birdlife.
+
+Return to the city for a peaceful midday visit to the ancient **Maya Devi Temple** and the mirror-and-glass adorned **Pawan Dham** temple.
+
+Conclude your stay with a quiet late-afternoon stroll along **Birla Ghat** or **Saptrishi Ashram**, soaking in the cool evening breeze and temple bells before your onward journey.
+
+## FAQs and Tips for Visiting Haridwar
+
+The best time to visit is from October to February, when daytime temperatures are cool and comfortable for walking between ghats and climbing temple ridges.
+
+Haridwar is a strictly vegetarian and alcohol-free pilgrimage city; non-vegetarian food and liquor are prohibited by law within municipal limits.
+
+Reach Har Ki Pauri 45 to 60 minutes early for the evening Ganga Aarti to find seating along the steps, and keep valuables secure in crowded areas.
+
+Auto-rickshaws and e-rickshaws are the easiest way to navigate the busy old-town streets; consider purchasing a combined ropeway ticket if you plan to visit both Mansa Devi and Chandi Devi temples in one day.
+
+Wear modest clothing and easy-to-remove footwear for frequent temple and ghat visits, and carry some cash alongside UPI for shoe-keeping counters, *diya* offerings, and small bazaar stalls.
 
 
 <div class="pa-carousel-widget" style="width:100%; height:480px; display:none;"

@@ -33,7 +33,7 @@ Beyond its spiritual significance, Amritsar is also a vibrant city with a rich h
 
 Amritsar is also a great place to learn about the history of the partition of India in 1947.  The Jallianwala Bagh complex is a memorial to the peaceful protesters who were massacred by British troops in 1919.  Visitors can also visit the Wagah Border, where an elaborate flag-lowering ceremony takes place every evening between the Indian Border Security Force and the Pakistan Rangers.
 
-<h2>Places to visit in Amritsar</h2>
+## Places to visit in Amritsar
 
 1. Golden Temple (Harmandir Sahib):The holiest pilgrimage site for Sikhs, this iconic temple features a shimmering gold dome and intricate marble architecture. It's a place of peace and tranquility, open to visitors of all faiths for prayer and meditation.
 2. Durgiana Temple: A stunning Hindu temple dedicated to Goddess Durga. The sprawling complex features a lotus-shaped pool reflecting the golden facade, creating a mesmerizing spectacle.
@@ -43,6 +43,43 @@ Amritsar is also a great place to learn about the history of the partition of In
 6. Gobindgarh Fort:This historical fort houses a museum showcasing the Sikh martial history. Visitors can enjoy live demonstrations of sword fighting and other traditional activities.
 7. Khalsa College:A renowned educational institution established in the late 19th century. The beautiful red-brick architecture and historical significance make it a popular tourist spot.
 8. Hall Bazaar: Immerse yourself in the bustling atmosphere of Amritsar's main bazaar. Here you can find a plethora of shops selling traditional Punjabi handicrafts, textiles, spices, and souvenirs.
+
+## How to Reach Amritsar
+
+By Air: Sri Guru Ram Dass Jee International Airport, Amritsar (11 km northwest of the city center), receives regular direct flights from Delhi, Mumbai, Bengaluru, Chandigarh, and select international hubs. Prepaid taxis and app-based cabs reach the old city in around 25 to 30 minutes.
+By Train: Amritsar Junction Railway Station (2 km from the Golden Temple area) is a major Northern Railway railhead served by fast Shatabdi and Vande Bharat trains from New Delhi alongside long-distance connections across India.
+By Road: Amritsar sits along the historic Grand Trunk Road (NH-3 and NH-54), offering smooth highway links from Jalandhar (80 km), Chandigarh (230 km), and Pathankot (110 km). Frequent state-run and luxury Volvo buses run from Delhi and Chandigarh to Amritsar Bus Stand.
+
+## 3-Day Itinerary for Amritsar
+
+### Day 1: The Golden Temple and Historic Old City
+
+Arrive in Amritsar, check into your hotel, and begin your morning at **Harmandir Sahib (Golden Temple)**. Walk barefoot along the serene marble *parikrama* around the Amrit Sarovar, listen to live *Gurbani* hymns drifting from the sanctum, and experience the humility of dining at the **Guru Ka Langar** community kitchen.
+A short walk east along Heritage Street brings you to **Jallianwala Bagh**, the tranquil garden memorial preserving the bullet-marked brick walls, Martyrs' Well, and eternal flame honoring the victims of the 1919 massacre.
+In the afternoon, step inside the historic Town Hall building to visit the **Partition Museum**, where personal belongings, archival photographs, and recorded testimonies vividly recount the human story of 1947.
+Return to the Golden Temple complex after dusk to witness the gilded shrine glowing against the night water and watch the ceremonial **Palki Sahib** procession before ending the evening with classic Punjabi dishes at a traditional *dhaba*.
+
+### Day 2: Forts, Bazaars, and the Attari–Wagah Border
+
+Begin your day at **Durgiana Temple** near Hathi Gate, admiring its ornate silver doors and golden-domed shrine rising from the middle of a serene water tank.
+Continue to **Gobindgarh Fort**, the historic 18th-century stronghold associated with Maharaja Ranjit Singh, to tour the Sikh martial heritage museum, Toshakhana exhibits, and live cultural performances.
+Spend midday wandering the bustling lanes of **Hall Bazaar** and **Katra Jaimal Singh Market** for embroidered *phulkari* dupattas and handcrafted *juttis*, stopping for flaky Amritsari *kulcha* served with spiced *chole* and a tall glass of creamy *lassi*.
+By 3:00 PM, head 30 km west along Attari Road to the **Attari–Wagah Border** to secure stadium seating for the spirited Beating Retreat flag-lowering ceremony conducted by the Border Security Force (BSF) and Pakistan Rangers at sunset.
+
+### Day 3: Heritage Campuses and Culinary Walks
+
+Start the morning at **Khalsa College** along GT Road, strolling beneath the grand Indo-Saracenic red-brick arches, domes, and manicured lawns of this landmark 1892 institution.
+Drive a short distance further to the **Punjab State War Heroes' Memorial & Museum**, anchored by its towering 45-meter sword monument, to explore galleries chronicling the region's military history.
+Spend a relaxed afternoon walking through **Ram Bagh Gardens**, the historic summer palace grounds of Maharaja Ranjit Singh, and picking up Punjabi spices, *papad-wadi*, and *amla* preserves from the old-city spice lanes.
+Conclude your trip with crisp *jalebis*, *tandoori* street treats, or seasonal *sarson da saag* with *makki di roti* before departing from Amritsar Junction or the airport.
+
+## FAQs and Tips for Visiting Amritsar
+
+The best time to visit is from October to March, when daytime temperatures are comfortable for walking tours and open-air border ceremonies; pack heavy woolens if traveling in December or January, when winter evenings turn chilly.
+Inside the Golden Temple complex, everyone must cover their head (free scarves are available at the gates), remove shoes and socks at the *jora ghar*, wash their feet at the entrance pool, and refrain from carrying tobacco or alcohol.
+For the Wagah Border ceremony, aim to reach the security gates by 3:30 PM in winter (or 4:00–4:30 PM in summer) with a valid government photo ID; large bags, power banks, and sharp items are prohibited inside the stands.
+Free electric shuttle buses and pedestrian walkways along Heritage Street make exploring the Golden Temple–Town Hall corridor easy, while auto-rickshaws and app-based cabs are convenient for farther sights.
+UPI is widely accepted across hotels, markets, and major *dhabas*, though keeping small cash denominations is helpful for cycle-rickshaws, shoe-keeping tips, and small street-food stalls.
 
 
 <div class="pa-carousel-widget" style="width:100%; height:480px; display:none;"

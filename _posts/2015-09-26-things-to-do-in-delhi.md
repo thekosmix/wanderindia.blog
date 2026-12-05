@@ -23,26 +23,66 @@ faq:
     answer: "Old Delhi is characterized by crowded, narrow lanes, historic markets like Chandni Chowk, and Mughal-era architecture like the Red Fort and Jama Masjid. New Delhi, designed during the British colonial era, features wide tree-lined avenues, planned circles (like Connaught Place), and modern government buildings like Rashtrapati Bhavan and India Gate."
 ---
 
-Delhi is the capital of India and a cultural hub. You can find traces of ancient India like forts and palaces and also modern architectures.
+Delhi is the capital of India and a sprawling cultural hub where centuries of imperial history meet dynamic modern life. You can trace ancient empires through sandstone forts, grand mausoleums, and stepwells alongside striking contemporary monuments and galleries.
 
-Delhi has something to offer for everyone. If you're a history buff, you'll find a lot of palaces, forts, museums etc. If you're a fan of modern architecture, you'll find a lot of newly built structures such as waste-to-wonder park, Pradhanmantri-Sangrahalaya. If you're a party person, you'll find lots of bars and pubs. If you're a nature lover, you'll find a lot of gardens and jungle. If you're a foodie, then Delhi is a paradise for you. 
+Delhi has something to offer for everyone. If you're a history buff, you'll find iconic forts, palaces, and world-class museums. If you're a fan of modern architecture and civic spaces, you'll find newly built landmarks such as Waste to Wonder Park and the Pradhanmantri Sangrahalaya. If you're a nature lover, leafy heritage parks and ridge forests offer welcome green retreats—and if you're a foodie, Delhi's street food alleys and cafés make it an absolute paradise.
 
-<h2>Places to visit in Delhi</h2>
+## Places to Visit in Delhi
 
-1. Red Fort: This majestic 17th-century fort  was the seat of Mughal power for nearly 200 years. The Red Fort, also known as Lal Qila, is a majestic 17th-century fort  standing tall in Old Delhi.  It served as the main residence of the Mughal emperors for nearly 200 years, from 1639 to 1857, and is a UNESCO World Heritage Site
-2. Qutub Minar: Standing tall at 73 meters,  Qutub Minar is a fluted minaret, an iconic landmark of Delhi.  Built in the 12th century, it is the tallest brick minaret in the world and boasts intricate carvings and Islamic calligraphy.  Explore the adjacent archaeological park with monuments like the Alai Darwaza and Tomb of Imam Sahib.
-3. Jama Masjid: One of the largest mosques in India, Jama Masjid is a masterpiece of Mughal architecture.  Completed in 1656, it features three imposing gateways, four minarets, and a spacious courtyard that can accommodate over 25,000 worshippers.  Marvel at the intricate details, calligraphy, and serene atmosphere.
-4. Lotus Temple: This architectural marvel, also known as the Bahai House of Worship, is a lotus flower-shaped building symbolizing peace and unity.  Composed of white marble, it features nine petals opening outwards, creating a harmonious and visually stunning structure.  Open to all faiths, it's a serene place for contemplation and prayer.
-5. India Gate: A majestic war memorial, India Gate is a tribute to the Indian soldiers who died in World War I and the Afghan Wars.  Standing 15 meters tall, the imposing sandstone archway features intricate carvings and offers stunning views of the surrounding area.  Enjoy a stroll along the Rajpath, a ceremonial avenue leading to the President's House.
-6. Humayun's Tomb: This UNESCO World Heritage Site is the tomb of Mughal Emperor Humayun, built in the 16th century.  Predating the Taj Mahal, it's considered a precursor and a major inspiration for the iconic white marble mausoleum.  Admire the red sandstone tomb with its white marble accents, geometric patterns, and beautiful gardens.
-7. Akshardham Temple: This sprawling Hindu temple complex is a modern marvel of architecture and devotion.  Dedicated to Swaminarayan Aksharbramurti, the temple features intricate carvings, lush gardens, and a variety of exhibitions showcasing Indian culture and heritage.  Be prepared for security checks and dress modestly (covered shoulders and knees) for entry.
-8. Chandni Chowk: Experience the vibrant heart of Old Delhi at Chandni Chowk, one of the oldest and busiest markets in India.  Dating back to the 17th century, this narrow lane is a maze of shops selling everything from spices and textiles to jewelry and street food.  Enjoy the sights, sounds, and aromas of this bustling marketplace, but be prepared for crowds and navigate carefully.
-9. Lodhi Gardens: Escape the urban chaos and find serenity at Lodhi Gardens, a sprawling 90-acre public park.  Dotted with tombs and monuments from the Mughal era, the park also features lush greenery, walking paths, and a serene lake.  It's a perfect spot for a picnic, a jog, or a relaxing stroll amidst historical landmarks.
-10. Jantar Mantar: Step back in time and explore the fascinating world of Jantar Mantar, an astronomical observatory built in the early 18th century.  This UNESCO World Heritage Site features a collection of architectural astronomical instruments, including giant sundials, a gnomon, and a celestial sphere.  Learn about ancient Indian astronomy and marvel at the scientific ingenuity of the time.
-11. Raj Ghat: This memorial marks the cremation site of Mahatma Gandhi, the father of the Indian nation.  A simple black marble platform with an eternal flame, Raj Ghat is a place to pay homage to Gandhi's philosophy of non-violence and his struggle for Indian independence.
-12. National Gandhi Museum: Located near Raj Ghat, the National Gandhi Museum showcases the life and work of Mahatma Gandhi.  Through exhibits, photographs, and artifacts, the museum explores Gandhi's philosophy, his leadership of the Indian independence movement, and his principles of Satyagraha (truth force) and Ahimsa (non-violence).
+1. **Red Fort:** Also known as Lal Qila, this majestic 17th-century red-sandstone fort stands tall in Old Delhi. It served as the main residence of the Mughal emperors for nearly 200 years, from 1639 to 1857, and is a UNESCO World Heritage Site.
+2. **Qutub Minar:** Standing tall at 73 meters, Qutub Minar is a fluted victory tower and an iconic landmark of South Delhi. Begun in the late 12th century, it is the tallest brick minaret in the world, adorned with intricate carvings and calligraphy alongside the Quwwat-ul-Islam Mosque, the rust-resistant Iron Pillar, and the Alai Darwaza.
+3. **Jama Masjid:** One of the largest mosques in India, Jama Masjid is a masterpiece of Mughal architecture completed in 1656 under Shah Jahan. It features three imposing gateways, twin minarets, and a vast courtyard capable of holding over 25,000 worshippers.
+4. **Lotus Temple:** Also known as the Bahá'í House of Worship, this white-marble architectural marvel is shaped like a blooming lotus with 27 freestanding marble-clad petals. Open to people of all faiths, it is a serene space for silent contemplation and prayer.
+5. **India Gate:** A majestic 42-meter sandstone war memorial arch honoring Indian soldiers who fell in World War I and the Third Anglo-Afghan War. Set along the ceremonial Kartavya Path stretching toward Rashtrapati Bhavan, its illuminated lawns come alive every evening.
+6. **Humayun's Tomb:** This UNESCO World Heritage Site is the 16th-century garden-tomb of Mughal Emperor Humayun. Widely considered a precursor to the Taj Mahal, its double-domed red sandstone and white marble architecture sits amidst manicured *Charbagh* water gardens.
+7. **Akshardham Temple:** Located on the banks of the Yamuna, Swaminarayan Akshardham is a sprawling modern temple complex celebrating traditional Indian stone carving, devotion, exhibitions, and lush gardens. Be prepared for thorough security checks and modest dress requirements.
+8. **Chandni Chowk:** Experience the vibrant heart of Old Delhi at Chandni Chowk, one of India's oldest and busiest wholesale and street-food markets. Dating back to the 17th century, its labyrinth of lanes overflows with spices, textiles, wedding finery, and legendary eateries.
+9. **Lodhi Gardens:** Escape the urban bustle at Lodhi Gardens, a 90-acre landscaped park dotted with 15th-century Sayyid and Lodi-era tombs, arched bridges, walking trails, and lush lawns ideal for morning walks and picnics.
+10. **Jantar Mantar:** Step back in time at this early 18th-century astronomical observatory built by Maharaja Jai Singh II of Jaipur. Its oversized masonry instruments—including the giant Samrat Yantra sundial—were engineered to track celestial bodies with remarkable precision.
+11. **Raj Ghat:** Situated along the Ring Road near the Yamuna, this serene black-marble platform with an eternal flame marks the cremation site of Mahatma Gandhi, offering a quiet space to reflect on India's freedom struggle.
+12. **National Gandhi Museum:** Located directly opposite Raj Ghat, the National Gandhi Museum preserves photographs, letters, personal belongings, and exhibitions chronicling Mahatma Gandhi's life and philosophy of *Satyagraha* and *Ahimsa*.
 
+## How to Reach New Delhi
 
+By Air: Indira Gandhi International Airport (DEL) lies about 14 km southwest of central New Delhi and handles domestic and international flights from around the globe. The high-speed Delhi Metro Airport Express Line connects Terminal 3 directly to New Delhi Railway Station and Connaught Place in roughly 20 minutes.
+By Train: New Delhi Railway Station (NDLS) sits right at the heart of the city (0 km from the center), supported by Old Delhi (DLI) and Hazrat Nizamuddin (NZM) stations, linking the capital to every major rail corridor across India.
+By Road: Delhi is anchored by major national highways and expressways including NH-44, NH-48, the Yamuna Expressway (from Agra), and the Delhi–Meerut Expressway. Interstate buses arrive at Kashmiri Gate, Anand Vihar, and Sarai Kale Khan ISBTs, while the Delhi Metro provides seamless local transit.
+
+## 4-Day Itinerary for New Delhi
+
+### Day 1: Old Delhi Heritage, Red Fort, and Chandni Chowk
+
+Begin your morning at the UNESCO-listed **Red Fort (Lal Qila)**, strolling through the Lahore Gate arcade, Diwan-i-Aam, and marble pavilions that once formed the seat of Mughal power.
+Cross over to the grand **Jama Masjid** and climb its southern minaret for sweeping views over Shahjahanabad's rooftops.
+Dive into the sensory lanes of **Chandni Chowk** by foot or cycle-rickshaw—browse Khari Baoli (Asia's largest spice market) and savor classic Old Delhi snacks like *parathas* at Paranthe Wali Gali, *chaat*, and crispy *jalebis*.
+Spend your late afternoon in quiet reflection at **Raj Ghat** and the neighboring **National Gandhi Museum** before wrapping up the evening around Connaught Place.
+
+### Day 2: Lutyens' Delhi, India Gate, and Lodhi Gardens
+
+Start the morning at the geometric stone instruments of **Jantar Mantar**, followed by breakfast or coffee under the white colonnades of **Connaught Place**.
+Head down to **Kartavya Path** for a stroll past the grand Secretariat buildings and **Rashtrapati Bhavan** down to **India Gate** and the adjoining **National War Memorial**.
+In the late afternoon, unwind among 15th-century stone domes and shaded palms at **Lodhi Gardens**, and explore the colorful street murals of the adjacent Lodhi Art District.
+Enjoy dinner at Khan Market or Pandara Road, soaking in New Delhi's classic tree-lined charm.
+
+### Day 3: Mughal Grandeur and South Delhi Icons
+
+Dedicate your morning to **Humayun's Tomb**, admiring its symmetric Persian-style *Charbagh* gardens and neighboring heritage park **Sunder Nursery**.
+Take the Metro or a cab south to the 73-meter **Qutub Minar**, exploring the intricate red-sandstone carvings, ancient Iron Pillar, and surrounding Mehrauli Archaeological Park.
+Later in the afternoon, visit the serene white-marble **Lotus Temple** for a peaceful pause, then spend your evening browsing crafts and regional Indian cuisine at **Dilli Haat** or exploring the fort ruins and cafés of **Hauz Khas Village**.
+
+### Day 4: Akshardham Temple, Modern Landmarks, and Departure
+
+Begin early at **Swaminarayan Akshardham Temple** along the Yamuna bank, allowing extra time for security screening as you tour the ornate pink-sandstone monument, cultural boat ride, and evening water show or lush gardens.
+In the afternoon, choose between contemporary Delhi highlights such as the **Pradhanmantri Sangrahalaya**, **National Museum**, or **Waste to Wonder Park** near Sarai Kale Khan.
+Pick up books, spices, or handcrafted souvenirs before heading directly to New Delhi Railway Station or Indira Gandhi International Airport.
+
+## FAQs and Tips for Visiting New Delhi
+
+The best time to visit New Delhi is from October to March when daytime weather is crisp and pleasant; pack warm woolens if visiting in December–January, and factor in morning fog delays for flights and trains.
+The **Delhi Metro** is the fastest, cleanest, and most reliable way to navigate the city—pick up a Tourist Smart Card or use QR tickets on your phone, and rely on auto-rickshaws or ride-hailing apps for short last-mile hops.
+Electronic items—including mobile phones, cameras, smartwatches, and power banks—are strictly prohibited inside **Akshardham Temple** and must be stored at the free security cloakroom; dress modestly with covered shoulders and knees for temples and mosques.
+Many major monuments and museums—including the Red Fort, Lotus Temple, Akshardham Temple, and the National Museum—remain **closed on Mondays**, so schedule your itinerary accordingly and book ASI monument tickets online to skip entrance queues.
+Enjoy Delhi's legendary street food from busy, high-turnover stalls in Chandni Chowk and Connaught Place, carry bottled water, and keep small cash handy alongside UPI for cycle-rickshaws and street vendors.
 
 <div class="pa-carousel-widget" style="width:100%; height:480px; display:none;"
   data-link="https://www.thrillophilia.com/places-to-visit-in-delhi"

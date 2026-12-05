@@ -28,11 +28,53 @@ It is the place of of the Mahakaleshar, one of the 12 Jyotirlinga's of Lord Shiv
 
 Ujjain is an ancient city located in the state of Madhya Pradesh in India. It is one of the seven sacred cities of Hinduism and is also known as the "City of Temples". Ujjain is home to a number of ancient temples, such as the Mahakaleshwar Temple, the Kal Bhairav Temple, and the Chintaman Ganesh Temple. Additionally, the city is home to a number of other attractions, such as the Ujjain Observatory, the Ujjain Fort, and the Ujjain Museum. Ujjain is also home to a number of festivals, such as the Simhastha Kumbh Mela and the Ujjain Festival. Additionally, the city is home to a number of cultural events, such as the Ujjain International Music Festival and the Ujjain International Film Festival.
 
-<h2>Things to do in Ujjain</h2>
+## Things to Do in Ujjain
 
 Ujjain is also home to a number of cultural events, such as the Ujjain International Music Festival and the Ujjain International Film Festival. Additionally, the city is home to a number of educational institutions, such as the Vikram University and the Ujjain Engineering College. Additionally, the city is home to a number of shopping centers, such as the Ujjain Mall and the Ujjain City Center. Additionally, the city is home to a number of parks, such as the Ujjain Botanical Garden and the Ujjain Zoo.
 
 Ujjain is also home to a number of educational institutions, such as the Vikram University and the Ujjain Engineering College. Additionally, the city is home to a number of shopping centers, such as the Ujjain Mall and the Ujjain City Center. Additionally, the city is home to a number of parks, such as the Ujjain Botanical Garden and the Ujjain Zoo. Ujjain is also home to a number of cultural events, such as the Ujjain International Literature Festival and the Ujjain International Dance Festival. Additionally, the city is home to a number of religious sites, such as the Mahakaleshwar Temple and the Kal Bhairav Temple.
+
+## How to Reach Ujjain
+
+By Air: Devi Ahilyabai Holkar Airport, Indore (55 km) is the nearest major airport with direct flights from across India. Taxis and frequent buses make the smooth highway transfer to Ujjain in about 1 to 1.5 hours.
+
+By Train: Ujjain Junction Railway Station (1 km) lies right in the center of town and connects Ujjain directly with Delhi, Mumbai, Bhopal, Indore, and Jaipur.
+
+By Road: Ujjain is linked by wide four-lane highways to Indore (55 km), Bhopal (190 km), and Omkareshwar (140 km). Frequent state buses, AICTSL coaches, and private taxis operate throughout the day.
+
+## 2-Day Itinerary for Ujjain
+
+### Day 1: Mahakaleshwar Jyotirlinga, Mahakal Lok, and Ram Ghat
+
+Begin before dawn if you have booked tickets in advance for the iconic **Bhasma Aarti** at the **Mahakaleshwar Temple**, one of the twelve sacred Jyotirlingas of Lord Shiva and the only one facing south (*Dakshinamukhi*).
+
+After darshan, walk through the monumental **Shri Mahakal Lok Corridor**, a grand pedestrian complex overlooking Rudrasagar Lake lined with intricately sculpted columns, statues, and murals depicting tales from the Shiva Purana.
+
+In the afternoon, visit the nearby **Harsiddhi Mata Temple**, a revered Shakti Peetha known for its towering twin *deepstambhs* (lamp pillars), and stop at **Bade Ganeshji Ka Mandir**.
+
+Spend your evening at **Ram Ghat** along the sacred **Kshipra River**—the historic heart of the Simhastha Kumbh Mela—to watch the serene evening **Shipra Aarti** as floating oil lamps drift across the water.
+
+### Day 2: Ancient Temples, Vedh Shala, and Sandipani Ashram
+
+Start your morning at the unique **Kal Bhairav Temple**, where devotees traditionally offer liquor as *prasad*, then drive to **Mangalnath Temple** overlooking the Kshipra River, considered the birthplace of Mars in Hindu astronomy.
+
+Continue to **Sandipani Ashram**, where Lord Krishna, Balarama, and Sudama are believed to have received their education, followed by a visit to the ancient **Chintaman Ganesh Temple**.
+
+In the afternoon, explore **Vedh Shala (Jantar Mantar)**, an 18th-century astronomical observatory built by Maharaja Jai Singh II near the Tropic of Cancer, featuring massive stone sundials and celestial instruments.
+
+Before departing, browse **Freeganj** or the temple markets for Malwa cotton textiles and sample local Malwi favorites such as *poha-jalebi* and *bhutte ka kees*.
+
+## FAQs and Tips for Visiting Ujjain
+
+The best time to visit is from October to March, when the Malwa plateau enjoys crisp mornings and pleasant daytime temperatures for temple walks.
+
+To attend the early morning Bhasma Aarti at Mahakaleshwar Temple, reserve passes online well in advance through the official temple portal and follow the traditional dress code (*dhoti-sola* for men and saree for women in designated zones).
+
+Mobile phones, cameras, and bags are not allowed inside the main Mahakaleshwar darshan queue; leave them at your hotel or use the official temple locker counters.
+
+Hiring an auto-rickshaw or e-rickshaw on a fixed half-day fare is the easiest way to cover outer shrines like Kal Bhairav, Mangalnath, and Sandipani Ashram.
+
+Wear slip-on footwear for easy removal at temple entrances, and carry some cash alongside UPI for small offerings, shoe-stand tokens, and local street food stalls.
 
 
 <div class="pa-carousel-widget" style="width:100%; height:480px; display:none;"

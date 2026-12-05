@@ -31,7 +31,7 @@ The Gir National Park, located about 60 km. from Junagadh in the Saurashtra regi
 
 Most of the area is rugged hills, with high ridges and densely forested valleys, wide grassland plateaus, and isolated hilltops. There are also areas of the park with open scrub and savannah-type grassland. This variety of vegetation provides for a huge array of animals. 
 
-<h2>Things to do in Sasan Gir</h2>
+## Things to do in Sasan Gir
 
 Along with the famous Lions, other animals and reptiles in the park include the chital (Indian spotted deer), sambar, chinkara, blackbuck, leopard, jungle cat, langur, striped hyena, wild boar, grey musk shrews, marsh crocodiles, Russell’s viper, Indian rock python and monitor lizard.  Gir is also home to over 300 species of birds, many of which can be seen year-round – the Malabar whistling thrush, Paradise flycatcher, crested serpent eagle, king vulture, pelicans, painted storks to name a few.
 
@@ -39,6 +39,45 @@ Sasan Gir, with a forest rest house, is the main centre of the National Park. Th
 
 Sasan Gir is home to a variety of flora and fauna, including the Asiatic lion, leopards, hyenas, jackals, antelopes, and more than 300 species of birds. Additionally, the sanctuary is home to a number of ancient temples and monuments, such as the Girnar Temple and the Junagadh Fort. Additionally, the sanctuary is home to a number of activities, such as safaris, bird watching, and nature walks. Additionally, the sanctuary is home to a number of educational programs, such as the Gir Interpretation Zone and the Gir Education Centre. Additionally, the sanctuary is home to a number of research centers, such as the Wildlife Institute of India and the Wildlife Trust of India.
 
+## How to Reach Sasan Gir
+
+By Air: Keshod Airport, Keshod (38 km) is the closest airport to Sasan Gir, offering regional connectivity with taxis available outside the terminal for a roughly 1-hour drive to the park. Diu Airport (around 100 km) and Rajkot International Airport (around 160 km) provide wider flight connections from major Indian cities.
+
+By Train: Junagadh Junction Railway Station (77 km) is the primary major railhead linking the Saurashtra region with Ahmedabad, Rajkot, and Mumbai. Private taxis and GSRTC buses take around 1.5 to 2 hours from Junagadh to Sasan Gir, while Veraval Junction (around 42 km) serves as another nearby coastal rail option.
+
+By Road: Sasan Gir is smoothly connected by Gujarat state highways to Junagadh (60 km), Somnath and Veraval (45 km), Diu (100 km), and Ahmedabad (360 km). Regular state transport buses and private tourist cabs run directly into Sasan Gir village.
+
+## 2-Day Itinerary for Sasan Gir
+
+### Day 1: Devalia Interpretation Zone and Forest Orientation
+
+Arrive in Sasan Gir by midday and check into a jungle resort or forest rest house surrounded by teak woodlands and Kesar mango orchards along the Hiran River.
+
+Spend your afternoon visiting the **Gir Interpretation Zone at Devalia**, situated about 12 km west of Sasan Gir. This 412-hectare fenced eco-tourism sanctuary offers guided park-bus and open-gypsy safaris through open scrub and savannah habitats, giving visitors a strong chance of spotting Asiatic lions, leopards, blackbucks, nilgai, and spotted deer.
+
+Afterward, drop by the **Sinh Sadan Interpretation Centre** in Sasan Gir village to learn about Asiatic lion conservation and the pastoral Maldhari families who have lived harmoniously within the forest for generations.
+
+Unwind back at your lodge over a warm Kathiyawadi dinner and turn in early ahead of your pre-dawn jungle trail.
+
+### Day 2: Dawn Gir Jungle Safari and Kamleshwar Dam
+
+Set out before sunrise for an early-morning **Gir Jungle Trail Safari** in a pre-booked open 4x4 gypsy accompanied by an authorized forest guide. Morning hours offer golden light across the rugged ridges and dry deciduous valleys, ideal for spotting Asiatic lions on patrol alongside sambar, chital, langurs, striped hyenas, and birds like the crested serpent eagle and paradise flycatcher.
+
+Return to your resort for a hearty breakfast and mid-morning rest, then head to **Kamleshwar Dam**, nestled inside the sanctuary along the Hiran River. Famous for its basking marsh crocodiles and winter migratory birds such as pelicans and painted storks, the reservoir embankment offers sweeping views of the surrounding hills.
+
+Before departing for Junagadh or Somnath, browse local stalls in Sasan Gir for seasonal Kesar mangoes or Saurashtra handicrafts.
+
+## FAQs and Tips for Visiting Sasan Gir
+
+The best time to visit Sasan Gir is from **December to March**, when crisp winter mornings and pleasant daytime temperatures make open-jeep safaris comfortable and wildlife sightings frequent. Note that Gir National Park remains **closed annually from June 16 to October 15** during the monsoon.
+
+**All core jungle safaris must be booked online in advance** through the official Gujarat Tourism portal (`girlion.gujarat.gov.in`), ideally 30 to 45 days ahead. Spot permits are not sold at the gate, and you must carry the exact original government photo ID used at the time of booking.
+
+Early morning safaris start around 6:00 AM in winter and can be quite chilly in an open-top gypsy—pack warm layers, a windproof jacket, and a scarf, and stick to muted, earthy clothing (khaki, olive, or brown) with comfortable closed shoes.
+
+While UPI and cards are accepted at major resorts and village shops, mobile reception inside the forest trails is sparse or unavailable; download your safari e-permits offline and carry cash for guide and driver tips.
+
+Follow strict sanctuary etiquette throughout your drive: remain seated inside the vehicle at all times, avoid loud talking or flash photography, and never carry single-use plastic or food into the park.
 
 <div class="pa-carousel-widget" style="width:100%; height:480px; display:none;"
   data-link="https://www.tripadvisor.in/Attractions-g4468377-Activities-Sasan_Gir_Gir_National_Park_Gir_Somnath_District_Gujarat.html"
