@@ -5,6 +5,7 @@ title: Archive
 
 <!-- Begin List Posts
 ================================================== -->
+{% include archive_meta.html %}
 <section class="recent-posts">
 <div class="section-title">
     <h1><span>{{ page.title }}</span></h1>
@@ -248,7 +249,79 @@ title: Archive
   </div>
 {% endif %}
 
+<p class="text-muted mt-3 mb-4">
+  <small>
+    Published <time datetime="{{ archive_published | date_to_xmlschema }}" itemprop="datePublished">{{ archive_published | date: "%b %-d, %Y" }}</time>
+    &middot;
+    Updated <time datetime="{{ archive_modified | date_to_xmlschema }}" itemprop="dateModified">{{ archive_modified | date: "%b %-d, %Y" }}</time>
+  </small>
+</p>
+
 </section>
+
+{% assign full_archive_url = site.url | append: site.baseurl | append: page.url %}
+{% if archive_image contains '://' %}
+  {% assign full_archive_image = archive_image %}
+{% else %}
+  {% assign full_archive_image = site.url | append: '/' | append: archive_image %}
+{% endif %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {% unless page.type == "year" %}
+    {% include article_jsonld.html headline=archive_title description=archive_description image=full_archive_image published=archive_published modified=archive_modified url=full_archive_url %},
+    {% endunless %}
+    {
+      "@type": "BreadcrumbList",
+      "@id": "{{ site.url }}{{ site.baseurl }}{{ page.url }}#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "{{ site.url }}{{ site.baseurl }}/"
+        },
+        {% if page.type == "tag" and zone_list contains page.title %}
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Indian Zones",
+          "item": "{{ site.url }}{{ site.baseurl }}/zones/"
+        },
+        {% elsif page.type == "tag" %}
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Indian States",
+          "item": "{{ site.url }}{{ site.baseurl }}/states/"
+        },
+        {% elsif page.type == "category" %}
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Travel Categories",
+          "item": "{{ site.url }}{{ site.baseurl }}/trips-and-travel-categories/"
+        },
+        {% elsif page.type == "year" %}
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Trips Yearbook",
+          "item": "{{ site.url }}{{ site.baseurl }}/trips-yearbook/"
+        },
+        {% endif %}
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": {{ page.title | jsonify }},
+          "item": "{{ site.url }}{{ site.baseurl }}{{ page.url }}"
+        }
+      ]
+    }
+  ]
+}
+</script>
 
 <style>
 .highlight-card {

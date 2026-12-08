@@ -21,6 +21,7 @@ faq:
     answer: "Gandikota is called the Grand Canyon of India because of the spectacular gorge formed by the Pennar River cutting through the Erramala Hills, creating dramatic red stone cliffs that closely resemble the famous Grand Canyon in the United States."
   - question: "Can we camp inside Gandikota?"
     answer: "Yes, camping on the cliffs near the gorge is a highly popular activity in Gandikota. There are various local adventure groups that organize tent camping, campfires, and trekking activities."
+last_modified_at: 2026-12-05
 ---
 Gandikota, often referred to as the "Grand Canyon of India," is a historic village in the Kadapa (YSR) district of Andhra Pradesh, famous for its dramatic red-stone gorge.
 

@@ -21,6 +21,7 @@ faq:
     answer: "The best time to visit Leh is from June to September. During this period, the snow on high-altitude passes has melted, road routes like Manali-Leh and Srinagar-Leh highway are open, and the temperature is pleasant, ranging from 15°C to 30°C."
   - question: "Do Indian tourists need permits to visit Pangong Lake and Nubra Valley?"
     answer: "Yes, all tourists, including Indian nationals, require an Inner Line Permit (ILP) or Protected Area Permit (PAP) to visit restricted areas like Nubra Valley, Pangong Tso, and Tso Moriri. These permits can be applied for online or obtained from the DC Office in Leh."
+last_modified_at: 2026-12-05
 ---
 You will truly experience the mammoth Himalayas in Leh. The valleys are so vast and stark that you can feel the stillness and grandeur stretching between towering jagged peaks.
 

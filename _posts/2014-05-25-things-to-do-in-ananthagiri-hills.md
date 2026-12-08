@@ -21,6 +21,7 @@ faq:
     answer: "Ananthagiri Hills is located about 80 km from Hyderabad. You can easily reach it by car or taxi via the Chevella road (approx. 2 hours drive), or take a train from Hyderabad to Vikarabad Junction, which is just 6 km away from the hills."
   - question: "Can we go trekking in Ananthagiri Hills?"
     answer: "Yes, Ananthagiri Hills offers several beginner-friendly trekking trails through the lush forests, including the popular trail starting near the Anantha Padmanabha Swamy Temple and leading down to the valley."
+last_modified_at: 2026-12-05
 ---
 
 Ananthagiri Hills is a lush, misty hill station nestled in the Vikarabad district of Telangana, roughly 80 km southwest of Hyderabad. Sitting at an elevation of around 700 meters above sea level in the Eastern Ghats foothills, it is celebrated as the birthplace of the Musi River and one of the densest forest pockets near the state capital.

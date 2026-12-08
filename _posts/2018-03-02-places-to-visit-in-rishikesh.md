@@ -21,6 +21,7 @@ faq:
     answer: "Rishikesh is well-connected by road, rail, and air. The nearest airport is Jolly Grant Airport in Dehradun (about 20 km away). It also has its own railway station (Yog Nagari Rishikesh), and the major railhead Haridwar Junction is just 25 km away."
   - question: "Is alcohol and non-vegetarian food allowed in Rishikesh?"
     answer: "No, Rishikesh is a holy pilgrimage town. By law, both alcohol and non-vegetarian food are strictly banned within the city limits. Only vegetarian food is served."
+last_modified_at: 2026-12-05
 ---
 Rishikesh, also spelt as Hrishikesh, is a town in the Dehradun district of Uttarakhand, nestled in the foothills of the Himalayas along the sacred banks of the Ganga.
 

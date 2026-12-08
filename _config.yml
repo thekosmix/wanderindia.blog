@@ -18,6 +18,18 @@ soopr_share: enabled
 jumbotron: disabled
 chat: disabled
 
+social:
+  name: "wanderindia.blog"
+  links:
+    - https://twitter.com/thekosmix
+    - https://www.linkedin.com/in/kumarsiddharth
+    - https://thekosmix.github.io
+    - https://www.thekosmix.com
+    - https://www.google.co.in/maps/contrib/118147622802569594383
+
+twitter:
+  username: thekosmix
+
 disqus: 
   name: 'thekosmix'
   comment: 'disabled'

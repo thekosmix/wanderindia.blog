@@ -23,6 +23,7 @@ faq:
     answer: "Yes, Sultanpur National Park is a popular bird sanctuary that attracts over 250 species of birds, including migratory species from Siberia, Europe, and Central Asia (like the Siberian Crane and Greater Flamingo) during the winter months (November to February)."
   - question: "Is there local metro connectivity in Gurugram?"
     answer: "Yes, Gurugram is connected to Delhi via the Delhi Metro's Yellow Line (which ends at HUDA City Centre, now Millennium City Centre). It also features its own local Rapid Metro network that connects major commercial areas like Cyber City and Golf Course Road."
+last_modified_at: 2026-12-05
 ---
 
 Gurugram, also known as Gurgaon, is a city in the northern Indian state of Haryana. It is situated near the Delhi–Haryana border, about 30 kilometres (19 mi) southwest of the national capital New Delhi and 268 km (167 mi) south of Chandigarh, the state capital. 

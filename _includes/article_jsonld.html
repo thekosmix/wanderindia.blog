@@ -1,0 +1,28 @@
+{
+  "@type": "Article",
+  "@id": "{{ include.url }}#article",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "{{ include.url }}"
+  },
+  "headline": {{ include.headline | jsonify }},
+  "description": {{ include.description | strip_newlines | jsonify }},
+  "image": "{{ include.image }}",
+  "datePublished": "{{ include.published | date_to_xmlschema }}",
+  "dateModified": "{{ include.modified | date_to_xmlschema }}",
+  "author": {
+    "@type": "Person",
+    "name": {{ site.authors.sid.name | jsonify }},
+    "url": "{{ site.url }}/about/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "{{ site.url }}/#organization",
+    "name": {{ site.name | jsonify }},
+    "logo": {
+      "@type": "ImageObject",
+      "url": "{{ site.url }}/{{ site.logo }}"
+    }
+  },
+  "url": "{{ include.url }}"
+}

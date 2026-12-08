@@ -23,6 +23,7 @@ faq:
     answer: "Bengaluru has an extensive public transportation network including the Namma Metro, BMTC buses (including the Vayu Vajra airport service), auto-rickshaws, and app-based taxi services like Ola and Uber."
   - question: "What is the weather like in Bengaluru?"
     answer: "Bengaluru enjoys a moderate and pleasant climate throughout the year. While summers (March to May) are warm but manageable, the winter months (October to February) are cool and highly comfortable."
+last_modified_at: 2026-12-05
 ---
 
 Bengaluru is India's tech hub and is affectionately known as the "Garden City" alongside its nickname, the "Silicon Valley of India." It is equally celebrated for its majestic palaces, tree-lined avenues, and lush greenery.

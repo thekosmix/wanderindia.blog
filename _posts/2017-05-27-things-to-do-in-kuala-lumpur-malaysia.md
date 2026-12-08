@@ -21,6 +21,7 @@ faq:
     answer: "Yes, Batu Caves is a religious Hindu site, so visitors must dress modestly. Knees and shoulders must be covered. Women who are wearing shorts or short skirts will be required to rent a sarong at the entrance."
   - question: "Can we walk to the skybridge of the Petronas Twin Towers?"
     answer: "Yes, visitors can walk to the double-decked Skybridge on the 41st and 42nd floors, as well as the Observation Deck on the 86th floor, by purchasing a ticket. It is highly recommended to buy tickets online in advance as they are limited and sell out quickly."
+last_modified_at: 2026-12-05
 ---
 
 We visited Kuala Lumpur while coming back from Bali. Kuala Lumpur was a lifetime experience to had specially due to it's moden architectures. 

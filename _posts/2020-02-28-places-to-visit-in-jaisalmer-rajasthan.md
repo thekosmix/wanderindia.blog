@@ -21,6 +21,7 @@ faq:
     answer: "At the Sam Sand Dunes, you can enjoy a camel safari, jeep dune bashing, quad biking, parasailing, and watch cultural folk dance and music performances at desert camps, followed by an overnight stay in luxury tents."
   - question: "What is the significance of Patwon Ki Haveli?"
     answer: "Patwon Ki Haveli is a cluster of five grand havelis built by a wealthy brocade merchant in the 19th century. It is famous for its yellow sandstone architecture, intricately carved balconies, mirror work, and murals, reflecting Jaisalmer's golden era."
+last_modified_at: 2026-12-05
 ---
 [Jaisalmer](https://www.justwravel.com/) is a former medieval trading center and a princely state in the western Indian state of Rajasthan, in the heart of the Thar Desert. 
 

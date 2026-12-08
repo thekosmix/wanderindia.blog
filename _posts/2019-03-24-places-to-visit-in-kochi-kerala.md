@@ -23,6 +23,7 @@ faq:
     answer: "Cochin International Airport is located about 28 km from the city center. You can travel via pre-paid airport taxis, app-based cabs (like Uber or Ola), or the KSRTC airport bus services connecting Nedumbassery to Ernakulam."
   - question: "Is Kochi a good place for shopping?"
     answer: "Yes, Kochi is a premier shopping destination in Kerala. It features Lulu Mall (one of India's largest shopping malls), and historical markets in Jew Town and Broadway, where you can buy authentic spices, handicrafts, and silk sarees."
+last_modified_at: 2026-12-05
 ---
 Located in the beautiful state of Kerala, Kochi is a major port city in India and has been a significant maritime trade center for centuries. 
 

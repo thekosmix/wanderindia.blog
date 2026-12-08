@@ -23,6 +23,7 @@ faq:
     answer: "Saputara is well-connected by road. The nearest domestic airport is in Surat (about 160 km away), and Nashik is around 80 km away. The nearest convenient railway station is Bilimora Junction, which is roughly 50 km away."
   - question: "Is alcohol allowed in Saputara?"
     answer: "No, because Saputara is in the state of Gujarat, which is a dry state. Alcohol consumption and sale are prohibited without a valid permit."
+last_modified_at: 2026-12-05
 ---
 
 Nestled over the gigantic Sahyadri mountain range in Gujarat, the picture-perfect hill station of Saputara boasts of endless natural beauty. 

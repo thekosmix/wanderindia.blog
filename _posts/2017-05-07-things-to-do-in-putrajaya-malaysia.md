@@ -21,6 +21,7 @@ faq:
     answer: "Yes, non-Muslims are allowed to enter the Putra Mosque outside of prayer times. Visitors must dress modestly, and free robes are provided at the entrance for those who need to cover up."
   - question: "What is the best way to explore Putrajaya?"
     answer: "Since Putrajaya is a planned city with wide avenues and spread-out attractions, walking is not recommended. The best ways to explore are by renting a bicycle, booking a sightseeing cruise on Putrajaya Lake, using Grab for point-to-point travel, or joining a guided tour."
+last_modified_at: 2026-12-05
 ---
 
 This was my first foreign trip. Everything was planned and arranged by my friends, I just had to tag along. We were heading for Bali, but had a 7 hours halt in Malasiya, so we thought why not go visit the Smart city of Putajaya and boy, oh boy, it was a marvel to admire!!

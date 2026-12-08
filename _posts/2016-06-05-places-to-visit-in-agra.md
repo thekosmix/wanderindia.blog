@@ -21,6 +21,7 @@ faq:
     answer: "No, the Taj Mahal is closed to the general public on Fridays. It is open from Saturday to Thursday, from sunrise to sunset. On Fridays, it is only accessible to local Muslims for afternoon prayers."
   - question: "Can we view the Taj Mahal at night?"
     answer: "Yes, night viewing of the Taj Mahal is permitted on five nights of the month: the night of the full moon, and two nights before and after the full moon (except on Fridays and during the month of Ramzan). Tickets must be booked a day in advance from the Archaeological Survey of India office in Agra."
+last_modified_at: 2026-12-05
 ---
 
 

@@ -24,6 +24,7 @@ faq:
     answer: "Both Valley of Flowers and Hemkund Sahib are open from late May or early June to October. The best time to see the flowers in full bloom is from July to September."
   - question: "How can I reach Joshimath?"
     answer: "Joshimath is well-connected by road from Rishikesh, Haridwar, and Dehradun. The nearest airport is Jolly Grant Airport in Dehradun (270 km), and the nearest railway station is Rishikesh (250 km)."
+last_modified_at: 2026-12-05
 ---
 Ghangaria is a small village located in the Chamoli district of Uttarakhand, India. It is situated at an altitude of 3,050 meters and is known for its breathtaking views of the Himalayas. The village is a popular destination for trekkers and pilgrims, as it is the base camp for the Char Dham Yatra. Ghangaria is also home to a number of ancient temples and monasteries, including the famous Hemkund Sahib Gurudwara. Other attractions in Ghangaria include the Valley of Flowers National Park, the Pushpawati River, and the nearby hot springs. The village is also a great place to enjoy the local cuisine and culture.
 

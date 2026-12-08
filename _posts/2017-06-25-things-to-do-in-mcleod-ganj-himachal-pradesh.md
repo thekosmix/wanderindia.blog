@@ -21,6 +21,7 @@ faq:
     answer: "McLeod Ganj is easily accessible by air via Gaggal Airport in Dharamshala (about 18 km away). The nearest major broad-gauge railway station is Pathankot Cantt (approx. 90 km away). It is also well-connected by road, with regular overnight luxury buses running from Delhi and Chandigarh."
   - question: "Is there snowfall in McLeod Ganj?"
     answer: "Yes, McLeod Ganj experiences snowfall during the peak winter months, usually from late December through January and February."
+last_modified_at: 2026-12-05
 ---
 My second solo trip was to McLeod Ganj, Himachal Pradesh. In 3 days, I was able to cover a lot of places, including Dharmshala, Bhagsunag waterfall and more. 
 

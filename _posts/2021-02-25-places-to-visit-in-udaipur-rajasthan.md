@@ -21,6 +21,7 @@ faq:
     answer: "Lake Pichola is the most popular lake for a boat ride, especially at sunset, as it offers views of the Lake Palace (Jag Niwas) and Jag Mandir. Fateh Sagar Lake is another excellent option, famous for speedboats and Nehru Park situated in the center."
   - question: "Is the Monsoon Palace worth visiting?"
     answer: "Yes, the Monsoon Palace (Sajjangarh Fort), located on a hilltop overlooking Udaipur, offers spectacular panoramic views of the city's lakes, palaces, and the surrounding Aravalli hills, and is the best spot to witness the sunset."
+last_modified_at: 2026-12-05
 ---
 Udaipur is a city in the state of Rajasthan, India. It is known for its beautiful lakes, palaces, and temples.
 

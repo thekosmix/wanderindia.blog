@@ -21,6 +21,7 @@ faq:
     answer: "You can take a passenger ship (like the MV Kavaratti) from Kochi port as part of the Coral Reef package, or fly to Agatti Airport and take a boat or helicopter to Kalpeni."
   - question: "What water activities can I do in Kalpeni?"
     answer: "Visitors can enjoy snorkeling, scuba diving, reef walking in the shallow lagoon, kayaking, and sailing on sailboats or pedal boats at Koomel Beach."
+last_modified_at: 2026-12-05
 ---
 Kalpeni is an inhabited Atoll in the Union Territory of Lakshadweep, India. It has a distance of 287 km (178 mi) west of the city of Kochi.
 

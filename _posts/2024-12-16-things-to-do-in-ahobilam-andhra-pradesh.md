@@ -21,6 +21,7 @@ faq:
     answer: "The trekking difficulty varies across the nine temples. Lower Ahobilam temples are easily accessible by road or short walks. However, Upper Ahobilam temples like Jwala Narasimha and Pavana Narasimha require challenging treks through steep, rocky terrains and dense forests. It is recommended to hire a local guide, carry sufficient water, and wear sturdy footwear."
   - question: "Are there accommodation options available in Ahobilam?"
     answer: "Ahobilam has limited accommodation options. The Ahobila Math has guest houses (Malola Guest House and others) offering basic rooms. There are also a few budget lodges and vegetarian dining facilities in Lower Ahobilam. For more upscale lodging, travelers can stay in nearby towns like Nandyal or Allagadda."
+last_modified_at: 2026-12-05
 ---
 Ahobilam, nestled in the Nallamala Hills of Andhra Pradesh, is a significant pilgrimage site for Hindus, particularly devotees of Lord Narasimha.
 

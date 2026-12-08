@@ -21,6 +21,7 @@ faq:
     answer: "Visitors can enjoy a variety of activities including boating, kayaking, cliff jumping, scuba diving, snorkeling, and zip-lining across the Umngot River."
   - question: "How far is Shnongpdeng from Dawki and Shillong?"
     answer: "Shnongpdeng is situated about 8 km north of Dawki and approximately 90 km from Shillong, the capital of Meghalaya."
+last_modified_at: 2026-12-05
 ---
 Shnongpdeng is a small village located in the East Khasi Hills district of Meghalaya, India. It is known for its picturesque landscape, its stunning waterfalls, and its unique culture. 
 

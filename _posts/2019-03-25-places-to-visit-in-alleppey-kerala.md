@@ -23,6 +23,7 @@ faq:
     answer: "While a day trip is possible to experience a 3-4 hour backwater cruise, an overnight stay in a houseboat or a resort is highly recommended. It allows you to witness the serene sunset and sunrise over the Vembanad Lake and experience local village life along the backwaters more intimately."
   - question: "What are the top things to do in Alleppey besides houseboat cruises?"
     answer: "In addition to houseboats, you can explore Alappuzha Beach and its historic lighthouse, visit the ancient Ambalapuzha Sree Krishna Temple, canoe or kayak through narrower backwater canals, and explore the Pathiramanal Island bird sanctuary."
+last_modified_at: 2026-12-05
 ---
 If you truly want to experience Kerala's coastal serenity, Alleppey is where you should be headed. Filled with lush coconut groves, tranquil backwaters, historic lighthouses, and traditional wooden houseboats, it offers an unforgettable glimpse into slow waterborne life—where locals even commute between villages in small wooden canoes.
 

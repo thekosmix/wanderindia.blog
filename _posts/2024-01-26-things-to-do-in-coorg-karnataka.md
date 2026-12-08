@@ -24,6 +24,7 @@ faq:
     answer: "Visitors can tour aromatic coffee plantations, visit cascading waterfalls like Abbey and Iruppu Falls, see elephants at the Dubare Elephant Camp, visit the Namdroling Monastery (Golden Temple), and trek to Tadiandamol Peak."
   - question: "How can I reach Coorg?"
     answer: "Since Coorg has no railway station or airport, you can fly to Kannur International Airport (115 km away) or Mysore Airport (120 km away), or take a train to Mysore Railway Station (115 km away), and then hire a taxi or take a bus."
+last_modified_at: 2026-12-05
 ---
 Coorg, also known as Kodagu, is a beautiful hill station in Karnataka, India, nestled in the Western Ghats mountain range. Often referred to as the "Scotland of India" for its lush greenery, rolling hills, and misty climate, Coorg is a popular destination for nature lovers, adventure seekers, and anyone looking for a relaxing escape.
 

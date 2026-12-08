@@ -21,6 +21,7 @@ faq:
     answer: "The Rath Yatra (Chariot Festival) typically takes place in the month of June or July. The exact dates vary each year based on the Hindu lunar calendar."
   - question: "Is it safe to swim in the sea at Puri Beach?"
     answer: "Puri Beach has strong undercurrents and high waves, making it risky for swimming. It is highly recommended to swim only in designated areas and under the supervision of local lifeguards (Nulias) present on the beach."
+last_modified_at: 2026-12-05
 ---
 
 Puri is a sacred pilgrimage city and vibrant coastal town in the state of Odisha, India. Nestled along the eastern coastline on the Bay of Bengal, Puri is celebrated as one of the four holiest Char Dham sites and seamlessly blends deep spiritual heritage with golden beaches and centuries-old artistry.

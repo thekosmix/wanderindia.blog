@@ -21,6 +21,7 @@ faq:
     answer: "Kufri is located about 15-20 km from Shimla and can be easily reached by road. You can hire a taxi or take a local bus from Shimla, which typically takes around 45 to 60 minutes."
   - question: "Is there snowfall in Kufri?"
     answer: "Yes, Kufri experiences heavy snowfall during the winter months, especially from late December to February, which attracts a lot of winter sports enthusiasts."
+last_modified_at: 2026-12-05
 ---
 
 Kufri, derived from the word ‘kufr’ that means lake in the local language, is a destination to explore in India at least once in a lifetime.

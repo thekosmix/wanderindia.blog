@@ -21,6 +21,7 @@ faq:
     answer: "You can fly to Bhuntar Airport (50 km away) or take a train to Chandigarh Railway Station (250 km away) and then hire a taxi or take a public bus."
   - question: "Is there snow in Jibhi?"
     answer: "Yes, Jibhi and the nearby Jalori Pass receive significant snowfall during the winter months, especially from late December to February, transforming the region into a winter wonderland."
+last_modified_at: 2026-12-05
 ---
 Jibhi is a small village in the Banjar Valley of Himachal Pradesh, India. It is located at an altitude of 2,000 meters (6,600 feet) above sea level, and is surrounded by lush green forests, snow-capped mountains, and sparkling rivers.
 

@@ -21,6 +21,7 @@ faq:
     answer: "Ujjain has its own major railway station (Ujjain Junction), which is well-connected to all major cities in India. The nearest airport is Devi Ahilyabai Holkar International Airport in Indore, about 55 km away, from where taxis and buses are easily available."
   - question: "What is the significance of the Bhasma Aarti in Ujjain?"
     answer: "The Bhasma Aarti at the Mahakaleshwar Temple is a world-famous, unique ritual performed every morning before sunrise, where the deity is worshipped with sacred ash. It is highly recommended to book tickets in advance online."
+last_modified_at: 2026-12-05
 ---
 Ujjain is beleived to be the city of birth of Chandra (moon god). This holy city is situated at the banks of Kshipra River. 
 

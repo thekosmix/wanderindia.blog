@@ -21,6 +21,7 @@ faq:
     answer: "Yes, Nainital receives snowfall during the winter months, typically between late December and January. Snow View Point, Kilbury, and China Peak are the best spots around Nainital to experience snow and view the snow-capped Himalayan ranges."
   - question: "Is boating on Naini Lake safe, and what are the options?"
     answer: "Yes, boating on Naini Lake is very safe and highly recommended. You can choose between rowboats (operated by a boatman) or pedal boats. Life jackets are mandatory and provided at the boarding points around the lake."
+last_modified_at: 2026-12-05
 ---
 
 This was just a one-day trip from Delhi. We arrived early in the morning at Kathgodam Railway Station—around 36 km away from Nainital—and started heading up the winding mountain road toward the lake town.

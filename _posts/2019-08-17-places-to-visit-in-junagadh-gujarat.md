@@ -21,6 +21,7 @@ faq:
     answer: "Mahabat Maqbara is a stunning 19th-century mausoleum known for its exquisite Indo-Islamic, Gothic, and European architecture, featuring winding external staircases on its minarets. There is no entry fee to view it from the outside, but entry inside the tomb is restricted."
   - question: "What are the key attractions inside Uparkot Fort?"
     answer: "Uparkot Fort features ancient Buddhist caves, the Adi Kadi Vav and Navghan Kuwo (rock-cut stepwells), massive medieval cannons (Neelam and Kadanal), and panoramic ramparts offering views of Junagadh city and Girnar Hill."
+last_modified_at: 2026-12-05
 ---
 Junagadh is a city in the western Indian state of Gujarat. Mahabat Maqbara is the huge 19th-century mausoleum of a local ruler, which showcases intricate Indo-Islamic architectural details. Uparkot Fort, founded around 300 BC, has city views from its ramparts. Within the fort are the stone-cut stepwells Adi Kadi Vav and Navghan Kuwo, plus Buddhist caves. To the west, Darbar Hall Museum is housed in a former palace.
 

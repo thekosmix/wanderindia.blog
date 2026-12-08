@@ -21,6 +21,7 @@ faq:
     answer: "Yes, both Tsomgo Lake and Nathu La Pass are located in protected areas near the international border. All visitors require a Protected Area Permit (PAP), which can be arranged through registered travel agents in Sikkim."
   - question: "How can I reach East Sikkim by air or train?"
     answer: "The nearest airport is Pakyong Airport (about 30 km from Gangtok), although it has limited flight operations. The nearest major airport with excellent connectivity is Bagdogra Airport (125 km), and the nearest major railway station is New Jalpaiguri (120 km) in West Bengal."
+last_modified_at: 2026-12-05
 ---
 With captivating scenery and hypnotizing scene, East Sikkim is a flawless vacationer’s destination in Sikkim. One of the four district, the south-eastern locale of this Himalayan state is the prime destination with numerous places to visit and customs and celebrations to enjoy. The capital city of Sikkim, Gangtok is the prime traveller’s hub of [East Sikkim](https://www.justwravel.com/). Aside from being the regulatory centre point of the state, East Sikkim is likewise the centre point of the tourism activities in the Himalayan area.
 

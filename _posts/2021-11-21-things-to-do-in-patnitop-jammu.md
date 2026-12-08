@@ -21,6 +21,7 @@ faq:
     answer: "Patnitop offers adventure activities such as paragliding at Nathatop or Sanasar, zip-lining (Skyview by Empyrean), trekking to Shiva Ghar, and zorbing. Skyview also features one of India's highest ropeways."
   - question: "How far is Patnitop from Katra (Vaishno Devi)?"
     answer: "Patnitop is located approximately 85 km from Katra. The drive takes about 2 to 2.5 hours via the Chenani-Nashri Tunnel (Dr. Syama Prasad Mookerjee Tunnel), making it a popular side-trip for pilgrims visiting Vaishno Devi."
+last_modified_at: 2026-12-05
 ---
 
 Patnitop is a hill station located in the Udhampur district of Jammu and Kashmir. It is known for its scenic beauty and is a popular tourist destination. 

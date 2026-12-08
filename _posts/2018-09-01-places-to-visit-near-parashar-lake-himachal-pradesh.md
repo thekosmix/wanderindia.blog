@@ -21,6 +21,7 @@ faq:
     answer: "The lake is located about 50 km from Mandi. The nearest airport is Kullu-Manali Airport in Bhuntar (approx. 60 km), and the nearest railhead is Joginder Nagar Railway Station (approx. 50 km). From Mandi, you can take a taxi or bus to Baggi village and trek for about 7 km, or drive directly up to the lake via a motorable road."
   - question: "Can we camp near Parashar Lake?"
     answer: "Yes, camping is a highly popular activity near Parashar Lake. There are multiple campsites and dome tents set up by local vendors around the meadows, offering stunning views of the starry night sky and surrounding mountains."
+last_modified_at: 2026-12-05
 ---
 
 Located in Mandi village, Himachal Pradesh, the iconic attraction apart from the lake is the three stories pagoda like temple structure near the lake.

@@ -21,6 +21,7 @@ faq:
     answer: "The nearest airport is Shimla Airport in Jubbarhatti, located about 22 km from the city center. However, Chandigarh International Airport (120 km) is the nearest major airport with better flight connectivity."
   - question: "What are the top attractions in Shimla?"
     answer: "Some of the must-visit places in Shimla include the Mall Road, The Ridge, Jakhoo Temple, Christ Church, and Kufri."
+last_modified_at: 2026-12-05
 ---
 [Shimla](https://www.justwravel.com/) is the capital of the Indian state of Himachal Pradesh. It is a popular hill station located in the foothills of the Himalayas. Shimla is known for its natural beauty, with lush green forests, snow-capped mountains, and beautiful lakes. It is a popular tourist destination, with many attractions such as the Mall Road, Jakhoo Hill, and the Ridge. Shimla is also home to many colonial-era buildings, such as the Viceregal Lodge and the Christ Church.
 

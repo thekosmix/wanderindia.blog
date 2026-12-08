@@ -21,6 +21,7 @@ faq:
     answer: "The most popular and cost-effective way to get around Goa is by renting a two-wheeler (scooter or motorcycle). Alternatively, you can hire self-drive cars, local tourist cabs, or use the Goa Tourism hop-on-hop-off buses."
   - question: "Are beach shacks open in Goa during the monsoons?"
     answer: "No, beach shacks are dismantled and closed during the monsoon season (June to September) due to rough seas and heavy rain. They start operating again in late October or November as the tourist season begins."
+last_modified_at: 2026-12-05
 ---
 [Goa](https://www.justwravel.com/) is a state in western India with coastlines stretching along the Arabian Sea. Its long history as a Portuguese colony prior to 1961 is evident in its preserved 17th-century churches and the area’s tropical spice plantations. Goa is also known for its beaches, ranging from popular stretches at Baga and Palolem to those in laid-back fishing villages such as Agonda.
 

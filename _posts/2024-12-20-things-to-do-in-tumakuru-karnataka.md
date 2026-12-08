@@ -21,6 +21,7 @@ faq:
     answer: "Tumakuru is about 70 km northwest of Bangalore. It is easily accessible via the National Highway 48. You can travel by car or KSRTC buses, which run frequently and take about 1.5 to 2 hours. Trains from Bangalore City (SBC) or Yesvantpur (YPR) also connect to Tumakuru regularly."
   - question: "Can we climb Devarayanadurga Hill, and how many steps are there?"
     answer: "Yes, Devarayanadurga is a popular hill station that can be climbed. The Shri Yoga Narasimha Swamy Temple is situated at the hilltop. There are approximately 250 well-maintained stone steps to reach the temple at the summit, offering panoramic views of the surrounding hills and forests."
+last_modified_at: 2026-12-05
 ---
 Tumakuru, also known as Tumkur, is a historic city in southern Karnataka, located about 70 km northwest of Bengaluru along the Bengaluru–Pune highway corridor.
 

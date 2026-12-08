@@ -1,6 +1,10 @@
 ---
 layout: page
 title: States to visit in India
+description: "Explore Indian travel guides and destination itineraries organized across 30+ Indian states and union territories."
+author: sid
+date: 2025-01-17
+last_modified_at: 2026-12-05
 permalink: /states/
 ---
 

@@ -24,6 +24,7 @@ faq:
     answer: "All jungle safaris in Sasan Gir must be booked online in advance through the official Gujarat Tourism portal (girlion.gujarat.gov.in). Spot bookings are not available, so it is highly recommended to book your safari slots at least 30-45 days prior to your visit."
   - question: "What are the chances of spotting an Asiatic Lion during the safari?"
     answer: "While wildlife sightings are never guaranteed, Sasan Gir has a high density of Asiatic Lions, making the chances of spotting them during a standard 3-hour safari quite high, especially during early morning and late afternoon safari slots."
+last_modified_at: 2026-12-05
 ---
 Sasan Gir is a wildlife sanctuary located in the Indian state of Gujarat. It is the only home of the Asiatic lion and is one of the most popular tourist destinations in India. The sanctuary covers an area of 1412 square kilometers and is home to a variety of wildlife, including leopards, hyenas, jackals, antelopes, and more than 300 species of birds. The sanctuary also has a number of ancient temples and monuments, such as the Girnar Temple and the Junagadh Fort. Additionally, the sanctuary is home to a number of activities, such as safaris, bird watching, and nature walks.
 

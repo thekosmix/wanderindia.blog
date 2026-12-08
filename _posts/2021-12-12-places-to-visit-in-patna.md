@@ -21,6 +21,7 @@ faq:
     answer: "Golghar is a massive beehive-shaped granary built by Captain John Garstin of the British Army in 1786. It was constructed as a state granary to store grain in order to prevent famines (following the devastating Bengal famine of 1770). It features a spiral staircase with 145 steps to reach the top, offering panoramic views of Patna and the Ganges."
   - question: "What are the local delicacies one must try in Patna?"
     answer: "The most famous local dish is Litti Chokha (wheat flour balls stuffed with sattu, roasted over coal, and served with mashed vegetables). Other popular delicacies include Khaja (a sweet layered pastry), Naivedyam (besan laddu), and Sattu-based drinks and parathas."
+last_modified_at: 2026-12-05
 ---
 [Patna](https://traveltriangle.com/blog/things-to-do-in-patna/) is an ancient city that sprawls along the south bank of the Ganges River in Bihar, northeast India. The state capital, it’s home to Bihar Museum, a contemporary landmark exhibiting bronze sculptures and old coins from the region. Nearby, Indo-Saracenic–style Patna Museum displays a casket believed to contain the Buddha’s ashes. Close to the river, the Golghar is a domed colonial granary overlooking the city.
 

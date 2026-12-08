@@ -21,6 +21,7 @@ faq:
     answer: "Chail is located about 45 km from Shimla's Jubbarhatti Airport and 120 km from Chandigarh Airport. The nearest major railway station is Kalka (approx. 81 km away), which is well-connected to major cities, from where you can take a taxi or the scenic toy train towards Kandaghat."
   - question: "Does it snow in Chail?"
     answer: "Yes, Chail experiences snowfall in winter, particularly from late December to February, transforming the hill station into a scenic winter wonderland."
+last_modified_at: 2026-12-05
 ---
 
 Chail is a small hill station in the Shimla district of Himachal Pradesh, India, nestled at an altitude of 2,250 meters.

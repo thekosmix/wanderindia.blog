@@ -21,6 +21,7 @@ faq:
     answer: "Vrindavan is located about 10-15 km from Mathura. You can easily travel between them by hiring an auto-rickshaw, a e-rickshaw, booking a private taxi, or taking local shared tempos that run frequently between the two towns."
   - question: "What should I be careful of when visiting the temples in Vrindavan?"
     answer: "Monkeys in Vrindavan are notorious for stealing items, especially eyeglasses, sunglasses, mobile phones, purses, and food. Keep these items securely inside your bag and avoid carrying food items openly in your hands. Also, beware of local guides or priests demanding large sums of money for special Pujas."
+last_modified_at: 2026-12-05
 ---
 
 Vrindavan is said to be a major part of Lord Krishna’s childhood. It was here that Lord Krishna and Goddess Radha’s love story bloomed.

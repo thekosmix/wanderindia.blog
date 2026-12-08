@@ -1,6 +1,10 @@
 ---
 layout: page
 title: Trips and travel categories
+description: "Browse Indian travel experiences by category: mountains, hill stations, beaches, heritage forts, wildlife safaris, waterfalls, and pilgrimage sites."
+author: sid
+date: 2025-01-17
+last_modified_at: 2026-12-05
 permalink: /trips-and-travel-categories/
 ---
 

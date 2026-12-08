@@ -1,6 +1,10 @@
 ---
 layout: page
 title: Trips Yearbook
+description: "Browse wanderindia.blog travel stories and destination guides chronologically by year from 2011 to 2026."
+author: sid
+date: 2025-01-17
+last_modified_at: 2026-12-05
 permalink: /trips-yearbook/
 ---
 

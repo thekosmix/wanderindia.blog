@@ -21,6 +21,7 @@ faq:
     answer: "Staying in a hotel offers standard modern amenities and ease of commute. A houseboat stay on Dal Lake or Nigeen Lake offers a unique, traditional Kashmiri experience with wood-carved interiors, stunning views of the water, and personalized hospitality, though it is stationary and requires a shikara ride to get to land."
   - question: "Is Srinagar safe for family vacations?"
     answer: "Yes, Srinagar is generally safe for tourists and is one of the most popular family destinations in India. Standard travel precautions should be taken, and it is advisable to check local news and follow travel advisories before planning your trip."
+last_modified_at: 2026-12-05
 ---
 *"Gar firdaus bar-rue zamin ast, hami asto, hamin asto, hamin ast."* — "If there is a heaven on earth, it is here, it is here, it is here."
 

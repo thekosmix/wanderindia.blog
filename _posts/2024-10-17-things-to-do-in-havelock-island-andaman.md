@@ -21,6 +21,7 @@ faq:
     answer: "Havelock Island is located about 70 km from Port Blair. It can be reached by taking a private ferry (like Makruzz or Green Ocean) or a government ferry from Haddo Jetty or Phoenix Bay Jetty in Port Blair. The journey takes about 90 to 120 minutes."
   - question: "Which is the most famous beach on Havelock Island?"
     answer: "Radhanagar Beach (often called Beach No. 7) is the most famous beach on Havelock Island. It is widely considered one of the best beaches in Asia due to its clean, powdery white sand and turquoise blue waters."
+last_modified_at: 2026-12-05
 ---
 Havelock Island, also known as Swaraj Dweep, is a picturesque gem in the Andaman and Nicobar Islands, renowned for its pristine beaches, lush tropical forests, and crystal-clear turquoise waters.
 

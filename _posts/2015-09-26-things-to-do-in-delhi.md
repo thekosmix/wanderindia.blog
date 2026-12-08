@@ -21,6 +21,7 @@ faq:
     answer: "No, mobile phones, cameras, smartwatches, and all other electronic items are strictly prohibited inside the Akshardham Temple complex. You must deposit them at the free security cloakroom at the entrance before entering."
   - question: "What are the key differences between Old Delhi and New Delhi?"
     answer: "Old Delhi is characterized by crowded, narrow lanes, historic markets like Chandni Chowk, and Mughal-era architecture like the Red Fort and Jama Masjid. New Delhi, designed during the British colonial era, features wide tree-lined avenues, planned circles (like Connaught Place), and modern government buildings like Rashtrapati Bhavan and India Gate."
+last_modified_at: 2026-12-05
 ---
 
 Delhi is the capital of India and a sprawling cultural hub where centuries of imperial history meet dynamic modern life. You can trace ancient empires through sandstone forts, grand mausoleums, and stepwells alongside striking contemporary monuments and galleries.

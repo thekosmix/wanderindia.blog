@@ -21,6 +21,7 @@ faq:
     answer: "Munnar does not have its own airport or railway station. The nearest airport is Cochin International Airport (approx. 110 km away) and the nearest major railway station is Aluva (approx. 110 km away). You can complete the remaining journey by hiring a taxi or taking a bus."
   - question: "When does the Neelakurinji flower bloom in Munnar?"
     answer: "The famous Neelakurinji flower, which covers the hills of Munnar in a vibrant blue/purple hue, blooms once every 12 years. The last bloom was in 2018, and the next one is expected in 2030."
+last_modified_at: 2026-12-05
 ---
 Munnar is amazingly beautiful and serene, covered with lush greenery. You will see miles of tea plantations here that look particularly mystical during the cooler winter season. 
 

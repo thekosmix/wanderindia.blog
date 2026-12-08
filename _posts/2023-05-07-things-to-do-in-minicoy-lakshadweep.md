@@ -21,6 +21,7 @@ faq:
     answer: "You can travel to Minicoy by passenger ship from Kochi port (a 14–20 hour journey), or you can fly to Agatti Airport and travel by boat or helicopter to Minicoy, subject to permit approval and weather conditions."
   - question: "What are the main tourist activities on Minicoy Island?"
     answer: "Visitors can explore the 1885 British lighthouse, tour the local villages and tuna canning factory, and enjoy water sports such as kayaking, sailing, pedal boating, and snorkeling in its massive lagoon."
+last_modified_at: 2026-12-05
 ---
 The Minicoy Island is the southern-most island of Lakshadweep, situated at a distance of 398 km (215 nautical miles) south-west of Kochi between 8° 15′ and 8° 20′ N latitude and 73° 01′ and 73° OS’ E longitude, having an area of 4.80 sq km.
 

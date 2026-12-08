@@ -21,6 +21,7 @@ faq:
     answer: "Mussoorie is located about 35 km from Dehradun. You can easily reach Mussoorie by hiring a taxi or taking a local bus from Dehradun Railway Station or Jolly Grant Airport."
   - question: "What are the top tourist attractions to visit in Mussoorie?"
     answer: "Some of the most popular places to visit in Mussoorie include Kempty Falls, Lal Tibba, Gun Hill, Camel's Back Road, and the Mall Road."
+last_modified_at: 2026-12-05
 ---
 [Mussoorie](https://www.justwravel.com/), located almost 35 km away from Dehradun, is nestled in the foothills of the Himalayan Range. It has been popular since colonial years of India, and is one of the most visited and admired hill stations in India. Mussoorie is best visited between mid-March to mid-November. December to February should be avoided as the rains during monsoons and the cold during the winters make it pretty inaccessible.
 

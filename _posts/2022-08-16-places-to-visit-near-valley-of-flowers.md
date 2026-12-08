@@ -21,6 +21,7 @@ faq:
     answer: "The best time to visit is from July to September, with July and August being the absolute peak months when the maximum number of alpine flowers are in full bloom after the monsoon rains."
   - question: "Is the Valley of Flowers trek difficult for beginners?"
     answer: "The trek is graded as easy to moderate. The trek from Govindghat to Ghangaria is about 14 km, and from Ghangaria to the Valley of Flowers is 4 km. It is suitable for beginners with average physical fitness, though there are steep sections, especially if you also trek to Hemkund Sahib."
+last_modified_at: 2026-12-05
 ---
 [The Valley of Flowers Trek](https://www.justwravel.com/) is nestled in the vicinity of the Nanda Devi Biosphere Reserve and its multitude of blooming flowers covering the vast expanse of land makes the valley of flowers one of the most beautiful Himalayan treks our country has to offer.
 

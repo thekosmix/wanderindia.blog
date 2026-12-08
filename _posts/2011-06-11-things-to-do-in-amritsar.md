@@ -21,6 +21,7 @@ faq:
     answer: "Yes, visitors must cover their heads with a scarf or bandana (provided for free at the entrance) and remove their footwear before entering the temple complex. It is also recommended to dress modestly, covering shoulders and knees."
   - question: "How far is the Wagah Border from Amritsar, and how can I reach it?"
     answer: "The Wagah Border is located about 30 km from Amritsar city center. You can easily reach it by booking a private taxi, taking a shared cab, or hopping on the hop-on-hop-off tourist buses that depart from the Golden Temple area in the afternoon."
+last_modified_at: 2026-12-05
 ---
 
 Amritsar, the holy city in Punjab, is famous for the Harmandir Sahib, also known as the Golden Temple, a major pilgrimage site for Sikhs.

@@ -21,6 +21,7 @@ faq:
     answer: "Rush hours on Mumbai local trains are typically from 8:30 AM to 11:30 AM (towards South Mumbai) and 5:30 PM to 8:30 PM (towards the suburbs). Tourists should absolutely avoid traveling during these hours as the trains get extremely crowded."
   - question: "What are some must-try street foods in Mumbai?"
     answer: "Mumbai is famous for its street food. The absolute must-tries include Vada Pav (the city's signature potato burger), Pav Bhaji, Bhel Puri and Sev Puri (at Juhu or Chowpatty beaches), and Misal Pav."
+last_modified_at: 2026-12-05
 ---
 
 Mumbai is the largest city in India and the seventh-largest city in the world. Mumbai is a major financial centre, and is also the capital of Maharashtra.

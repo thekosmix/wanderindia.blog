@@ -21,6 +21,7 @@ faq:
     answer: "Pattaya is located about 120 km from Bangkok's Suvarnabhumi Airport. It is highly accessible by road; you can easily take a public bus, airport shuttle, or private taxi, which takes around 1.5 to 2 hours."
   - question: "Which is the nearest airport to Pattaya?"
     answer: "The nearest airport is U-Tapao International Airport, located about 30 km away. However, most international travelers fly into Bangkok's Suvarnabhumi Airport (120 km away) due to its superior flight connectivity."
+last_modified_at: 2026-12-05
 ---
 Pattaya is a popular beach resort city located on the east coast of the Gulf of Thailand. It is known for its vibrant nightlife, beautiful beaches, and more. 
 

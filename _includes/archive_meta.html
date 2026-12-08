@@ -1,0 +1,53 @@
+{% assign zone_list = "North India,North-East India,South India,West India,Central India,East India" | split: "," %}
+{% assign archive_title = page.title %}
+{% assign archive_description = site.description %}
+{% assign archive_published = "2026-11-03T00:00:00+05:30" %}
+
+{% if page.type == "tag" and zone_list contains page.title %}
+  {% assign archive_title = "Places to Visit in " | append: page.title %}
+  {% if site.data.zones[page.title].description %}
+    {% assign archive_description = site.data.zones[page.title].description %}
+  {% endif %}
+{% elsif page.type == "tag" %}
+  {% assign archive_title = "Places to Visit in " | append: page.title %}
+  {% if site.data.states[page.title].intro %}
+    {% assign archive_description = site.data.states[page.title].intro %}
+  {% endif %}
+{% elsif page.type == "category" %}
+  {% assign archive_title = page.title | append: " Travel Guides in India" %}
+  {% if site.data.categories[page.title].description %}
+    {% assign archive_description = site.data.categories[page.title].description %}
+  {% endif %}
+{% elsif page.type == "year" %}
+  {% assign archive_year = page.date | date: "%Y" %}
+  {% assign archive_title = "Trips Yearbook of " | append: archive_year %}
+  {% assign archive_description = "Travel stories, destinations, and itineraries explored across India in " | append: archive_year | append: "." %}
+  {% if page.date %}
+    {% assign archive_published = page.date %}
+  {% endif %}
+{% endif %}
+
+{% assign archive_max_ts = 0 %}
+{% if page.type == "tag" or page.type == "category" %}
+  {% assign archive_max_ts = "2026-11-03T00:00:00+05:30" | date: "%s" | plus: 0 %}
+  {% assign archive_modified = "2026-11-03T00:00:00+05:30" %}
+{% else %}
+  {% assign archive_modified = archive_published %}
+{% endif %}
+
+{% assign archive_image = nil %}
+{% for p in page.posts %}
+  {% if archive_image == nil and p.image %}
+    {% assign archive_image = p.image %}
+  {% endif %}
+  {% assign candidate = p.last_modified_at | default: p.date %}
+  {% assign candidate_ts = candidate | date: "%s" | plus: 0 %}
+  {% if candidate_ts > archive_max_ts %}
+    {% assign archive_max_ts = candidate_ts %}
+    {% assign archive_modified = candidate %}
+  {% endif %}
+{% endfor %}
+
+{% if archive_image == nil %}
+  {% assign archive_image = "assets/images/google-location-marker.webp" %}
+{% endif %}

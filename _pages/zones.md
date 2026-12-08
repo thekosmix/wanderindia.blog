@@ -1,6 +1,10 @@
 ---
 layout: page
 title: Travel Zones of India
+description: "Discover curated itineraries across India's six major travel zones: North, North-East, South, West, Central, and East India."
+author: sid
+date: 2026-11-03
+last_modified_at: 2026-12-05
 permalink: /zones/
 ---
 

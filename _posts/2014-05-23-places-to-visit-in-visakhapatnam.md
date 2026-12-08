@@ -21,6 +21,7 @@ faq:
     answer: "Araku Valley is located about 115 km from Vizag. The best way to travel is by taking the morning Vistadome train (Kirandul Passenger) which offers scenic views through tunnels and hills, and returning by booking a private cab or bus."
   - question: "Is the INS Kursura Submarine Museum open every day?"
     answer: "No, the INS Kursura Submarine Museum is closed on Mondays. On other days, it is open from 2:00 PM to 8:30 PM (and from 10:00 AM on Sundays and holidays). It is a unique museum housed inside a real decommissioned submarine on RK Beach."
+last_modified_at: 2026-12-05
 ---
 
 Visakhapatnam, also known as Vizag, is a port city located in the Indian state of Andhra Pradesh. It's also the largest city. 

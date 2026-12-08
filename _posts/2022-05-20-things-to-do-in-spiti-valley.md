@@ -21,6 +21,7 @@ faq:
     answer: "Indian tourists do not need a permit to visit Spiti Valley. However, foreign nationals must obtain an Inner Line Permit (ILP), which can be acquired from Shimla, Rekong Peo, or Kaza."
   - question: "How cold does it get in Spiti Valley during winter?"
     answer: "Winter in Spiti is extremely harsh, with temperatures frequently dropping between -10°C to -30°C. Visitors should carry heavy woolen clothing, thermal layers, and ensure they are prepared for freezing temperatures and basic amenities."
+last_modified_at: 2026-12-05
 ---
 Spiti Valley is a high-altitude desert mountain valley located in the northern Indian state of Himachal Pradesh.
 

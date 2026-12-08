@@ -21,6 +21,7 @@ faq:
     answer: "Yes, visitors can see the Matrimandir from the outside at the viewing point. To go inside the Matrimandir's inner chamber for meditation, you must make a booking in person at the Auroville Visitors' Centre at least a day in advance."
   - question: "Is Puducherry a safe destination for solo travelers?"
     answer: "Yes, Puducherry is generally considered one of the safest destinations in India for solo travelers, including women. However, standard precautions like avoiding poorly lit areas at night and keeping an eye on your belongings should be followed."
+last_modified_at: 2026-12-05
 ---
 
 Puducherry, a former French colony in India, is known for its beaches, colonial architecture and Auroville spiritual center.

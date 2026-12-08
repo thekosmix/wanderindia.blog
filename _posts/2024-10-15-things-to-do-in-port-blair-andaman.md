@@ -21,6 +21,7 @@ faq:
     answer: "Since there is no railway connectivity to the Andaman Islands, the best way to reach Port Blair is by flight to Veer Savarkar International Airport, or by passenger ships operating from Chennai, Kolkata, and Visakhapatnam."
   - question: "What is Cellular Jail famous for?"
     answer: "Cellular Jail, also known as Kala Pani, is a historic colonial prison where the British exiled Indian political prisoners. It is now a national memorial showcasing India's freedom struggle, featuring a popular light and sound show in the evenings."
+last_modified_at: 2026-12-05
 ---
 Port Blair, the capital of Andaman & Nicobar Islands, is a haven for history buffs, nature lovers and Sea divers.
 

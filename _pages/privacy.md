@@ -1,6 +1,10 @@
 ---
 layout: page
 title: Privacy Policy
+description: "Privacy Policy for wanderindia.blog explaining analytics, cookies, and visitor data practices."
+author: sid
+date: 2025-03-15
+last_modified_at: 2025-03-20
 permalink: /privacy/
 comments: true
 ---

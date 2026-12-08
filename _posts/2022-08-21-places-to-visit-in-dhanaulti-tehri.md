@@ -24,6 +24,7 @@ faq:
     answer: "The main attractions in Dhanaulti include the Eco Parks (Amber and Dhara), Surkanda Devi Temple, and Dhanaulti Adventure Park. The massive Tehri Dam and Tehri Lake are also situated nearby (about 40 km away)."
   - question: "Does it snow in Dhanaulti?"
     answer: "Yes, Dhanaulti experiences heavy snowfall during the winter months, especially from late December to February, turning the town into a winter wonderland."
+last_modified_at: 2026-12-05
 ---
 [Dhanaulti](https://www.justwravel.com/) is a small town near Mussoorie, beautifully nestled amid the lofty Himalayan peaks. It can be a destination in itself, but it’s more of a serene pit stop for travellers heading for longer journeys or leisure Uttarakhand holiday. Thus, places to visit in Dhanaulti are not any grand attractions, but small and beautiful places that offer solitude and peace, close to nature.
 

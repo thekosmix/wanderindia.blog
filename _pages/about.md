@@ -1,6 +1,10 @@
 ---
 layout: page
 title: About Me
+description: "About Siddharth, founder of wanderindia.blog — sharing unaltered travel photography and first-hand guides across 30 Indian states and UTs."
+author: sid
+date: 2025-01-17
+last_modified_at: 2026-11-03
 permalink: /about/
 comments: true
 ---

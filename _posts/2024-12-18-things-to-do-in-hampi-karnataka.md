@@ -21,6 +21,7 @@ faq:
     answer: "The best ways to explore the extensive ruins of Hampi are by renting a bicycle, a scooter/moped, or hiring an auto-rickshaw for a guided tour. You can also explore sections on foot. Coracle rides are popular for crossing the Tungabhadra River to the Hippie Island side (Anegundi)."
   - question: "Is Hampi safe for solo travelers?"
     answer: "Yes, Hampi is generally considered very safe for solo travelers, including solo female travelers. The locals are hospitable and used to tourists. However, it is advisable to avoid trekking or exploring isolated ruins alone after dark, and to keep local emergency contacts handy."
+last_modified_at: 2026-12-05
 ---
 Hampi, a UNESCO World Heritage Site in Karnataka, India, is a mesmerizing destination that transports you back in time.
 

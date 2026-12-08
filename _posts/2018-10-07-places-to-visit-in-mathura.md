@@ -21,6 +21,7 @@ faq:
     answer: "Mathura is well-connected by train, and Mathura Junction is a major railway station. The nearest international airport is Indira Gandhi International Airport in Delhi, located about 150 km away, from where you can take a taxi, train, or bus."
   - question: "When is the best time to experience Mathura's culture?"
     answer: "While the winter months (October to March) offer pleasant weather, the best time to experience Mathura's vibrant culture is during Krishna Janmashtami (August/September) or Holi (March), when the city comes alive with grand celebrations."
+last_modified_at: 2026-12-05
 ---
 Mathura is a sacred city in Uttar Pradesh. The deity Lord Krishna is said to have been born on the site of Sri Krishna Janma Bhoomi, a Hindu temple.
 

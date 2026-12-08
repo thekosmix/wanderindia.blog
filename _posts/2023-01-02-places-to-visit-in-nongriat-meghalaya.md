@@ -21,6 +21,7 @@ faq:
     answer: "It is a unique living suspension bridge made by the local Khasi tribe by training the aerial roots of Ficus elastica (rubber trees) across a stream. It has two decks stacked vertically and is estimated to be over 150-200 years old."
   - question: "How far is Rainbow Falls from the Double Decker Root Bridge?"
     answer: "Rainbow Falls is located about a 1 to 1.5-hour trek (approx. 3 km) further ahead from Nongriat village. The trail is steep but rewarding, with a stunning waterfall that creates rainbows on sunny afternoons."
+last_modified_at: 2026-12-05
 ---
 [Nongriat](https://www.justwravel.com/) is about a lot more than just the double decker root bridge. You have to walk about more than three kilometres and through a series of 3,500 stone-hewn on the trail to Nongriat. On reaching the place, you will find that the place is filled with natural pools, waterfalls, lagoons and many more wonderful natural beauties which will captivate your eyes throughout. Another hour from the area, you will find yourself amidst one of the place’s breathtaking gems — the Rainbow Falls.
 

@@ -21,6 +21,7 @@ faq:
     answer: "Yes, during winter (December to February), temperatures in Ooty can drop to 5°C or lower, especially during the night and early morning. It is highly recommended to carry heavy woolens, sweaters, and jackets if you are visiting during this time."
   - question: "What are some must-try local specialties in Ooty?"
     answer: "When visiting Ooty, you must try the locally produced Nilgiri teas, homemade chocolates, Ooty varkey (a crispy pastry), and fresh fruits like peaches, plums, and pears grown in the local orchards."
+last_modified_at: 2026-12-05
 ---
 
 Ooty, also known as Udhagamandalam, is a beautiful hill station located in the Nilgiri Hills of Tamil Nadu, India. 

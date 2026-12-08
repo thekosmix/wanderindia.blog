@@ -21,6 +21,7 @@ faq:
     answer: "Chitkul can be reached by road from Shimla (about 220 km away) via Sangla. The nearest airport is Shimla Airport (Jubbarhatti, approx. 230 km) and the nearest major railway station is Kalka (approx. 280 km). The road journey involves driving along the beautiful but challenging National Highway 5."
   - question: "Is there snow in Chitkul in winter?"
     answer: "Yes, Chitkul receives very heavy snowfall in winter, starting from December and lasting until March. The village becomes completely covered in snow, and temperatures drop below freezing, making it inaccessible for tourists during peak winter months."
+last_modified_at: 2026-12-05
 ---
 I visited Chitkul at the start of April. The temperature over there was in range [-7, 1]°C. It was way way too cold for me!! 
 

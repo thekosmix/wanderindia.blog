@@ -21,6 +21,7 @@ faq:
     answer: "Haridwar has its own railway station (Haridwar Junction) that connects it directly to major Indian cities. The nearest airport is Jolly Grant Airport in Dehradun, which is about 38 km away, from where taxis and buses are easily available."
   - question: "Is non-vegetarian food and alcohol allowed in Haridwar?"
     answer: "No, Haridwar is a holy pilgrimage city. The sale and consumption of non-vegetarian food and alcohol are strictly prohibited by law within the town limits."
+last_modified_at: 2026-12-05
 ---
 Haridwar is situated on the right bank of the Ganges river, at the foothills of the Shivalik ranges. Haridwar is regarded as a holy place for Hindus.
 

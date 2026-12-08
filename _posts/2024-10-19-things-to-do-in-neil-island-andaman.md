@@ -21,6 +21,7 @@ faq:
     answer: "You can reach Neil Island by taking a government or private ferry (such as Makruzz or Green Ocean) from Port Blair (around 40 km away) or Havelock Island. The ferry from Port Blair takes about 60 to 90 minutes."
   - question: "What is Neil Island famous for?"
     answer: "Neil Island is famous for its peaceful and laid-back vibe, beautiful sandy beaches like Bharatpur and Laxmanpur, and the iconic natural rock formation known as the Natural Bridge."
+last_modified_at: 2026-12-05
 ---
 Neil Island, also known as Shaheed Dweep, is a smaller and more tranquil island compared to Port Blair and Havelock.
 

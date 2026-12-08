@@ -23,6 +23,7 @@ faq:
     answer: "A duration of 2 to 3 days is ideal to visit the primary attractions of Mysore, including Mysore Palace, Chamundi Hills, Brindavan Gardens, and the Mysuru Zoo, along with some shopping for Mysore silk and sandalwood."
   - question: "Is Mysore Palace illuminated every day?"
     answer: "Mysore Palace is illuminated on Sundays and public holidays from 7:00 PM to 7:45 PM. During the 10-day Dasara festival, it is illuminated daily in the evening."
+last_modified_at: 2026-12-05
 ---
 Mysuru, also known as Mysore, is the second most populous city in the southern Indian state of Karnataka. It is famous for its heritage structures, palaces, and its culture, and has been called the "City of Palaces", the "Heritage City", and the "Cultural Capital of Karnataka". It is also one of the cleanest cities in India.
 

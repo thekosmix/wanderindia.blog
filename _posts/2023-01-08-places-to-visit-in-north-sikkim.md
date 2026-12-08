@@ -21,6 +21,7 @@ faq:
     answer: "Yes, because of its proximity to the international border, all tourists (both Indian and foreign nationals) require a Protected Area Permit (PAP) to visit North Sikkim. This must be applied for in Gangtok through a registered travel agency."
   - question: "How is the weather in North Sikkim during winter?"
     answer: "Winters (November to February) in North Sikkim are extremely cold, with temperatures regularly dropping below freezing. Heavy snowfall is common and can block roads to Gurudongmar Lake and Yumthang Valley, so travel plans must be flexible."
+last_modified_at: 2026-12-05
 ---
 India has earned itself a slice of heaven in the form of North Sikkim. Snuggling the Himalayas, this beautiful part of a Northeastern Indian state is a place unlike any other in the country. The breathtaking view of Mount Khangchendzonga, the fragrance of a variety of flowers, the quietness of sparkling lakes and the gurgling of rivers like Teesta make [North Sikkim](https://www.justwravel.com/) a destination that no nature lover should miss. So, whether you are looking for some adventure or peace of mind, solace or romance, North Sikkim is a destination that you must plan to visit.
 

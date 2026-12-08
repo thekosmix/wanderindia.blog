@@ -21,6 +21,7 @@ faq:
     answer: "The Kamakhya Temple, situated atop Nilachal Hills, is located approximately 8 km from the Guwahati railway station and city center."
   - question: "What is the best time to visit Guwahati?"
     answer: "The best time to visit Guwahati is from October to March, when the weather is pleasant and ideal for outdoor sightseeing and river cruises on the Brahmaputra."
+last_modified_at: 2026-12-05
 ---
 The capital city of Assam and home to the world famous one-horned rhinoceros, Guwahati is one of the best places to visit in the northeast of India. With the mighty Brahmaputra River flowing through it and nature’s abundant beauty, you’ll be spoilt for choice in this charming city. It’s recommended to choose from the hotels in [Guwahati](https://www.justwravel.com/) located in the centre of the city so that travelling and sightseeing is simpler and hassle-free.
 

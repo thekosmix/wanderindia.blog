@@ -21,6 +21,7 @@ faq:
     answer: "The nearest airport is Calicut International Airport (90 km away) and the nearest railway station is Kozhikode Railway Station (85 km away). From there, you can hire a taxi or take a KSRTC bus to reach Wayanad."
   - question: "What are the top attractions in Wayanad?"
     answer: "Top attractions include Banasura Sagar Dam, Chembra Peak, Edakkal Caves, Wayanad Wildlife Sanctuary, Kuruva Island, and Pookode Lake."
+last_modified_at: 2026-12-05
 ---
 Wayanad is a hill station and wildlife sanctuary in Kerala, India, known for its lush greenery, waterfalls, and rich biodiversity.
 

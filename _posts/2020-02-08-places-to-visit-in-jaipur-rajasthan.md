@@ -21,6 +21,7 @@ faq:
     answer: "The most convenient way to tour Jaipur is by hiring an auto-rickshaw or taxi for the day. For budget travelers, the Jaipur Metro and local buses connect major spots, while e-rickshaws are ideal for navigating the narrow lanes of the walled Pink City."
   - question: "Are there composite tickets available for monuments in Jaipur?"
     answer: "Yes, Rajasthan Tourism offers a composite ticket valid for two days. It covers entry to major attractions like Amber Fort, Albert Hall Museum, Hawa Mahal, Jantar Mantar, Nahargarh Fort, and Sisodia Rani Garden, which is much cheaper than buying individual tickets."
+last_modified_at: 2026-12-05
 ---
 Jaipur is the capital and the largest city of Rajasthan. It is also known as the Pink City, due to the dominant colour scheme of its buildings. 
 

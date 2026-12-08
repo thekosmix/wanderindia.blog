@@ -21,6 +21,7 @@ faq:
     answer: "The Kandariya Mahadeva Temple is widely considered the largest and most magnificent temple in Khajuraho. It is dedicated to Lord Shiva and is famous for its towering shikhara, which resembles a mountain peak, and over 800 detailed sculptures."
   - question: "When does the famous Khajuraho Dance Festival take place?"
     answer: "The Khajuraho Dance Festival is held annually in the last week of February (usually from February 20th to 26th). It showcases various classical Indian dance forms against the backdrop of the illuminated Chitragupta and Vishwanatha Temples."
+last_modified_at: 2026-12-05
 ---
 Khajuraho is a small town located in the state of Madhya Pradesh, India. It is known for its ancient Hindu and Jain temples, which are renowned for their intricate sculptures and carvings. The temples were built between 950 and 1050 AD and are now a UNESCO World Heritage Site. The temples are divided into three groups, the Western Group, the Eastern Group, and the Southern Group. The temples are dedicated to various Hindu gods and goddesses, including Shiva, Vishnu, and Parvati. The temples are also known for their erotic sculptures, which depict various aspects of human life. Khajuraho is also home to a number of other attractions, including the Khajuraho Dance Festival, the Khajuraho Wildlife Sanctuary, and the Khajuraho Museum.
 

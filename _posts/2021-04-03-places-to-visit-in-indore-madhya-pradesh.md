@@ -21,6 +21,7 @@ faq:
     answer: "Must-try street food items at Sarafa Bazar include Bhutte Ka Kees (grated corn cooked in milk and spices), Garadu (fried yam with chatpata spices), Joshi Dahi Bada (famous for spices tossed in the air), and giant Jalebas (large jalebis)."
   - question: "What is the historical significance of Rajwada Palace?"
     answer: "Rajwada Palace is a 7-story historical palace built by the Holkars of the Maratha Empire in 1747. It exhibits a unique blend of Maratha, Mughal, and French architectural styles and features a stone structure on the lower floors and a wooden frame on the upper floors."
+last_modified_at: 2026-12-05
 ---
 Indore is the largest city in the state of Madhya Pradesh, India. It is located on the banks of the River Khan and is known for its rich cultural heritage. 
 

@@ -21,6 +21,7 @@ faq:
     answer: "The main attraction is the Bhavanisagar Dam, which is one of the largest earthen dams in Asia, along with its scenic reservoir and a well-maintained park located next to the dam."
   - question: "How far is Bhavanisagar from Coimbatore?"
     answer: "Bhavanisagar is located about 70 km away from Coimbatore. It can be easily reached by road in approximately 1.5 to 2 hours via taxi or local buses."
+last_modified_at: 2026-12-05
 ---
 Bhavanisagar is a small town in Tamil Nadu, but has a huge reservoir and is famous for Bhavanisagar dam and reservoir.
 
