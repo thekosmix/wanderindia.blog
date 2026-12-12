@@ -8,6 +8,7 @@ image: assets/images/shiva.webp
 rating: 4.5
 tags: [Karnataka, South India]
 toc: true
+last_modified_at: 2026-11-03
 quick_facts:
   state: "Karnataka"
   best_time: "October to March"

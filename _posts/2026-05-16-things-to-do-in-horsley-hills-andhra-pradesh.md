@@ -8,6 +8,7 @@ image: assets/images/horsley.webp
 rating: 4
 tags: [Andhra Pradesh, South India]
 toc: true
+last_modified_at: 2026-11-03
 quick_facts:
   state: "Andhra Pradesh"
   best_time: "September to February"

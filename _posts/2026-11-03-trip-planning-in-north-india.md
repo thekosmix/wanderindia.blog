@@ -9,6 +9,14 @@ featured: true
 hidden: true
 rating: 5
 toc: true
+last_modified_at: 2026-12-12
+faq:
+  - question: "When is the best time to visit North India?"
+    answer: "April to June is prime for Himalayan hill stations and opening high passes to Ladakh and Spiti. July to August works for rain-shadow valleys (Ladakh, Spiti) and Valley of Flowers. October to March is ideal for Rajasthan, Delhi, Agra, Amritsar, and winter snow towns like Shimla and Kufri."
+  - question: "How should you split North India between mountains and heritage circuits?"
+    answer: "Treat the Himalayas (Himachal Pradesh, Uttarakhand, Ladakh, Kashmir) and the royal plains (Delhi, Agra, Jaipur, Udaipur, Jaisalmer) as separate 5–8 day trips rather than rushing both in one week, as mountain driving times are much slower than plains highways."
+  - question: "Are group road trips or private cabs better in North India?"
+    answer: "For high-altitude Himalayan circuits like Spiti Valley, Ladakh, or winter treks, vetted group operators or experienced local mountain drivers are safer and easier for permits and roadblocks. For Rajasthan and Golden Triangle heritage cities, trains and private intercity cabs are fast and flexible."
 ---
 
 North India offers some of the most dramatic contrasts anywhere on Earth. In a single geographic zone, you can traverse from the glaciated high-altitude passes and moonscapes of Ladakh and Spiti to the emerald apple orchards of Himachal Pradesh, the holy river confluences of Uttarakhand, the regal forts of Rajasthan, and the ancient heart of the fertile Gangetic plains. 

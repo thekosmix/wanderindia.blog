@@ -1,18 +1,15 @@
-<script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.1.5/lunr.min.js"></script>
-
-
 <style>
     .lunrsearchresult .title {
-        color: #d9230f;
+        color: #00ab6b;
     }
 
     .lunrsearchresult .url {
-        color: silver;
+        color: #888;
     }
 
     .lunrsearchresult a {
         display: block;
-        color: #777;
+        color: #555;
     }
 
     .lunrsearchresult a:hover,
@@ -25,14 +22,64 @@
     }
 </style>
 
-
-<form class="bd-search" onSubmit="return lunr_search(document.getElementById('lunrsearch').value);">
+<form class="bd-search" onsubmit="return lunr_search(document.getElementById('lunrsearch').value);">
     <input type="text" class="form-control text-small launch-modal-search" id="lunrsearch" name="q" maxlength="255"
-        value="" placeholder="Type and enter..." />
+        value="" placeholder="Search Indian cities..." aria-label="Search travel guides" />
 </form>
 
-<div id="lunrsearchresults">
+<div id="lunrsearchresults" style="display:none;">
     <ul></ul>
 </div>
 
-<script src="{{site.baseurl}}/assets/js/lunrsearchengine.js" async></script>
+<script>
+(function () {
+    var loading = false;
+    var loaded = false;
+    var pendingTerm = null;
+
+    function loadScript(src, cb) {
+        var s = document.createElement('script');
+        s.src = src;
+        s.async = false;
+        s.onload = cb;
+        document.body.appendChild(s);
+    }
+
+    function ensureSearchReady(cb) {
+        if (loaded && typeof window.lunr_search_ready === 'function') {
+            if (cb) cb();
+            return;
+        }
+        if (loading) return;
+        loading = true;
+        loadScript('https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.1.5/lunr.min.js', function () {
+            loadScript('{{ site.baseurl }}/assets/js/lunrsearchengine.js', function () {
+                loaded = true;
+                loading = false;
+                if (pendingTerm !== null && typeof window.lunr_search_ready === 'function') {
+                    var t = pendingTerm;
+                    pendingTerm = null;
+                    window.lunr_search_ready(t);
+                } else if (cb) {
+                    cb();
+                }
+            });
+        });
+    }
+
+    window.lunr_search = function (term) {
+        if (loaded && typeof window.lunr_search_ready === 'function') {
+            return window.lunr_search_ready(term);
+        }
+        pendingTerm = term;
+        ensureSearchReady();
+        return false;
+    };
+
+    var input = document.getElementById('lunrsearch');
+    if (input) {
+        input.addEventListener('focus', function () { ensureSearchReady(); }, { once: true });
+        input.addEventListener('pointerdown', function () { ensureSearchReady(); }, { once: true });
+    }
+})();
+</script>

@@ -19,12 +19,12 @@ License: https://www.wowthemes.net/freebies-license/
 }
 
 a {
-    color: #00ab6b;
+    color: #047857;
     transition: all 0.2s;
 }
 
 a:hover {
-    color: #038252;
+    color: #065f46;
     text-decoration: none;
 }
 
@@ -542,8 +542,8 @@ ul.tags li a:hover {
 }
 
 .btn.follow {
-    border-color: #02B875;
-    color: #1C9963;
+    border-color: #047857;
+    color: #047857;
     padding: 3px 10px;
     text-align: center;
     border-radius: 999em;
@@ -753,6 +753,37 @@ img {
 .pagination a,
 .pagination span {
     color: #333;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 32px;
+    min-height: 32px;
+    padding: 4px 8px;
+    margin: 2px;
+    border-radius: 6px;
+}
+
+.pagination a:hover {
+    background: #f1f5f9;
+}
+
+.article-post a,
+.footer a {
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+.footer a {
+    display: inline-block;
+    padding: 4px 2px;
+}
+
+span.post-read-more a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 32px;
+    min-height: 32px;
 }
 
 .pointerup {
@@ -937,9 +968,9 @@ iframe {
     transform: translateY(-1px);
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05) !important;
 }
-.faq-section .card-header .fa-chevron-down {
+.faq-section .card-header .faq-chevron {
     transition: transform 0.3s ease;
 }
-.faq-section .card-header[aria-expanded="true"] .fa-chevron-down {
+.faq-section .card-header button[aria-expanded="true"] .faq-chevron {
     transform: rotate(180deg);
 }

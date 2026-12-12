@@ -1,27 +1,30 @@
 ---
 layout: page
-title: About Me
-description: "About Siddharth, founder of wanderindia.blog — sharing unaltered travel photography and first-hand guides across 30 Indian states and UTs."
+title: About Wander India
+seo_title: "About Wander India & Siddharth Kumar — India Travel Guides & Local Guide"
+description: "About Siddharth Kumar, founder of Wander India (wanderindia.blog) — Level-9 Google Local Guide (46M+ views) sharing unaltered travel photography and first-hand itineraries across 30 Indian states and UTs."
 author: sid
 date: 2025-01-17
-last_modified_at: 2026-11-03
+last_modified_at: 2026-12-12
 permalink: /about/
 comments: true
 ---
 
 <div class="about-wrapper">
 
-    <p class="lead">The nature is beautiful so are the people. And the places created by both of them are amazing. I will take you to a journey of different places including 
+    <p class="lead">Welcome to <strong>Wander India</strong> (<a href="{{ site.baseurl }}/">wanderindia.blog</a>), created by <strong>Siddharth Kumar</strong>. Nature is beautiful, and so are the people and places shaped across India. Through first-hand itineraries and unaltered photos, I take you across 
     <a href="{{site.baseurl}}/trips-and-travel-categories/mountain/">mountains</a>, 
     <a href="{{site.baseurl}}/trips-and-travel-categories/river-backwaters/">rivers</a>, 
     <a href="{{site.baseurl}}/trips-and-travel-categories/beach/">sea-shores</a>, 
     <a href="{{site.baseurl}}/trips-and-travel-categories/modern-architecture/">cities</a>, 
-    <a href="{{site.baseurl}}/trips-and-travel-categories/hill-station/">adventures</a>, 
-    <a href="{{site.baseurl}}/trips-and-travel-categories/monuments-forts/">monuments</a> and much more. stay tuned!!</p>
+    <a href="{{site.baseurl}}/trips-and-travel-categories/hill-station/">hill stations</a>, 
+    <a href="{{site.baseurl}}/trips-and-travel-categories/monuments-forts/">monuments</a>, and much more across the country.</p>
 
-    <p>The pictures in my blog are unaltered with no filter or any cosmetic changes. I capture them with my phone camera and upload them as is. So that when you visit these places after seeing these photos, they justify your expectation unlike those shiny insta posts which often ruin the experience.</p>
+    <div class="p-3 mb-4 rounded" style="background: #f8fafc; border-left: 4px solid #00ab6b;">
+        <strong>Editorial &amp; Photography Standards:</strong> Every destination guide on Wander India is based on personal visits. All pictures are unaltered—captured on a phone camera with zero filters or cosmetic edits—so what you see here matches what you experience on the ground.
+    </div>
     
-    <p>Below are few places covered by me in India. So far I've explored 30 states and UTs out of 36. I also contribute on Google Maps and am a level-9 local guide. My shared images & posts have more than <a href="https://www.google.co.in/maps/contrib/118147622802569594383" target="_blank" rel="noopener">46Mn+ views</a>.</p>
+    <p>Below is my verified travel footprint across India. So far I've explored <strong>30 states and UTs out of 36</strong>. I also contribute on Google Maps as a <strong>Level-9 Local Guide</strong>, where my shared images &amp; reviews have crossed <a href="https://www.google.co.in/maps/contrib/118147622802569594383" target="_blank" rel="noopener">46Mn+ views</a>.</p>
 
     <div class="row about-maps-grid my-4">
         <div class="col-sm-6 col-12 mb-4">
@@ -58,6 +61,62 @@ comments: true
     <p class="text-muted small mt-4">Thanks to <a target="_blank" rel="noopener" href="https://github.com/wowthemesnet/mediumish-theme-jekyll">Mediumish-theme-jekyll</a> for creating this amazing jekyll theme</p>
 
 </div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfilePage",
+      "@id": "{{ site.url }}/about/#profilepage",
+      "url": "{{ site.url }}/about/",
+      "name": "About Wander India & Siddharth Kumar",
+      "dateCreated": "2025-01-17T00:00:00+05:30",
+      "dateModified": "{{ page.last_modified_at | date_to_xmlschema }}",
+      "mainEntity": {
+        "@id": "{{ site.url }}/#author"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "{{ site.url }}/#author",
+      "name": {{ site.authors.sid.name | jsonify }},
+      "alternateName": ["Siddharth", "thekosmix"],
+      "url": "{{ site.url }}/about/",
+      "description": "Founder of Wander India (wanderindia.blog), software engineer, Level-9 Google Local Guide with 46M+ views, and first-hand traveler across 30 Indian states and UTs.",
+      "image": "https://www.gravatar.com/avatar/{{ site.authors.sid.gravatar }}?s=256&d=mm&r=x",
+      "sameAs": {{ site.social.links | jsonify }},
+      "worksFor": {
+        "@id": "{{ site.url }}/#organization"
+      },
+      "knowsAbout": [
+        "India Travel",
+        "Indian Hill Stations",
+        "Himalayan Road Trips",
+        "South India Heritage & Temples",
+        "North-East India Travel",
+        "Indian Wildlife & National Parks",
+        "Unaltered Travel Photography"
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "{{ site.url }}/#organization",
+      "name": "Wander India",
+      "alternateName": ["wanderindia.blog", "Wander India Blog", "Experiences of a Traveller"],
+      "url": "{{ site.url }}/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "{{ site.url }}/{{ site.logo }}"
+      },
+      "founder": {
+        "@id": "{{ site.url }}/#author"
+      },
+      "sameAs": {{ site.social.links | jsonify }}
+    }
+  ]
+}
+</script>
 
 <style>
 .about-wrapper {

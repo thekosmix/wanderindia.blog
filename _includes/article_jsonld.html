@@ -12,13 +12,16 @@
   "dateModified": "{{ include.modified | date_to_xmlschema }}",
   "author": {
     "@type": "Person",
+    "@id": "{{ site.url }}/#author",
     "name": {{ site.authors.sid.name | jsonify }},
-    "url": "{{ site.url }}/about/"
+    "url": "{{ site.url }}/about/",
+    "sameAs": {{ site.social.links | jsonify }}
   },
   "publisher": {
     "@type": "Organization",
     "@id": "{{ site.url }}/#organization",
     "name": {{ site.name | jsonify }},
+    "alternateName": "wanderindia.blog",
     "logo": {
       "@type": "ImageObject",
       "url": "{{ site.url }}/{{ site.logo }}"

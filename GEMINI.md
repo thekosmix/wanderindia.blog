@@ -30,8 +30,10 @@ author: sid
 categories: [Category1, Category2, Category3]
 image: assets/images/city-name.webp
 rating: 5
-tags: [State]
+tags: [State, Zone]
 toc: true
+last_modified_at: YYYY-MM-DD
+# seo_title: "Optional custom SEO title override (auto-generated from slug + title if omitted)"
 quick_facts:
   state: "State Name"
   best_time: "October to April"
@@ -55,10 +57,14 @@ faq:
 -   `categories`: A list of 3-5 relevant categories for the post selected from the curated 26-category taxonomy: Beach, Island, Water Sports, Waterfalls, Lakes & Dams, River & Backwaters, Mountain, Hill Station, Trekking, Snow, Valley, Nature, Forest, Wildlife & Safari, Gardens & Parks, Monuments & Forts, History, Culture, Modern Architecture, Pilgrimage, Places of Worship, Road Trip, Scenic Viewpoints, Weekend Getaway, Resorts, Camping.
 -   `image`: The path to the featured image for the post. The path should be relative to the root of the project, e.g., `assets/images/city-name.webp`.
 -   `rating`: A numerical rating from 1 to 5.
--   `tags`: A list of tags. For consistency, this should contain the state the city is in, e.g., "Tamil Nadu".
+-   `tags`: A list of tags containing the state and Indian zone, e.g., `[Tamil Nadu, South India]`.
 -   `toc`: Set to `true` to display the table of contents.
--   `quick_facts`: Key quick facts including state, best time, duration, nearest airport, and railway hub.
+-   `last_modified_at`: Always include/update `YYYY-MM-DD` whenever creating or updating a post so `sitemap.xml` and `dateModified` schema stay fresh.
+-   `seo_title` (optional): Custom `<title>` override; if omitted, `_layouts/default.html` automatically generates an intent-rich title (e.g., `Things to Do in City, State — Itinerary & Travel Guide | Wander India`).
+-   `quick_facts`: Key quick facts including state, best time, duration, nearest airport, and railway hub. Also gates `TouristDestination` JSON-LD and the two-bucket Related Destinations widget.
 -   `faq`: A list of 3 practical traveler FAQs with concise answers.
+
+> **Auto-generated SEO & AI files:** Running `bundle exec jekyll build` automatically updates `/llms.txt`, `/llms-full.txt`, archive meta descriptions, and the two-bucket Related Destinations cards (`_plugins/llms_generator.rb`, `_plugins/seo_enrichment.rb`, `_plugins/related_destinations.rb`).
 
 ### Content
 

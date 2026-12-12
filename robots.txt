@@ -1,0 +1,40 @@
+# Wander India (https://www.wanderindia.blog)
+# Curated LLM index: https://www.wanderindia.blog/llms.txt
+# Full plain-text corpus: https://www.wanderindia.blog/llms-full.txt
+
+User-agent: *
+Allow: /
+
+# Google Search & Gemini Grounding
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# OpenAI Search & Models
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+# Anthropic Claude
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+# Perplexity & Apple AI
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Bing / Copilot
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://www.wanderindia.blog/sitemap.xml

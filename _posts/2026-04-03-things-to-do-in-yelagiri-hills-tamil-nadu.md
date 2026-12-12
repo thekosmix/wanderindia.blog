@@ -8,6 +8,7 @@ image: assets/images/yelagiri.webp
 rating: 4
 tags: [Tamil Nadu, South India]
 toc: true
+last_modified_at: 2026-11-03
 quick_facts:
   state: "Tamil Nadu"
   best_time: "November to February"

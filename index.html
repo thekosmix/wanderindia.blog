@@ -1,24 +1,48 @@
 ---
 layout: default
-title: Home
+title: India Travel Guides, City Itineraries & Places to Visit
 ---
 
 {% if page.url == "/" %}
+
+<!-- Brand Hero & Answer Capsule
+================================================== -->
+<section class="home-hero mb-4 p-4 rounded-lg" style="background: linear-gradient(135deg, #f8fafc 0%, #f0fdf4 100%); border: 1px solid #e2e8f0;">
+    <div class="small text-uppercase font-weight-bold mb-1" style="color: #047857; letter-spacing: 0.8px;">
+        Wander India &middot; {{ site.tagline }}
+    </div>
+    <h1 class="font-weight-bold mb-2" style="color: #1e293b; font-size: 1.85rem; line-height: 1.25;">
+        India Travel Guides, City Itineraries &amp; Places to Visit
+    </h1>
+    <p class="mb-3 text-muted" style="font-size: 1rem; line-height: 1.65; max-width: 820px;">
+        Welcome to <strong>Wander India</strong> (wanderindia.blog) &mdash; {{ site.posts.size }} first-hand travel guides, day-by-day city itineraries, how-to-reach tips, and unaltered phone photography across 30 Indian states &amp; union territories by Siddharth Kumar.
+    </p>
+    <div class="d-flex flex-wrap" style="gap: 8px;">
+        <a href="{{ site.baseurl }}/states/" class="btn btn-sm btn-outline-dark rounded-pill px-3 font-weight-bold">Explore by State</a>
+        <a href="{{ site.baseurl }}/zones/" class="btn btn-sm btn-outline-dark rounded-pill px-3 font-weight-bold">Explore by Zone</a>
+        <a href="{{ site.baseurl }}/trips-and-travel-categories/" class="btn btn-sm btn-outline-dark rounded-pill px-3 font-weight-bold">Travel Categories</a>
+        <a href="{{ site.baseurl }}/about/" class="btn btn-sm btn-outline-secondary rounded-pill px-3">About Wander India</a>
+    </div>
+</section>
 
 <!-- Featured
 ================================================== -->
 <section class="featured-posts">
     <div class="section-title">
-        <h2><span>How to plan your trips & travels in India</span></h2>
+        <h2><span>How to plan your trips &amp; travels in India</span></h2>
     </div>
     <div class="row">
 
+    {% assign featured_count = 0 %}
     {% for post in site.posts %}
 
         {% if post.featured == true %}
-            
-                {% include featuredbox.html %}
-            
+            {% assign featured_count = featured_count | plus: 1 %}
+            {% if featured_count == 1 %}
+                {% include featuredbox.html is_lcp=true %}
+            {% else %}
+                {% include featuredbox.html is_lcp=false %}
+            {% endif %}
         {% endif %}
 
     {% endfor %}
@@ -34,7 +58,11 @@ title: Home
 
     <div class="section-title">
 
-        <h1><span>Places to visit & Things to do there</span></h1>
+        {% if page.url == "/" %}
+        <h2><span>Places to visit &amp; Things to do in India</span></h2>
+        {% else %}
+        <h1><span>Places to visit &amp; Things to do in India &mdash; Page {{ paginator.page }}</span></h1>
+        {% endif %}
 
     </div>
 
@@ -53,7 +81,7 @@ title: Home
 <!-- Pagination
 ================================================== -->
 <div class="bottompagination">
-<div class="pointerup"><i class="fa fa-caret-up"></i></div>
+<div class="pointerup" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="#d1d5db"><path d="M8 5l5 6H3l5-6z"/></svg></div>
 <span class="navigation" role="navigation">
     {% include pagination.html %}
 </span>

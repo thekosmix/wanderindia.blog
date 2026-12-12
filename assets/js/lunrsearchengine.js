@@ -2,88 +2,104 @@
 layout: null
 sitemap: false
 ---
-
 {% assign counter = 0 %}
-var documents = [{% for page in site.pages %}{% if page.url contains '.xml' or page.url contains 'assets' or page.url contains 'category' or page.url contains 'tag' %}{% else %}{
+var documents = [{% for p in site.posts %}{% assign tags_str = p.tags | join: " " %}{% assign cats_str = p.categories | join: " " %}{% assign body_clean = p.content | strip_html | strip_newlines | replace: "  ", " " | truncate: 1600 %}{% capture full_body %}{{ p.description }} {{ tags_str }} {{ cats_str }} {{ body_clean }}{% endcapture %}{% if counter > 0 %},{% endif %}{
     "id": {{ counter }},
-    "url": "{{ site.url }}{{site.baseurl}}{{ page.url }}",
-    "title": "{{ page.title }}",
-    "body": "{{ page.content | markdownify | replace: '.', '. ' | replace: '</h2>', ': ' | replace: '</h3>', ': ' | replace: '</h4>', ': ' | replace: '</p>', ' ' | strip_html | strip_newlines | replace: '  ', ' ' | replace: '"', ' ' }}"{% assign counter = counter | plus: 1 %}
-    }, {% endif %}{% endfor %}{% for page in site.without-plugin %}{
+    "url": {{ p.url | prepend: site.baseurl | prepend: site.url | jsonify }},
+    "title": {{ p.title | jsonify }},
+    "body": {{ full_body | strip | jsonify }}
+}{% assign counter = counter | plus: 1 %}{% endfor %}{% for p in site.pages %}{% if p.layout == 'page' and p.title %}{% assign page_clean = p.content | strip_html | strip_newlines | replace: "  ", " " | truncate: 1000 %}{% capture full_page %}{{ p.description }} {{ page_clean }}{% endcapture %}{% if counter > 0 %},{% endif %}{
     "id": {{ counter }},
-    "url": "{{ site.url }}{{site.baseurl}}{{ page.url }}",
-    "title": "{{ page.title }}",
-    "body": "{{ page.content | markdownify | replace: '.', '. ' | replace: '</h2>', ': ' | replace: '</h3>', ': ' | replace: '</h4>', ': ' | replace: '</p>', ' ' | strip_html | strip_newlines | replace: '  ', ' ' | replace: '"', ' ' }}"{% assign counter = counter | plus: 1 %}
-    }, {% endfor %}{% for page in site.posts %}{
-    "id": {{ counter }},
-    "url": "{{ site.url }}{{site.baseurl}}{{ page.url }}",
-    "title": "{{ page.title }}",
-    "body": "{{ page.date | date: "%Y/%m/%d" }} - {{ page.content | markdownify | replace: '.', '. ' | replace: '</h2>', ': ' | replace: '</h3>', ': ' | replace: '</h4>', ': ' | replace: '</p>', ' ' | strip_html | strip_newlines | replace: '  ', ' ' | replace: '"', ' ' }}"{% assign counter = counter | plus: 1 %}
-    }{% if forloop.last %}{% else %}, {% endif %}{% endfor %}];
+    "url": {{ p.url | prepend: site.baseurl | prepend: site.url | jsonify }},
+    "title": {{ p.title | jsonify }},
+    "body": {{ full_page | strip | jsonify }}
+}{% assign counter = counter | plus: 1 %}{% endif %}{% endfor %}];
 
-var idx = lunr(function () {
-    this.ref('id')
-    this.field('title')
-    this.field('body')
-
-    documents.forEach(function (doc) {
-        this.add(doc)
-    }, this)
-});
-function lunr_search(term) {
-    document.getElementById('lunrsearchresults').innerHTML = '<ul></ul>';
-    if(term) {
-        document.getElementById('lunrsearchresults').innerHTML = "<p>Search results for '" + term + "'</p>" + document.getElementById('lunrsearchresults').innerHTML;
-        //put results on the screen.
-        var results = idx.search(term);
-        if(results.length>0){
-            //console.log(idx.search(term));
-            //if results
-            for (var i = 0; i < results.length; i++) {
-                // more statements
-                var ref = results[i]['ref'];
-                var url = documents[ref]['url'];
-                var title = documents[ref]['title'];
-                var body = documents[ref]['body'].substring(0,160)+'...';
-                document.querySelectorAll('#lunrsearchresults ul')[0].innerHTML = document.querySelectorAll('#lunrsearchresults ul')[0].innerHTML + "<li class='lunrsearchresult'><a href='" + url + "'><span class='title'>" + title + "</span><br /><span class='body'>"+ body +"</span><br /><span class='url'>"+ url +"</span></a></li>";
-            }
-        } else {
-            document.querySelectorAll('#lunrsearchresults ul')[0].innerHTML = "<li class='lunrsearchresult'>No results found...</li>";
-        }
+var _lunrIdx = null;
+function getLunrIndex() {
+    if (!_lunrIdx) {
+        _lunrIdx = lunr(function () {
+            this.ref('id');
+            this.field('title', { boost: 10 });
+            this.field('body');
+            documents.forEach(function (doc) {
+                this.add(doc);
+            }, this);
+        });
     }
-    return false;
+    return _lunrIdx;
 }
 
-function lunr_search(term) {
-    $('#lunrsearchresults').show( 400 );
-    $( "body" ).addClass( "modal-open" );
-    
-    document.getElementById('lunrsearchresults').innerHTML = '<div id="resultsmodal" class="modal fade show d-block"  tabindex="-1" role="dialog" aria-labelledby="resultsmodal"> <div class="modal-dialog shadow-lg" role="document"> <div class="modal-content"> <div class="modal-header" id="modtit"> <button type="button" class="close" id="btnx" data-dismiss="modal" aria-label="Close"> &times; </button> </div> <div class="modal-body"> <ul class="mb-0"> </ul>    </div> <div class="modal-footer"><button id="btnx" type="button" class="btn btn-danger btn-sm" data-dismiss="modal">Close</button></div></div> </div></div>';
-    if(term) {
-        document.getElementById('modtit').innerHTML = "<h5 class='modal-title'>Search results for '" + term + "'</h5>" + document.getElementById('modtit').innerHTML;
-        //put results on the screen.
-        var results = idx.search(term);
-        if(results.length>0){
-            //console.log(idx.search(term));
-            //if results
-            for (var i = 0; i < results.length; i++) {
-                // more statements
-                var ref = results[i]['ref'];
-                var url = documents[ref]['url'];
-                var title = documents[ref]['title'];
-                var body = documents[ref]['body'].substring(0,160)+'...';
-                document.querySelectorAll('#lunrsearchresults ul')[0].innerHTML = document.querySelectorAll('#lunrsearchresults ul')[0].innerHTML + "<li class='lunrsearchresult'><a href='" + url + "'><span class='title'>" + title + "</span><br /><small><span class='body'>"+ body +"</span><br /><span class='url'>"+ url +"</span></small></a></li>";
+function escapeHtml(str) {
+    return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+}
+
+function closeLunrModal() {
+    var box = document.getElementById('lunrsearchresults');
+    if (box) box.style.display = 'none';
+    document.body.classList.remove('modal-open');
+}
+
+window.lunr_search_ready = function (term) {
+    var box = document.getElementById('lunrsearchresults');
+    if (!box) return false;
+    box.style.display = 'block';
+    document.body.classList.add('modal-open');
+
+    var safeTerm = escapeHtml(term || '');
+    box.innerHTML =
+        '<div id="resultsmodal" class="modal fade show d-block" tabindex="-1" role="dialog" aria-labelledby="resultsmodal" style="background: rgba(0,0,0,0.45);">' +
+        '<div class="modal-dialog modal-dialog-scrollable shadow-lg" role="document">' +
+        '<div class="modal-content">' +
+        '<div class="modal-header" id="modtit">' +
+        '<h5 class="modal-title">Search results for \'' + safeTerm + '\'</h5>' +
+        '<button type="button" class="close" data-lunr-close aria-label="Close">&times;</button>' +
+        '</div>' +
+        '<div class="modal-body"><ul class="mb-0 pl-3"></ul></div>' +
+        '<div class="modal-footer"><button type="button" class="btn btn-sm btn-secondary" data-lunr-close>Close</button></div>' +
+        '</div></div></div>';
+
+    var list = box.querySelector('ul');
+    if (term && term.trim()) {
+        var results = [];
+        try {
+            results = getLunrIndex().search(term.trim());
+        } catch (e) {
+            results = [];
+        }
+        if (results.length > 0) {
+            var html = '';
+            for (var i = 0; i < Math.min(results.length, 20); i++) {
+                var doc = documents[results[i].ref];
+                if (!doc) continue;
+                var snippet = escapeHtml((doc.body || '').substring(0, 160)) + '...';
+                html += '<li class="lunrsearchresult mb-2"><a href="' + escapeHtml(doc.url) + '">' +
+                    '<span class="title font-weight-bold">' + escapeHtml(doc.title) + '</span><br />' +
+                    '<small><span class="body">' + snippet + '</span><br />' +
+                    '<span class="url">' + escapeHtml(doc.url) + '</span></small></a></li>';
             }
+            list.innerHTML = html;
         } else {
-            document.querySelectorAll('#lunrsearchresults ul')[0].innerHTML = "<li class='lunrsearchresult'>Sorry, no results found. Close & try a different search!</li>";
+            list.innerHTML = '<li class="lunrsearchresult">Sorry, no results found. Close &amp; try a different search!</li>';
         }
     }
-    return false;
-}
-    
-$(function() {
-    $("#lunrsearchresults").on('click', '#btnx', function () {
-        $('#lunrsearchresults').hide( 5 );
-        $( "body" ).removeClass( "modal-open" );
+
+    box.querySelectorAll('[data-lunr-close]').forEach(function (btn) {
+        btn.addEventListener('click', closeLunrModal);
     });
+    var modal = document.getElementById('resultsmodal');
+    if (modal) {
+        modal.addEventListener('click', function (e) {
+            if (e.target === modal) closeLunrModal();
+        });
+    }
+    return false;
+};
+
+document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') closeLunrModal();
 });

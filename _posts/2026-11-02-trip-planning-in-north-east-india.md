@@ -9,6 +9,14 @@ featured: true
 hidden: true
 rating: 5
 toc: true
+last_modified_at: 2026-12-12
+faq:
+  - question: "What is the best time to visit North-East India?"
+    answer: "October to April is the best season across Meghalaya, Assam, Sikkim, Mizoram, and Tripura, offering clear skies, stable mountain roads, and crystal-clear river water at Shnongpdeng and Dawki. Monsoon (June to September) is dramatic for Cherrapunji waterfalls but brings heavy rain and slippery trails."
+  - question: "Do Indian travelers need permits to visit North-East India?"
+    answer: "Yes for select states and border areas: Indian citizens need an Inner Line Permit (ILP) for Mizoram, Arunachal Pradesh, Nagaland, and Manipur, and Protected Area Permits (PAP) for high-altitude North and East Sikkim (such as Gurudongmar Lake and Nathula). Assam, Meghalaya, and Tripura do not require ILPs for domestic travelers."
+  - question: "Which airports are best for starting a North-East India trip?"
+    answer: "Guwahati (GAU) is the main gateway for Meghalaya and Assam, Bagdogra (IXB) serves Sikkim and Darjeeling, Agartala (IXA) serves Tripura, and Lengpui (AJL) serves Aizawl and Mizoram."
 ---
 
 North-East India is arguably the most mystical, ecologically pristine, and culturally captivating frontier of the subcontinent. Bound by the Eastern Himalayas, lush Brahmaputra floodplains, and dense tropical rainforests, this region enchants travelers with cascading waterfalls, living bio-engineering marvels like double-decker living root bridges, mystical archaeological stone bas-reliefs, tranquil mountain gompas, and vibrant indigenous tribes.

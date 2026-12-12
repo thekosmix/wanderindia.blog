@@ -8,6 +8,7 @@ image: assets/images/melaghar-udaipur.webp
 rating: 4
 tags: [Tripura, North-East India]
 toc: true
+last_modified_at: 2026-11-03
 quick_facts:
   state: "Tripura"
   best_time: "October to March"

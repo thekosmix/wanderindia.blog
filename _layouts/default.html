@@ -15,7 +15,11 @@
     <!-- End Google Tag Manager -->
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, minimum-scale=1, initial-scale=1, shrink-to-fit=no">
+    {% if paginator.page and paginator.page > 1 %}
+    <meta name="robots" content="noindex, follow">
+    {% else %}
     <meta name="robots" content="max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    {% endif %}
 
     <link rel="icon" href="{% if site.cdnurl %}{{ site.cdnurl }}/{{ site.favicon }}{% else %}{{ site.baseurl }}/{{ site.favicon }}{% endif %}">
 
@@ -23,7 +27,35 @@
     {% include archive_meta.html %}
     {% endif %}
 
-    {% capture seo_html %}{% seo %}{% endcapture %}
+    {% comment %} Compute intent-rich SEO title targeting both city/travel queries and Wander India brand {% endcomment %}
+    {% if page.seo_title %}
+      {% assign computed_seo_title = page.seo_title | append: " | " | append: site.title %}
+    {% elsif page.url == "/" %}
+      {% assign computed_seo_title = "Wander India — India Travel Guides, City Itineraries & Places to Visit" %}
+    {% elsif paginator.page and paginator.page > 1 %}
+      {% assign computed_seo_title = "India Travel Guides & Places to Visit — Page " | append: paginator.page | append: " | " | append: site.title %}
+    {% elsif page.layout == 'post' %}
+      {% if page.url contains '/things-to-do-in-' %}
+        {% assign computed_seo_title = "Things to Do in " | append: page.title | append: " — Itinerary & Travel Guide | " | append: site.title %}
+      {% elsif page.url contains '/things-to-do-near-' %}
+        {% assign computed_seo_title = "Things to Do Near " | append: page.title | append: " — Travel Guide & Itinerary | " | append: site.title %}
+      {% elsif page.url contains '/places-to-visit-in-' %}
+        {% assign computed_seo_title = "Places to Visit in " | append: page.title | append: " — Travel Guide & Itinerary | " | append: site.title %}
+      {% elsif page.url contains '/places-to-visit-near-' %}
+        {% assign computed_seo_title = "Places to Visit Near " | append: page.title | append: " — Travel Guide & Itinerary | " | append: site.title %}
+      {% else %}
+        {% assign computed_seo_title = page.title | append: " — Travel Guide | " | append: site.title %}
+      {% endif %}
+    {% elsif page.layout == 'archive' %}
+      {% assign computed_seo_title = archive_title | append: " | " | append: site.title %}
+    {% elsif page.title %}
+      {% assign computed_seo_title = page.title | append: " | " | append: site.title %}
+    {% else %}
+      {% assign computed_seo_title = site.title | append: " — " | append: site.tagline %}
+    {% endif %}
+    <title>{{ computed_seo_title | escape }}</title>
+
+    {% capture seo_html %}{% seo title=false %}{% endcapture %}
     {% if page.layout == 'archive' and page.type == 'year' and page.date %}
       {% assign old_year_iso = page.date | date_to_xmlschema %}
       {% assign new_year_iso = archive_modified | date_to_xmlschema %}
@@ -34,6 +66,15 @@
       {% assign old_headline_json = '"headline":' | append: site_title_json %}
       {% assign new_headline_json = '"headline":' | append: archive_title_json %}
       {% assign seo_html = seo_html | replace: old_date_modified_json, new_date_modified_json | replace: old_headline_json, new_headline_json %}
+    {% endif %}
+    {% if page.layout == 'post' or page.layout == 'archive' or page.url == '/' %}
+      {% assign raw_title_attr = page.title | escape %}
+      {% assign new_title_attr = computed_seo_title | escape %}
+      {% assign old_og_title = 'property="og:title" content="' | append: raw_title_attr | append: '"' %}
+      {% assign new_og_title = 'property="og:title" content="' | append: new_title_attr | append: '"' %}
+      {% assign old_tw_title = 'property="twitter:title" content="' | append: raw_title_attr | append: '"' %}
+      {% assign new_tw_title = 'property="twitter:title" content="' | append: new_title_attr | append: '"' %}
+      {% assign seo_html = seo_html | replace: old_og_title, new_og_title | replace: old_tw_title, new_tw_title %}
     {% endif %}
     {{ seo_html }}
 
@@ -54,24 +95,56 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Organization",
-      "@id": "{{ site.url }}/#organization",
-      "name": {{ site.name | jsonify }},
-      "alternateName": "Wander India",
-      "url": "{{ site.url }}/",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "{{ site.url }}/{{ site.logo }}"
-      },
-      "image": "{{ site.url }}/{{ site.logo }}",
-      "description": {{ site.description | jsonify }},
-      "email": {{ site.authors.sid.email | jsonify }},
-      "founder": {
-        "@type": "Person",
-        "name": {{ site.authors.sid.name | jsonify }},
-        "url": "{{ site.url }}/about/"
-      },
-      "sameAs": {{ site.social.links | jsonify }}
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "{{ site.url }}/#organization",
+          "name": "Wander India",
+          "alternateName": ["wanderindia.blog", "Wander India Blog", "Experiences of a Traveller"],
+          "url": "{{ site.url }}/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "{{ site.url }}/{{ site.logo }}"
+          },
+          "image": "{{ site.url }}/{{ site.logo }}",
+          "description": {{ site.description | jsonify }},
+          "email": {{ site.authors.sid.email | jsonify }},
+          "founder": {
+            "@id": "{{ site.url }}/#author"
+          },
+          "sameAs": {{ site.social.links | jsonify }}
+        },
+        {
+          "@type": "Person",
+          "@id": "{{ site.url }}/#author",
+          "name": {{ site.authors.sid.name | jsonify }},
+          "alternateName": ["Siddharth", "thekosmix"],
+          "url": "{{ site.url }}/about/",
+          "description": "Explorer of 30 Indian states and UTs, Level-9 Google Local Guide with 46M+ views, and founder of Wander India (wanderindia.blog).",
+          "sameAs": {{ site.social.links | jsonify }},
+          "knowsAbout": [
+            "India Travel",
+            "Indian Hill Stations",
+            "Himalayan Road Trips",
+            "South India Heritage & Temples",
+            "North-East India Travel",
+            "Indian Wildlife & National Parks",
+            "Unaltered Travel Photography"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "{{ site.url }}/#website",
+          "name": "Wander India",
+          "alternateName": ["wanderindia.blog", "Wander India Blog"],
+          "url": "{{ site.url }}/",
+          "description": {{ site.description | jsonify }},
+          "inLanguage": "en-IN",
+          "publisher": {
+            "@id": "{{ site.url }}/#organization"
+          }
+        }
+      ]
     }
     </script>
     {% endif %}
@@ -83,52 +156,42 @@
     {% endif %}
 
 
-    <link rel="preconnect" href="https://stackpath.bootstrapcdn.com">
-    <link rel="preconnect" href="https://maxcdn.bootstrapcdn.com">
-    <link rel="preconnect" href="https://code.jquery.com">
-    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
-    <link rel="preconnect" href="https://cdn.jsdelivr.net">
-    <link rel="preconnect" href="https://analytics.ahrefs.com">
-    <link rel="preconnect" href="https://www.gravatar.com">
+    {% if page.layout == 'post' %}
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    {% endif %}
 
-    <link rel="preload" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css" as="style"
-        integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO" crossorigin="anonymous"
-        onload="this.onload=null;this.rel='stylesheet'">
-    <noscript>
-        <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css"
-            integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO" crossorigin="anonymous">
-    </noscript>
+    {% if page.url == "/" %}
+      {% assign lcp_post = site.posts | where: "featured", true | first %}
+      {% if lcp_post and lcp_post.image %}
+        {% unless lcp_post.image contains "://" %}
+        <link rel="preload" as="image" href="{{ site.baseurl }}/{{ lcp_post.image | replace: 'assets/images/', 'assets/images/thumbs/' }}" fetchpriority="high">
+        {% endunless %}
+      {% endif %}
+    {% elsif page.layout == 'post' and page.image %}
+      {% unless page.image contains "://" %}
+      <link rel="preload" as="image" imagesrcset="{{ site.baseurl }}/{{ page.image | replace: 'assets/images/', 'assets/images/thumbs/' }} 480w, {{ site.baseurl }}/{{ page.image }} 960w" imagesizes="(max-width: 576px) 100vw, 960px" fetchpriority="high">
+      {% endunless %}
+    {% endif %}
 
-    <link rel="preload" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" as="style"
-        onload="this.onload=null;this.rel='stylesheet'">
-    <noscript>
-        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
-    </noscript>
-    <link rel="preload" href="{{ site.baseurl }}/assets/css/main.css" as="style">
-    <link rel="preload" href="{{ site.baseurl }}/assets/css/screen.css" as="style">
+    <link href="{{ site.baseurl }}/assets/css/bootstrap.min.css" rel="stylesheet">
     <link href="{{ site.baseurl }}/assets/css/main.css" rel="stylesheet">
     <link href="{{ site.baseurl }}/assets/css/screen.css" rel="stylesheet">
 
-    <!-- Preload fonts logic moved to head for better performance -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    {% if page.layout == 'post' %}
+    <!-- Merriweather serif font loaded only on article pages with display=swap -->
     <link rel="preload"
-        href="https://fonts.googleapis.com/css?family=Righteous%7CMerriweather:300,300i,400,400i,700,700i" as="style"
+        href="https://fonts.googleapis.com/css?family=Merriweather:400,400i,700&display=swap" as="style"
         onload="this.onload=null;this.rel='stylesheet'">
     <noscript>
         <link rel="stylesheet"
-            href="https://fonts.googleapis.com/css?family=Righteous%7CMerriweather:300,300i,400,400i,700,700i">
+            href="https://fonts.googleapis.com/css?family=Merriweather:400,400i,700&display=swap">
     </noscript>
+    {% endif %}
 
-    <link rel="preload" href="https://use.fontawesome.com/releases/v5.0.13/css/all.css" as="style"
-        integrity="sha384-DNOHZ68U8hZfKXOrtjWvjxusGo9WQnrNx2sqG0tfsghAvtVlRW3tvkXWZh58N9jp" crossorigin="anonymous"
-        onload="this.onload=null;this.rel='stylesheet'">
-    <noscript>
-        <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.13/css/all.css"
-            integrity="sha384-DNOHZ68U8hZfKXOrtjWvjxusGo9WQnrNx2sqG0tfsghAvtVlRW3tvkXWZh58N9jp" crossorigin="anonymous">
-    </noscript>
-
+    {% if content contains 'pa-carousel-widget' %}
     <script src="https://cdn.jsdelivr.net/npm/publicalbum@1.3.4/embed-ui.min.js" async></script>
+    {% endif %}
     <!-- jQuery moved to footer -->
     <script src="https://analytics.ahrefs.com/analytics.js" data-key="qA6Z6xJhLqcxa51vcC2q7g" async></script>
 
@@ -139,7 +202,8 @@
         }(window, document, "Smooch", "579842287d27c8050166ea3c");
     </script>
     {% endif %}
-    <link rel="alternate" type="application/rss+xml" href="{{ site.url }}/feed.xml">
+    <link rel="alternate" type="application/rss+xml" title="Wander India RSS Feed" href="{{ site.url }}/feed.xml">
+    <link rel="alternate" type="text/plain" title="Wander India LLMs.txt" href="{{ site.url }}/llms.txt">
 </head>
 
 
@@ -161,9 +225,8 @@
         <div class="container pr-0">
 
             <!-- Begin Logo -->
-            <a class="navbar-brand" href="{{ site.baseurl }}/">
-                <img src="{% if site.cdnurl %}{{ site.cdnurl }}/{{ site.logo }}{% else %}{{ site.baseurl }}/{{ site.logo }}{% endif %}" alt="{{ site.name }}" fetchpriority="high"
-                    loading="eager">
+            <a class="navbar-brand" href="{{ site.baseurl }}/" aria-label="{{ site.name }} Home">
+                <img src="{{ site.baseurl }}/assets/images/logo.webp" alt="{{ site.name }}" width="30" height="30" loading="eager" decoding="async">
             </a>
             <!-- End Logo -->
 
@@ -286,11 +349,11 @@
             <div class="container">
                 <div class="row">
                     <div class="col-md-6 col-sm-6 text-center text-lg-left">
-                        Copyright © {{ site.time | date: "%Y" }} <a href="{{site.authors.sid.web}}">{{ site.name }}</a>
+                        Copyright © {{ site.time | date: "%Y" }} <a href="{{ site.baseurl }}/">{{ site.name }}</a> &middot; <a href="{{ site.baseurl }}/about/">About</a>
                     </div>
 
                     <div class="col-md-6 col-sm-6 text-center text-lg-right">
-                        <a href="{{site.baseurl}}/privacy">Privacy Policy</a>
+                        <a href="{{ site.baseurl }}/privacy/">Privacy Policy</a>
                     </div>
                 </div>
             </div>
@@ -316,8 +379,8 @@
 
     <script src="{{ site.baseurl }}/assets/js/ie10-viewport-bug-workaround.js" defer></script>
 
-    {% if page.layout == 'post' %}
-    <script id="dsq-count-scr" src="//{{site.disqus}}.disqus.com/count.js"></script>
+    {% if page.layout == 'post' and site.disqus.comment == 'enabled' %}
+    <script id="dsq-count-scr" src="//{{ site.disqus.name }}.disqus.com/count.js" async></script>
     {% endif %}
     {% if site.chat == 'enabled' %}
     <script>

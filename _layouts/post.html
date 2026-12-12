@@ -29,19 +29,19 @@ post_class: post-template
                 <div class="row post-top-meta">
                     <div class="col-xs-12 col-md-3 col-lg-2 text-center text-md-left mb-4 mb-md-0">
                         {% if author.avatar %}
-                        <img class="author-thumb" src="{{site.baseurl}}/{{ author.avatar }}"
+                        <img class="author-thumb" width="72" height="72" loading="eager" decoding="async" src="{{site.baseurl}}/{{ author.avatar }}"
                             alt="{{ author.display_name }}">
                         {% else %}
-                        <img class="author-thumb"
-                            src="https://www.gravatar.com/avatar/{{ author.gravatar }}?s=60&d=mm&r=x"
+                        <img class="author-thumb" width="72" height="72" loading="eager" decoding="async"
+                            src="https://www.gravatar.com/avatar/{{ author.gravatar }}?s=120&d=mm&r=x"
                             alt="{{ author.display_name }}">
                         {% endif %}
                     </div>
                     <div class="col-xs-12 col-md-9 col-lg-10 text-center text-md-left">
-                        <a target="_blank" class="link-dark" href="{{ author.web }}">{{ author.display_name }}</a>
-                        <a target="_blank" href="{{ author.twitter }}" class="btn follow">Follow</a>
-                        <a target="_blank" href="{{ author.web }}" class="btn follow">Connect</a><br>
-                        <span class="author-description">{{ author.description }}</span>
+                        <a class="link-dark font-weight-bold" rel="author" href="{{ site.baseurl }}/about/">{{ author.display_name }}</a>
+                        <a target="_blank" rel="noopener" href="{{ author.twitter }}" class="btn follow">Follow</a>
+                        <a target="_blank" rel="noopener" href="{{ author.linkedin }}" class="btn follow">Connect</a><br>
+                        <span class="author-description">{{ author.description }} &middot; Level-9 Google Local Guide (46M+ views) &middot; 30 Indian States &amp; UTs explored</span>
                     </div>
                 </div>
                 {% endif %}
@@ -60,7 +60,7 @@ post_class: post-template
             <!-- Post Featured Image -->
             {% if page.image %}
 
-            <img fetchpriority="high" class="featured-image img-fluid mx-auto" src="{% if page.image contains "://" %}{{ page.image }}{% elsif site.cdnurl %}{{ site.cdnurl }}/{{ page.image }}{% else %}{{ site.baseurl }}/{{ page.image }}{% endif %}" alt="{{ page.title }}">
+            <img fetchpriority="high" loading="eager" decoding="async" width="960" height="640" style="aspect-ratio: 3 / 2; object-fit: cover; width: 100%; height: auto; max-height: 520px; border-radius: 8px;" class="featured-image img-fluid mx-auto" src="{% if page.image contains '://' %}{{ page.image }}{% else %}{{ site.baseurl }}/{{ page.image }}{% endif %}" {% unless page.image contains '://' %}srcset="{{ site.baseurl }}/{{ page.image | replace: 'assets/images/', 'assets/images/thumbs/' }} 480w, {{ site.baseurl }}/{{ page.image }} 960w" sizes="(max-width: 576px) 100vw, 960px"{% endunless %} alt="{{ page.title }}">
 
             {% endif %}
             <!-- End Featured Image -->
@@ -69,41 +69,41 @@ post_class: post-template
             {% if page.quick_facts %}
             <div class="quick-facts-box card border-0 mb-4 shadow-sm" style="background-color: #f8f9fa; border-radius: 12px;">
                 <div class="card-body p-4">
-                    <h4 class="font-weight-bold mb-3" style="color: #2c3e50; font-size: 1.25rem;"><i class="fa fa-info-circle mr-2" style="color: #e67e22;"></i>Quick Travel Facts</h4>
+                    <h2 class="font-weight-bold mb-3 d-flex align-items-center" style="color: #2c3e50; font-size: 1.25rem;"><svg class="mr-2" width="18" height="18" viewBox="0 0 24 24" fill="#c2410c" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>Quick Travel Facts</h2>
                     <div class="row">
                         {% if page.quick_facts.state %}
                         <div class="col-sm-6 col-md-4 mb-3">
-                            <div class="small text-muted font-weight-bold text-uppercase" style="letter-spacing: 0.5px; font-size: 0.75rem;">State</div>
+                            <div class="small font-weight-bold text-uppercase" style="color: #475569; letter-spacing: 0.5px; font-size: 0.75rem;">State</div>
                             <div class="font-weight-bold text-dark">{{ page.quick_facts.state }}</div>
                         </div>
                         {% endif %}
                         {% if page.quick_facts.best_time %}
                         <div class="col-sm-6 col-md-4 mb-3">
-                            <div class="small text-muted font-weight-bold text-uppercase" style="letter-spacing: 0.5px; font-size: 0.75rem;">Best Time to Visit</div>
+                            <div class="small font-weight-bold text-uppercase" style="color: #475569; letter-spacing: 0.5px; font-size: 0.75rem;">Best Time to Visit</div>
                             <div class="font-weight-bold text-dark">{{ page.quick_facts.best_time }}</div>
                         </div>
                         {% endif %}
                         {% if page.quick_facts.duration %}
                         <div class="col-sm-6 col-md-4 mb-3">
-                            <div class="small text-muted font-weight-bold text-uppercase" style="letter-spacing: 0.5px; font-size: 0.75rem;">Ideal Duration</div>
+                            <div class="small font-weight-bold text-uppercase" style="color: #475569; letter-spacing: 0.5px; font-size: 0.75rem;">Ideal Duration</div>
                             <div class="font-weight-bold text-dark">{{ page.quick_facts.duration }}</div>
                         </div>
                         {% endif %}
                         {% if page.quick_facts.airport %}
                         <div class="col-sm-6 col-md-4 mb-3">
-                            <div class="small text-muted font-weight-bold text-uppercase" style="letter-spacing: 0.5px; font-size: 0.75rem;">Nearest Airport</div>
+                            <div class="small font-weight-bold text-uppercase" style="color: #475569; letter-spacing: 0.5px; font-size: 0.75rem;">Nearest Airport</div>
                             <div class="font-weight-bold text-dark">{{ page.quick_facts.airport }}</div>
                         </div>
                         {% endif %}
                         {% if page.quick_facts.railway %}
                         <div class="col-sm-6 col-md-4 mb-3">
-                            <div class="small text-muted font-weight-bold text-uppercase" style="letter-spacing: 0.5px; font-size: 0.75rem;">Nearest Railway Station</div>
+                            <div class="small font-weight-bold text-uppercase" style="color: #475569; letter-spacing: 0.5px; font-size: 0.75rem;">Nearest Railway Station</div>
                             <div class="font-weight-bold text-dark">{{ page.quick_facts.railway }}</div>
                         </div>
                         {% endif %}
                         {% if page.rating %}
                         <div class="col-sm-6 col-md-4 mb-3">
-                            <div class="small text-muted font-weight-bold text-uppercase" style="letter-spacing: 0.5px; font-size: 0.75rem;">Traveler Rating</div>
+                            <div class="small font-weight-bold text-uppercase" style="color: #475569; letter-spacing: 0.5px; font-size: 0.75rem;">Traveler Rating</div>
                             <div class="font-weight-bold text-dark">
                                 {% include star_rating.html %} ({{ page.rating }}/5)
                             </div>
@@ -122,7 +122,7 @@ post_class: post-template
                 <p><em>{{page.beforetoc}}</em></p>
                 {% endif %}
                 <div class="toc mt-4 mb-4 lead">
-                    <h3 class="font-weight-bold">Summary</h3>
+                    <h2 class="h4 font-weight-bold">Summary</h2>
                     {% include toc.html html=content %}
                 </div>
                 {% endif %}
@@ -133,18 +133,20 @@ post_class: post-template
             <!-- FAQ Section -->
             {% if page.faq %}
             <div class="faq-section mt-5 mb-5">
-                <h3 class="font-weight-bold mb-4" style="color: #2c3e50;"><i class="fa fa-question-circle mr-2" style="color: #e67e22;"></i>Frequently Asked Questions</h3>
+                <h2 class="h3 font-weight-bold mb-4 d-flex align-items-center" style="color: #2c3e50;"><svg class="mr-2" width="22" height="22" viewBox="0 0 24 24" fill="#e67e22" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 16h-2v-2h2v2zm2.07-7.75-.9.92C13.45 11.9 13 12.5 13 14h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H8c0-2.21 1.79-4 4-4s4 1.79 4 4c0 .88-.36 1.68-.93 2.25z"/></svg>Frequently Asked Questions</h2>
                 <div class="accordion" id="faqAccordion">
                     {% for item in page.faq %}
                     <div class="card border-0 mb-3 shadow-sm" style="border-radius: 8px; background-color: #fff; border-left: 4px solid #e67e22 !important;">
-                        <div class="card-header bg-white border-0 py-3" id="heading{{ forloop.index }}" style="cursor: pointer;" data-toggle="collapse" data-target="#collapse{{ forloop.index }}" aria-expanded="{% if forloop.first %}true{% else %}false{% endif %}" aria-controls="collapse{{ forloop.index }}">
-                            <h5 class="mb-0 d-flex justify-content-between align-items-center">
-                                <span class="font-weight-bold text-dark" style="font-size: 1.05rem;">Q: {{ item.question }}</span>
-                                <i class="fa fa-chevron-down text-muted" style="font-size: 0.8rem;"></i>
-                            </h5>
+                        <div class="card-header bg-white border-0 p-0" id="heading{{ forloop.index }}">
+                            <h3 class="mb-0">
+                                <button type="button" class="btn btn-link w-100 text-left text-decoration-none d-flex justify-content-between align-items-center px-3 py-3" style="color: #1e293b; white-space: normal;" data-toggle="collapse" data-target="#collapse{{ forloop.index }}" aria-expanded="{% if forloop.first %}true{% else %}false{% endif %}" aria-controls="collapse{{ forloop.index }}">
+                                    <span class="font-weight-bold text-dark" style="font-size: 1.05rem;">Q: {{ item.question }}</span>
+                                    <svg class="faq-chevron text-muted ml-2 flex-shrink-0" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
+                                </button>
+                            </h3>
                         </div>
                         <div id="collapse{{ forloop.index }}" class="collapse {% if forloop.first %}show{% endif %}" aria-labelledby="heading{{ forloop.index }}" data-parent="#faqAccordion">
-                            <div class="card-body pt-0 text-muted" style="line-height: 1.6;">
+                            <div class="card-body pt-0 text-dark" style="line-height: 1.6; color: #334155 !important;">
                                 {{ item.answer }}
                             </div>
                         </div>
@@ -161,71 +163,139 @@ post_class: post-template
             </div>
             {% endif %}
 
-            <!-- Post Date -->
-            <p>
+            <!-- Post Date & Yearbook Meta -->
+            {% assign year = page.date | date: "%Y" %}
+            <p class="text-muted mb-3">
                 <small>
-                    <span class="post-date"><time class="post-date" datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">{{
-                            page.date | date_to_string }}</time></span>
+                    Published <span class="post-date"><time class="post-date" datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">{{ page.date | date_to_string }}</time></span>
                     {% if page.last_modified_at %}
-                    (Updated: <time datetime="{{ page.last_modified_at | date_to_xmlschema }}"
-                        itemprop="dateModified">{{ page.last_modified_at | date: "%b %-d, %Y" }}</time>)
+                    &middot; Updated <time datetime="{{ page.last_modified_at | date_to_xmlschema }}" itemprop="dateModified">{{ page.last_modified_at | date: "%b %-d, %Y" }}</time>
                     {% endif %}
+                    &middot; <a href="{{ site.baseurl }}/trips-yearbook/{{ year }}/" class="text-muted font-weight-bold">Trips Yearbook {{ year }}</a>
                 </small>
             </p>
 
-            <!-- Post Categories -->
-            <div class="after-post-cats">
-                <ul class="tags mb-4">
-                    {% assign sortedCategories = page.categories | sort %}
-                    {% for category in sortedCategories %}
-                    <li>
-                        <a class="smoothscroll"
-                            href="{{site.baseurl}}/trips-and-travel-categories/{{ category | slugify }}/">{{ category }}</a>
-                    </li>
-                    {% endfor %}
-                </ul>
-            </div>
-            <!-- End Categories -->
-
-            <!-- Post Tags -->
-            <div class="after-post-tags">
-                <ul class="tags">
-                    {% assign sortedTags = page.tags | sort %}
-                    {% for tag in sortedTags %}
-                    <li>
-                        <a class="smoothscroll"
-                            href="{{site.baseurl}}/places-to-visit-in-{{ tag | downcase | replace: " ","-" }}/">More
-                            places to visit in {{ tag }}</a>
-                    </li>
-                    {% endfor %}
-                </ul>
-            </div>
-            <!-- End Tags -->
-
-            <!-- Post Tags -->
-            <div class="after-post-cats">
-                <ul class="tags">
-                    {% assign year = page.date | date: "%Y" %}
-                    <li>
-                        <a class="smoothscroll" href="{{site.baseurl}}/trips-yearbook/{{ year }}/">Trips Yearbook of {{
-                            year }}</a>
-                    </li>
-                </ul>
-            </div>
-            <!-- End Tags -->
-
-            <!-- Prev/Next -->
-            <div class="row PageNavigation d-flex justify-content-between font-weight-bold">
-                {% if page.next.url %}
-                <a class="prev d-block col-md-6" href="{{page.next.url}}"> &laquo; {{page.next.title}}</a>
+            <!-- Compact Taxonomy Strip (Categories + Zone/Region Hub) -->
+            {% if page.categories.size > 0 or page.related_zone_url or page.tags.size > 0 %}
+            <div class="post-taxonomy-strip d-flex flex-wrap align-items-center mb-4" style="gap: 8px;">
+                {% assign sortedCategories = page.categories | sort %}
+                {% for category in sortedCategories %}
+                <a class="post-chip" href="{{ site.baseurl }}/trips-and-travel-categories/{{ category | slugify }}/">{{ category }}</a>
+                {% endfor %}
+                {% if page.related_zone_url %}
+                <a class="post-chip post-chip-region" href="{{ site.baseurl }}{{ page.related_zone_url }}"><svg class="mr-1" width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="vertical-align: -1px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>{{ page.related_zone_name }}</a>
+                {% elsif page.tags.size > 0 %}
+                {% assign sortedTags = page.tags | sort %}
+                {% for tag in sortedTags %}
+                <a class="post-chip post-chip-region" href="{{ site.baseurl }}/places-to-visit-in-{{ tag | downcase | replace: ' ', '-' }}/"><svg class="mr-1" width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="vertical-align: -1px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>{{ tag }}</a>
+                {% endfor %}
                 {% endif %}
-                {% if page.previous.url %}
-                <a class="next d-block col-md-6 text-lg-right" href="{{page.previous.url}}">{{page.previous.title}}
-                    &raquo; </a>
-                {% endif %}
-                <div class="clearfix"></div>
             </div>
-            <!-- End Categories -->
+            {% endif %}
+
+            <!-- Related Destinations -->
+            {% include related_destinations.html %}
+
+            <!-- Modernized Prev/Next Navigation -->
+            <nav class="post-nav-bar my-5 pt-4 border-top" aria-label="Post navigation">
+                <div class="row align-items-stretch">
+                    <div class="col-md-5 mb-3 mb-md-0">
+                        {% if page.next.url %}
+                        <a href="{{ site.baseurl }}{{ page.next.url }}" class="post-nav-card h-100 d-flex align-items-center p-3 text-decoration-none">
+                            <span class="post-nav-arrow mr-2" aria-hidden="true">&larr;</span>
+                            {% if page.next.image %}
+                            <img src="{% if page.next.image contains '://' %}{{ page.next.image }}{% else %}{{ site.baseurl }}/{{ page.next.image | replace: 'assets/images/', 'assets/images/thumbs/' }}{% endif %}" alt="{{ page.next.title }}" width="56" height="56" loading="lazy" decoding="async" class="post-nav-thumb mr-3">
+                            {% endif %}
+                            <div class="text-left overflow-hidden">
+                                <span class="d-block post-nav-label text-muted text-uppercase">Newer Trip</span>
+                                <span class="d-block post-nav-title font-weight-bold text-dark">{{ page.next.title }}</span>
+                            </div>
+                        </a>
+                        {% endif %}
+                    </div>
+                    <div class="col-md-2 d-flex align-items-center justify-content-center mb-3 mb-md-0">
+                        <a href="{{ site.baseurl }}/" class="btn btn-sm btn-outline-secondary rounded-pill px-3 text-nowrap">All Guides</a>
+                    </div>
+                    <div class="col-md-5">
+                        {% if page.previous.url %}
+                        <a href="{{ site.baseurl }}{{ page.previous.url }}" class="post-nav-card h-100 d-flex align-items-center justify-content-end p-3 text-decoration-none">
+                            <div class="text-right overflow-hidden">
+                                <span class="d-block post-nav-label text-muted text-uppercase">Older Trip</span>
+                                <span class="d-block post-nav-title font-weight-bold text-dark">{{ page.previous.title }}</span>
+                            </div>
+                            {% if page.previous.image %}
+                            <img src="{% if page.previous.image contains '://' %}{{ page.previous.image }}{% else %}{{ site.baseurl }}/{{ page.previous.image | replace: 'assets/images/', 'assets/images/thumbs/' }}{% endif %}" alt="{{ page.previous.title }}" width="56" height="56" loading="lazy" decoding="async" class="post-nav-thumb ml-3">
+                            {% endif %}
+                            <span class="post-nav-arrow ml-2" aria-hidden="true">&rarr;</span>
+                        </a>
+                        {% endif %}
+                    </div>
+                </div>
+            </nav>
+
+            <style>
+            .post-chip {
+                display: inline-block;
+                padding: 4px 12px;
+                font-size: 0.82rem;
+                color: #475569;
+                background: #f1f5f9;
+                border: 1px solid #e2e8f0;
+                border-radius: 999px;
+                text-decoration: none !important;
+                transition: all 0.2s ease;
+            }
+            .post-chip:hover {
+                background: #e2e8f0;
+                color: #0f172a;
+            }
+            .post-chip-region {
+                background: #f0fdf4;
+                border-color: #bbf7d0;
+                color: #166534;
+                font-weight: 600;
+            }
+            .post-chip-region:hover {
+                background: #dcfce7;
+                color: #14532d;
+            }
+            .post-nav-card {
+                background: #ffffff;
+                border: 1px solid #e2e8f0;
+                border-radius: 12px;
+                transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+            }
+            .post-nav-card:hover {
+                transform: translateY(-2px);
+                border-color: #00ab6b;
+                box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+            }
+            .post-nav-card:hover .post-nav-title {
+                color: #00ab6b !important;
+            }
+            .post-nav-thumb {
+                width: 56px;
+                height: 56px;
+                flex-shrink: 0;
+                object-fit: cover;
+                border-radius: 8px;
+                background: #f1f5f9;
+            }
+            .post-nav-arrow {
+                font-size: 1.15rem;
+                font-weight: 700;
+                color: #00ab6b;
+                flex-shrink: 0;
+            }
+            .post-nav-label {
+                font-size: 0.68rem;
+                letter-spacing: 0.6px;
+            }
+            .post-nav-title {
+                font-size: 0.92rem;
+                line-height: 1.3;
+            }
+            </style>
 
         </div>
         <!-- End Post -->
@@ -270,22 +340,44 @@ https://search.google.com/structured-data/testing-tool/u/0/
 
 {% endif %}
 {% endcomment %}
-<!-- TouristDestination, BreadcrumbList and FAQ Schema for SEO, AEO, and GEO -->
+<!-- Unified Entity Graph: Person, Organization, TouristDestination (destination posts only), BreadcrumbList, and FAQPage -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "Person",
+      "@id": "{{ site.url }}/#author",
+      "name": {{ site.authors.sid.name | jsonify }},
+      "alternateName": ["Siddharth", "thekosmix"],
+      "url": "{{ site.url }}/about/",
+      "sameAs": {{ site.social.links | jsonify }}
+    },
+    {
+      "@type": "Organization",
+      "@id": "{{ site.url }}/#organization",
+      "name": "Wander India",
+      "alternateName": ["wanderindia.blog", "Wander India Blog"],
+      "url": "{{ site.url }}/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "{{ site.url }}/{{ site.logo }}"
+      },
+      "sameAs": {{ site.social.links | jsonify }}
+    }{% if page.quick_facts %},
+    {
       "@type": "TouristDestination",
       "@id": "{{ site.url }}{{ site.baseurl }}{{ page.url }}#destination",
       "name": {{ page.title | split: ',' | first | strip | jsonify }},
       "description": {% if page.description %}{{ page.description | jsonify }}{% else %}{{ content | strip_html | truncate: 160 | strip_newlines | jsonify }}{% endif %},
+      "url": "{{ site.url }}{{ site.baseurl }}{{ page.url }}",
+      {% if page.image %}"image": "{% if page.image contains '://' %}{{ page.image }}{% else %}{{ site.url }}/{{ page.image }}{% endif %}",{% endif %}
       "containedInPlace": {
         "@type": "AdministrativeArea",
-        "name": {{ page.tags | first | default: 'India' | jsonify }}
+        "name": {{ page.quick_facts.state | default: page.tags.first | default: 'India' | jsonify }}
       },
       "touristType": {{ page.categories | jsonify }}
-    },
+    }{% endif %},
     {
       "@type": "BreadcrumbList",
       "@id": "{{ site.url }}{{ site.baseurl }}{{ page.url }}#breadcrumb",
@@ -311,8 +403,7 @@ https://search.google.com/structured-data/testing-tool/u/0/
           "item": "{{ site.url }}{{ site.baseurl }}{{ page.url }}"
         }
       ]
-    }
-    {% if page.faq %},
+    }{% if page.faq %},
     {
       "@type": "FAQPage",
       "@id": "{{ site.url }}{{ site.baseurl }}{{ page.url }}#faq",
@@ -328,8 +419,7 @@ https://search.google.com/structured-data/testing-tool/u/0/
         }{% unless forloop.last %},{% endunless %}
         {% endfor %}
       ]
-    }
-    {% endif %}
+    }{% endif %}
   ]
 }
 </script>

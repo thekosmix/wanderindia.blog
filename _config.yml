@@ -1,8 +1,9 @@
 # Site
-name: "wanderindia.blog"
+name: "Wander India"
 url: "https://www.wanderindia.blog"
-title: "Experiences of a Traveller"
-description: "Travel experiences gained throughout my journey. From snowy mountains of Himalayas and beaches of western ghats to lush greenery of jungles on eastern India."
+title: "Wander India"
+tagline: "Experiences of a Traveller"
+description: "Wander India (wanderindia.blog) — first-hand India travel guides, day-by-day city itineraries, how-to-reach tips, and unaltered phone photography across 30 Indian states & UTs by Siddharth Kumar."
 logo: 'assets/images/logo.png'
 favicon: 'assets/images/favicon.png'
 svg: 'assets/images/thekosmix.svg'
@@ -19,7 +20,7 @@ jumbotron: disabled
 chat: disabled
 
 social:
-  name: "wanderindia.blog"
+  name: "Wander India"
   links:
     - https://twitter.com/thekosmix
     - https://www.linkedin.com/in/kumarsiddharth
@@ -37,8 +38,8 @@ disqus:
 # Authors
 authors:
   sid:
-    name: Siddharth
-    display_name: Siddharth
+    name: Siddharth Kumar
+    display_name: Siddharth Kumar
     gravatar: 744cc0eec84c2f48966a7da5be45817c
     email: siddharth.dce08@gmail.com
     web: https://thekosmix.github.io
@@ -96,7 +97,7 @@ adsense-data-ad-client: "ca-pub-7697716916792560"
 # Lazy Images ("enabled" or "disabled")
 lazyimages: "disabled"
 
-exclude: [changelog.md, LICENSE.txt, README.md, Gemfile, Gemfile.lock]
+exclude: [changelog.md, LICENSE.txt, README.md, Gemfile, Gemfile.lock, CNAME, GEMINI.md, .agents]
 
 webrick:
   headers:

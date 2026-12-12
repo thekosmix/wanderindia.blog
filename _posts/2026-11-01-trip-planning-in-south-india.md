@@ -9,6 +9,14 @@ featured: true
 hidden: true
 rating: 5
 toc: true
+last_modified_at: 2026-12-12
+faq:
+  - question: "What is the best time of year to plan a South India road trip?"
+    answer: "October to March is the best overall window for South India, with pleasant weather across Karnataka, Kerala, Tamil Nadu, Andhra Pradesh, and the island archipelagos. June to September is ideal if you specifically want lush Western Ghats waterfalls and Kerala Ayurveda."
+  - question: "How many days are needed to explore South India?"
+    answer: "Plan 5–7 days for a single-state circuit (such as Coorg–Mysuru–Chikkamagaluru in Karnataka or Munnar–Alleppey–Kochi in Kerala), or 10–14 days to combine Western Ghats hill stations with heritage ruins like Hampi and coastal hubs."
+  - question: "What is the best way to get around South India?"
+    answer: "South India has smooth interstate highways connecting Bengaluru, Mysuru, Kochi, Chennai, and Hyderabad. A private chauffeur-driven cab or self-drive road trip works best for multi-city hill and temple circuits, while flights connect easily to Andaman and Lakshadweep."
 ---
 
 South India is a magnificent tapestry of lush biodiversity, thousand-year-old temple architecture, languid palm-fringed backwaters, misty Western Ghats hill stations, and sun-drenched coastlines along both the Arabian Sea and the Bay of Bengal. From the boulder-strewn ruins of the Vijayanagara Empire in Hampi to the emerald tea plantations of Munnar, the grand Dravidian gopurams of Tamil Nadu, the dramatic gorge of Gandikota, and the turquoise lagoons of Lakshadweep and the Andamans, South India offers an endlessly rewarding journey.

@@ -8,6 +8,7 @@ image: assets/images/falkawn.webp
 rating: 5
 tags: [Mizoram, North-East India]
 toc: true
+last_modified_at: 2026-11-03
 quick_facts:
   state: "Mizoram"
   best_time: "October to April"

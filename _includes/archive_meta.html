@@ -4,24 +4,24 @@
 {% assign archive_published = "2026-11-03T00:00:00+05:30" %}
 
 {% if page.type == "tag" and zone_list contains page.title %}
-  {% assign archive_title = "Places to Visit in " | append: page.title %}
+  {% assign archive_title = "Places to Visit in " | append: page.title | append: " — Travel Guides & Itineraries" %}
   {% if site.data.zones[page.title].description %}
     {% assign archive_description = site.data.zones[page.title].description %}
   {% endif %}
 {% elsif page.type == "tag" %}
-  {% assign archive_title = "Places to Visit in " | append: page.title %}
+  {% assign archive_title = "Places to Visit in " | append: page.title | append: " — Travel Guides & Itineraries" %}
   {% if site.data.states[page.title].intro %}
     {% assign archive_description = site.data.states[page.title].intro %}
   {% endif %}
 {% elsif page.type == "category" %}
-  {% assign archive_title = page.title | append: " Travel Guides in India" %}
+  {% assign archive_title = "Best " | append: page.title | append: " Destinations in India — Travel Guides" %}
   {% if site.data.categories[page.title].description %}
     {% assign archive_description = site.data.categories[page.title].description %}
   {% endif %}
 {% elsif page.type == "year" %}
   {% assign archive_year = page.date | date: "%Y" %}
-  {% assign archive_title = "Trips Yearbook of " | append: archive_year %}
-  {% assign archive_description = "Travel stories, destinations, and itineraries explored across India in " | append: archive_year | append: "." %}
+  {% assign archive_title = "India Trips Yearbook " | append: archive_year | append: " — Travel Guides" %}
+  {% assign archive_description = "First-hand India travel guides, city itineraries, and unaltered photos from trips taken in " | append: archive_year | append: " on Wander India." %}
   {% if page.date %}
     {% assign archive_published = page.date %}
   {% endif %}
