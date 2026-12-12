@@ -59,8 +59,8 @@ post_class: post-template
 
             <!-- Post Featured Image -->
             {% if page.image %}
-
-            <img fetchpriority="high" loading="eager" decoding="async" width="960" height="640" style="aspect-ratio: 3 / 2; object-fit: cover; width: 100%; height: auto; max-height: 520px; border-radius: 8px;" class="featured-image img-fluid mx-auto" src="{% if page.image contains '://' %}{{ page.image }}{% else %}{{ site.baseurl }}/{{ page.image }}{% endif %}" {% unless page.image contains '://' %}srcset="{{ site.baseurl }}/{{ page.image | replace: 'assets/images/', 'assets/images/thumbs/' }} 480w, {{ site.baseurl }}/{{ page.image }} 960w" sizes="(max-width: 576px) 100vw, 960px"{% endunless %} alt="{{ page.title }}">
+            {% assign post_img_base = site.cdnurl | default: site.baseurl %}
+            <img fetchpriority="high" loading="eager" decoding="async" width="960" height="640" style="aspect-ratio: 3 / 2; object-fit: cover; width: 100%; height: auto; max-height: 520px; border-radius: 8px;" class="featured-image img-fluid mx-auto" src="{% if page.image contains '://' %}{{ page.image }}{% else %}{{ post_img_base }}/{{ page.image }}{% endif %}" {% unless page.image contains '://' %}srcset="{{ post_img_base }}/{{ page.image | replace: 'assets/images/', 'assets/images/thumbs/' }} 480w, {{ post_img_base }}/{{ page.image }} 960w" sizes="(max-width: 576px) 100vw, 960px"{% endunless %} alt="{{ page.title }}">
 
             {% endif %}
             <!-- End Featured Image -->
@@ -204,7 +204,7 @@ post_class: post-template
                         <a href="{{ site.baseurl }}{{ page.next.url }}" class="post-nav-card h-100 d-flex align-items-center p-3 text-decoration-none">
                             <span class="post-nav-arrow mr-2" aria-hidden="true">&larr;</span>
                             {% if page.next.image %}
-                            <img src="{% if page.next.image contains '://' %}{{ page.next.image }}{% else %}{{ site.baseurl }}/{{ page.next.image | replace: 'assets/images/', 'assets/images/thumbs/' }}{% endif %}" alt="{{ page.next.title }}" width="56" height="56" loading="lazy" decoding="async" class="post-nav-thumb mr-3">
+                            <img src="{% if page.next.image contains '://' %}{{ page.next.image }}{% elsif site.cdnurl %}{{ site.cdnurl }}/{{ page.next.image | replace: 'assets/images/', 'assets/images/thumbs/' }}{% else %}{{ site.baseurl }}/{{ page.next.image | replace: 'assets/images/', 'assets/images/thumbs/' }}{% endif %}" alt="{{ page.next.title }}" width="56" height="56" loading="lazy" decoding="async" class="post-nav-thumb mr-3">
                             {% endif %}
                             <div class="text-left overflow-hidden">
                                 <span class="d-block post-nav-label text-muted text-uppercase">Newer Trip</span>
@@ -224,7 +224,7 @@ post_class: post-template
                                 <span class="d-block post-nav-title font-weight-bold text-dark">{{ page.previous.title }}</span>
                             </div>
                             {% if page.previous.image %}
-                            <img src="{% if page.previous.image contains '://' %}{{ page.previous.image }}{% else %}{{ site.baseurl }}/{{ page.previous.image | replace: 'assets/images/', 'assets/images/thumbs/' }}{% endif %}" alt="{{ page.previous.title }}" width="56" height="56" loading="lazy" decoding="async" class="post-nav-thumb ml-3">
+                            <img src="{% if page.previous.image contains '://' %}{{ page.previous.image }}{% elsif site.cdnurl %}{{ site.cdnurl }}/{{ page.previous.image | replace: 'assets/images/', 'assets/images/thumbs/' }}{% else %}{{ site.baseurl }}/{{ page.previous.image | replace: 'assets/images/', 'assets/images/thumbs/' }}{% endif %}" alt="{{ page.previous.title }}" width="56" height="56" loading="lazy" decoding="async" class="post-nav-thumb ml-3">
                             {% endif %}
                             <span class="post-nav-arrow ml-2" aria-hidden="true">&rarr;</span>
                         </a>

@@ -26,7 +26,7 @@
                 <a href="{{ site.baseurl }}{{ rel.url }}" class="card h-100 border shadow-sm text-decoration-none related-dest-card" style="border-radius: 10px; overflow: hidden;">
                     {% if rel.image %}
                     <div style="height: 135px; overflow: hidden; background: #f1f5f9;">
-                        <img src="{% if rel.image contains '://' %}{{ rel.image }}{% else %}{{ site.baseurl }}/{{ rel.image | replace: 'assets/images/', 'assets/images/thumbs/' }}{% endif %}" alt="{{ rel.title }}" width="640" height="480" loading="lazy" decoding="async" class="w-100 h-100" style="object-fit: cover;">
+                        <img src="{% if rel.image contains '://' %}{{ rel.image }}{% elsif site.cdnurl %}{{ site.cdnurl }}/{{ rel.image | replace: 'assets/images/', 'assets/images/thumbs/' }}{% else %}{{ site.baseurl }}/{{ rel.image | replace: 'assets/images/', 'assets/images/thumbs/' }}{% endif %}" alt="{{ rel.title }}" width="640" height="480" loading="lazy" decoding="async" class="w-100 h-100" style="object-fit: cover;">
                     </div>
                     {% endif %}
                     <div class="card-body p-3">
@@ -55,7 +55,7 @@
                 <a href="{{ site.baseurl }}{{ rel.url }}" class="card h-100 border shadow-sm text-decoration-none related-dest-card" style="border-radius: 10px; overflow: hidden;">
                     {% if rel.image %}
                     <div style="height: 135px; overflow: hidden; background: #f1f5f9;">
-                        <img src="{% if rel.image contains '://' %}{{ rel.image }}{% else %}{{ site.baseurl }}/{{ rel.image | replace: 'assets/images/', 'assets/images/thumbs/' }}{% endif %}" alt="{{ rel.title }}" width="640" height="480" loading="lazy" decoding="async" class="w-100 h-100" style="object-fit: cover;">
+                        <img src="{% if rel.image contains '://' %}{{ rel.image }}{% elsif site.cdnurl %}{{ site.cdnurl }}/{{ rel.image | replace: 'assets/images/', 'assets/images/thumbs/' }}{% else %}{{ site.baseurl }}/{{ rel.image | replace: 'assets/images/', 'assets/images/thumbs/' }}{% endif %}" alt="{{ rel.title }}" width="640" height="480" loading="lazy" decoding="async" class="w-100 h-100" style="object-fit: cover;">
                     </div>
                     {% endif %}
                     <div class="card-body p-3">

@@ -7,7 +7,7 @@
                 <div class="h-100">
                     <div class="wrapthumbnail">
                         <a aria-label="{{ post.title }}" href="{{ site.baseurl }}{{ post.url }}">
-                            <img alt="{{ post.title }}" class="featured-box-img-cover" width="640" height="400" style="aspect-ratio: 16 / 10; object-fit: cover;" src="{% if post.image contains '://' %}{{ post.image }}{% else %}{{ site.baseurl }}/{{ post.image | replace: 'assets/images/', 'assets/images/thumbs/' }}{% endif %}" {% if include.is_lcp %}fetchpriority="high" loading="eager"{% else %}loading="lazy" decoding="async"{% endif %}>
+                            <img alt="{{ post.title }}" class="featured-box-img-cover" width="640" height="400" style="aspect-ratio: 16 / 10; object-fit: cover;" src="{% if post.image contains '://' %}{{ post.image }}{% elsif site.cdnurl %}{{ site.cdnurl }}/{{ post.image | replace: 'assets/images/', 'assets/images/thumbs/' }}{% else %}{{ site.baseurl }}/{{ post.image | replace: 'assets/images/', 'assets/images/thumbs/' }}{% endif %}" {% if include.is_lcp %}fetchpriority="high" loading="eager"{% else %}loading="lazy" decoding="async"{% endif %}>
                         </a>
                     </div>
                 </div>
